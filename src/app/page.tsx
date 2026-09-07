@@ -1,9 +1,5 @@
+import { HomunculusExperience } from "@/components/homunculus-jp-1def24f0/root-8a5edab2/HomunculusExperience";
+
 export default function Home() {
-  return (
-    <main className="flex min-h-screen items-center justify-center">
-      <p className="text-muted-foreground">
-        Clone target not yet built. Run <code className="font-mono text-foreground">/clone-website</code> to start.
-      </p>
-    </main>
-  );
+  return <HomunculusExperience />;
 }
