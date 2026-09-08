@@ -1,0 +1,341 @@
+.portraitRoot {
+  --front-x: 0px;
+  --front-y: 0px;
+  --front-rx: 0deg;
+  --front-ry: 0deg;
+  --left-x: 0px;
+  --right-x: 0px;
+  --side-y: 0px;
+  --side-rx: 0deg;
+  --side-ry: 0deg;
+  --portrait-front-opacity: 1;
+  --portrait-left-opacity: 0;
+  --portrait-right-opacity: 0;
+  --cursor-x: -40px;
+  --cursor-y: -40px;
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+  perspective: 1100px;
+  background: #000;
+}
+
+.portraitBreath,
+.portraitStack,
+.plate {
+  position: absolute;
+  inset: 0;
+}
+
+.portraitBreath {
+  animation: portraitBreathing 6.4s ease-in-out infinite alternate;
+  transform-origin: 50% 54%;
+  will-change: filter, transform;
+}
+
+.portraitStack {
+  transform-style: preserve-3d;
+}
+
+.portraitRoot[data-morphing="true"] .portraitStack {
+  animation: portraitMorph 1.6s cubic-bezier(.65, .03, .49, .95) both;
+}
+
+.plate {
+  overflow: hidden;
+  backface-visibility: hidden;
+  transform-origin: 50% 50%;
+  will-change: opacity, transform;
+}
+
+.plate img {
+  object-fit: cover;
+  object-position: center;
+}
+
+.frontPlate {
+  opacity: var(--portrait-front-opacity);
+  transform:
+    translate3d(var(--front-x), var(--front-y), 0)
+    rotateX(var(--front-rx))
+    rotateY(var(--front-ry))
+    scale(1.018);
+  transition: opacity 250ms ease;
+}
+
+.leftPlate {
+  opacity: var(--portrait-left-opacity);
+  transform:
+    translate3d(var(--left-x), var(--side-y), 8px)
+    rotateX(var(--side-rx))
+    rotateY(var(--side-ry))
+    scale(1.035);
+  transition: opacity 250ms ease;
+}
+
+.rightPlate {
+  opacity: var(--portrait-right-opacity);
+  transform:
+    translate3d(var(--right-x), var(--side-y), 8px)
+    rotateX(var(--side-rx))
+    rotateY(var(--side-ry))
+    scale(1.035);
+  transition: opacity 250ms ease;
+}
+
+.mobileFront {
+  display: none;
+}
+
+.blinkSweep,
+.kanaDrift,
+.noiseDrift,
+.grainDrift {
+  position: absolute;
+  inset: -6%;
+  pointer-events: none;
+}
+
+.blinkSweep {
+  z-index: 5;
+  background: linear-gradient(180deg, transparent 38%, rgba(0, 0, 0, .52) 48%, rgba(0, 0, 0, .72) 51%, transparent 61%);
+  opacity: 0;
+  transform: translateY(-62%);
+  animation: blinkShadow 4.6s cubic-bezier(.55, .02, .45, .98) infinite;
+}
+
+.kanaDrift {
+  z-index: 3;
+  background-image: url("/sites/homunculus-jp-1def24f0/root-8a5edab2/textures/outline.png");
+  background-position: center;
+  background-size: 320px 320px;
+  mix-blend-mode: screen;
+  opacity: .045;
+  animation: kanaNoiseDrift 17s ease-in-out infinite alternate;
+}
+
+.noiseDrift {
+  z-index: 4;
+  background-image: url("/sites/homunculus-jp-1def24f0/root-8a5edab2/textures/particle.png");
+  background-size: 64px 64px;
+  mix-blend-mode: screen;
+  opacity: .035;
+  animation: noiseSlide 11s steps(6, end) infinite;
+}
+
+.grainDrift {
+  z-index: 6;
+  background-image: url("/sites/homunculus-jp-1def24f0/root-8a5edab2/textures/sand.webp");
+  background-size: 512px 512px;
+  mix-blend-mode: screen;
+  opacity: .075;
+  animation: grainJitter .9s steps(2, end) infinite;
+}
+
+.cursorRing {
+  position: absolute;
+  top: -10px;
+  left: -10px;
+  z-index: 8;
+  display: none;
+  width: 20px;
+  height: 20px;
+  border: 1px solid rgba(255, 255, 255, .68);
+  border-radius: 50%;
+  opacity: .82;
+  transform: translate3d(var(--cursor-x), var(--cursor-y), 0);
+  will-change: transform;
+}
+
+.portraitRoot[data-fine-pointer="true"] .cursorRing {
+  display: block;
+}
+
+.fieldRoot {
+  --field-scroll-a: 0vh;
+  --field-scroll-b: 0vh;
+  --field-scroll-c: 0vh;
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+  background: #000;
+}
+
+.fieldLayer {
+  position: absolute;
+  inset: -12%;
+  background-image: url("/sites/homunculus-jp-1def24f0/root-8a5edab2/textures/bgTest.webp");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  filter: saturate(.72) contrast(1.34) brightness(.32);
+  will-change: opacity, transform;
+}
+
+.fieldLayerA {
+  opacity: 1;
+  animation: fieldDriftA 18s ease-in-out infinite alternate;
+}
+
+.fieldLayerB {
+  mix-blend-mode: screen;
+  opacity: .28;
+  animation: fieldDriftB 24s ease-in-out infinite alternate-reverse;
+}
+
+.fieldLayerC {
+  mix-blend-mode: screen;
+  opacity: .18;
+  animation: fieldDriftC 12s ease-in-out infinite;
+}
+
+@keyframes portraitBreathing {
+  0% {
+    filter: brightness(.94) contrast(1.03);
+    transform: translateY(1px) scale(1.01);
+  }
+  52% {
+    filter: brightness(1.01) contrast(1.06);
+    transform: translateY(-2px) scale(1.025);
+  }
+  100% {
+    filter: brightness(.97) contrast(1.04);
+    transform: translateY(0) scale(1.015);
+  }
+}
+
+@keyframes portraitMorph {
+  0% {
+    filter: brightness(1) contrast(1);
+    opacity: 1;
+    transform: scale(1);
+  }
+  27% {
+    filter: brightness(.32) contrast(1.35);
+    opacity: .62;
+    transform: scale(1.015);
+  }
+  56% {
+    filter: brightness(1.28) contrast(.88);
+    opacity: 1;
+    transform: scale(1.055);
+  }
+  100% {
+    filter: brightness(1) contrast(1);
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes blinkShadow {
+  0%, 82%, 100% {
+    opacity: 0;
+    transform: translateY(-62%);
+  }
+  87% {
+    opacity: .72;
+    transform: translateY(-5%);
+  }
+  92% {
+    opacity: 0;
+    transform: translateY(58%);
+  }
+}
+
+@keyframes kanaNoiseDrift {
+  from { transform: translate3d(-1.5%, -.8%, 0) rotate(-.4deg) scale(1.02); }
+  to { transform: translate3d(1.2%, 1%, 0) rotate(.45deg) scale(1.07); }
+}
+
+@keyframes noiseSlide {
+  0% { transform: translate3d(0, 0, 0); }
+  25% { transform: translate3d(-13px, 7px, 0); }
+  50% { transform: translate3d(9px, -11px, 0); }
+  75% { transform: translate3d(5px, 13px, 0); }
+  100% { transform: translate3d(-7px, -5px, 0); }
+}
+
+@keyframes grainJitter {
+  0% { transform: translate3d(0, 0, 0); }
+  25% { transform: translate3d(-8px, 5px, 0); }
+  50% { transform: translate3d(6px, -9px, 0); }
+  75% { transform: translate3d(4px, 7px, 0); }
+  100% { transform: translate3d(-6px, -4px, 0); }
+}
+
+@keyframes fieldDriftA {
+  from {
+    transform: translate3d(-2%, calc(-1% + var(--field-scroll-a)), 0) scale(1.03);
+  }
+  to {
+    transform: translate3d(2%, calc(1% + var(--field-scroll-a)), 0) scale(1.12);
+  }
+}
+
+@keyframes fieldDriftB {
+  from {
+    transform: translate3d(-3%, calc(2% + var(--field-scroll-b)), 0) rotate(-2.2deg) scale(1.09);
+  }
+  to {
+    transform: translate3d(3%, calc(-2% + var(--field-scroll-b)), 0) rotate(2.4deg) scale(1.2);
+  }
+}
+
+@keyframes fieldDriftC {
+  0%, 100% {
+    opacity: .08;
+    transform: translate3d(-7%, calc(-3% + var(--field-scroll-c)), 0) scale(1.14);
+  }
+  50% {
+    opacity: .18;
+    transform: translate3d(8%, calc(4% + var(--field-scroll-c)), 0) scale(1.28);
+  }
+}
+
+@media (max-width: 899px) {
+  .desktopFront,
+  .leftPlate,
+  .rightPlate,
+  .cursorRing {
+    display: none;
+  }
+
+  .mobileFront {
+    display: block;
+    opacity: 1;
+    transform: scale(1.01);
+  }
+
+  .kanaDrift {
+    opacity: .025;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .portraitBreath,
+  .portraitRoot[data-morphing="true"] .portraitStack,
+  .blinkSweep,
+  .kanaDrift,
+  .noiseDrift,
+  .grainDrift,
+  .fieldLayer {
+    animation: none;
+  }
+
+  .portraitRoot[data-morphing="true"] .portraitStack {
+    opacity: .82;
+    transition: opacity 250ms ease;
+  }
+
+  .cursorRing {
+    display: none !important;
+  }
+
+  .fieldLayerA { transform: scale(1.04); }
+  .fieldLayerB { transform: scale(1.1) rotate(-1deg); }
+  .fieldLayerC { transform: scale(1.17) translateX(3%); }
+}
