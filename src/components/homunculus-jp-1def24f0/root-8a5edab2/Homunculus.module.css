@@ -40,7 +40,19 @@
   place-items: center;
   overflow: hidden;
   background: #090909;
-  animation: gateReveal 650ms cubic-bezier(.65, .03, .49, .95) both;
+}
+
+.entryGateLeaving {
+  pointer-events: none;
+  animation: gateDeparture 720ms cubic-bezier(.72, 0, .2, 1) both;
+}
+
+.entryGateLeaving .entryAtmosphere {
+  animation: entryAtmosphereDeparture 720ms cubic-bezier(.72, 0, .2, 1) both;
+}
+
+.entryGateLeaving .entryContent {
+  animation: entryCopyDeparture 420ms ease-in both;
 }
 
 .entryGate::after,
@@ -50,48 +62,54 @@
   pointer-events: none;
   content: "";
   background-image: url("/sites/homunculus-jp-1def24f0/root-8a5edab2/textures/sand.webp");
-  background-size: 512px 512px;
-  mix-blend-mode: screen;
-  opacity: .075;
   animation: grainShift 1.8s steps(2, end) infinite;
 }
 
-.entryHaze {
-  position: absolute;
-  inset: 5%;
-  background:
-    radial-gradient(circle at 50% 51%, rgba(255, 255, 255, .045) 0, rgba(255, 255, 255, .012) 31%, transparent 58%),
-    radial-gradient(ellipse at 14% 39%, rgba(255, 255, 255, .025), transparent 31%),
-    radial-gradient(ellipse at 84% 70%, rgba(255, 255, 255, .018), transparent 30%);
-  filter: blur(16px);
+.entryGate::after {
+  background-size: 512px 512px;
+  mix-blend-mode: screen;
+  opacity: .075;
 }
 
-.entryRing {
+.sand {
+  background-size: auto;
+  mix-blend-mode: multiply;
+  opacity: .1;
+}
+
+.entryAtmosphere {
   position: absolute;
-  left: 50%;
-  top: 50%;
-  width: min(52vw, 750px);
-  aspect-ratio: 1;
-  border: 1px solid rgba(255, 255, 255, .16);
-  border-radius: 50%;
-  box-shadow:
-    0 0 5px rgba(255, 255, 255, .08),
-    inset 0 -2px 6px rgba(255, 255, 255, .06);
-  transform: translate(-50%, -50%);
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
 }
 
 .entryContent {
-  position: relative;
-  z-index: 1;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 6;
   display: flex;
-  width: min(52vw, 750px);
+  width: min(76vh, 72vw, 700px);
   aspect-ratio: 1;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   font-size: 16px;
   line-height: 1.5;
-  animation: contentAppear 600ms cubic-bezier(.65, .03, .49, .95) both;
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+}
+
+.entryGate_revealing .entryContent,
+.entryGate_ready .entryContent {
+  animation: entryControlsReveal 1s .3s cubic-bezier(.45, 0, .55, 1) both;
+}
+
+.entryGate_ready .entryContent {
+  pointer-events: auto;
 }
 
 .entryBrand {
@@ -157,43 +175,51 @@
   color: #fff;
 }
 
-.loader {
-  position: relative;
-  z-index: 1;
+.entryLoadingCover {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
   display: grid;
-  width: min(260px, 62vw);
-  gap: 11px;
-  color: rgba(255, 255, 255, .68);
-  font-size: 12px;
-  letter-spacing: .16em;
+  place-items: center;
+  background: #111;
+  opacity: 1;
+  pointer-events: none;
+  backface-visibility: hidden;
+}
+
+.entryGate_revealing .entryLoadingCover {
+  animation: loadingCoverReveal 1.5s cubic-bezier(.45, 0, .55, 1) both;
+}
+
+.entryGate_ready .entryLoadingCover {
+  visibility: hidden;
+  opacity: 0;
 }
 
 .loaderTrack {
+  position: relative;
   display: block;
-  width: 100%;
-  height: 1px;
+  width: 100px;
+  height: 14px;
   overflow: hidden;
-  background: rgba(255, 255, 255, .18);
+  background: #333;
+  opacity: 0;
+  animation: loadingBarAppear .3s ease-out both;
+}
+
+.entryGate_revealing .loaderTrack {
+  animation: loadingBarDisappear .3s ease-out both;
 }
 
 .loaderFill {
   display: block;
-  width: 0;
+  width: 100%;
   height: 100%;
-  background: rgba(255, 255, 255, .8);
-  transition: width 90ms linear;
+  background: #fff;
+  transform: scaleX(0);
+  transform-origin: left top;
+  animation: loadingBarProgress 1.35s cubic-bezier(.33, 1, .68, 1) both;
 }
-
-.loaderFill[data-progress="1"] { width: 10%; }
-.loaderFill[data-progress="2"] { width: 20%; }
-.loaderFill[data-progress="3"] { width: 30%; }
-.loaderFill[data-progress="4"] { width: 40%; }
-.loaderFill[data-progress="5"] { width: 50%; }
-.loaderFill[data-progress="6"] { width: 60%; }
-.loaderFill[data-progress="7"] { width: 70%; }
-.loaderFill[data-progress="8"] { width: 80%; }
-.loaderFill[data-progress="9"] { width: 90%; }
-.loaderFill[data-progress="10"] { width: 100%; }
 
 .worldStage {
   position: absolute;
@@ -208,6 +234,7 @@
   inset: 0;
   display: block;
   filter: contrast(1.02) brightness(.93);
+  animation: portraitArrival 3100ms cubic-bezier(.68, 0, .22, 1) both;
 }
 
 .worldPlate img {
@@ -233,7 +260,26 @@
   z-index: 2;
   width: 100%;
   height: 1px;
-  background: linear-gradient(90deg, transparent 0, rgba(255, 255, 255, .16) 12%, rgba(255, 255, 255, .24) 50%, rgba(255, 255, 255, .16) 88%, transparent 100%);
+  background: linear-gradient(
+    90deg,
+    transparent 0,
+    rgba(255, 255, 255, .14) 12%,
+    rgba(255, 255, 255, .2) 34%,
+    transparent 42%,
+    transparent 58%,
+    rgba(255, 255, 255, .2) 66%,
+    rgba(255, 255, 255, .14) 88%,
+    transparent 100%
+  );
+  animation: chromeArrival 760ms 2450ms cubic-bezier(.65, .03, .49, .95) both;
+  transition: opacity 400ms ease, visibility 0s linear 400ms;
+}
+
+.promptsSpeaking {
+  visibility: hidden;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 400ms 200ms ease, visibility 0s linear 600ms;
 }
 
 .desktopPrompts button {
@@ -267,12 +313,67 @@
   opacity: .6;
 }
 
-.desktopPrompts button img {
+.promptWave {
+  display: block;
+  width: 25px;
+  height: 14px;
+  flex: 0 0 auto;
+  background-image: url("/sites/homunculus-jp-1def24f0/root-8a5edab2/chrome/top_navi_wave.webp");
+  background-size: 100% 100%;
+  background-position: 0 0;
+  background-repeat: repeat;
+  opacity: .7;
   filter: drop-shadow(0 1px 2px #000);
+  animation: promptWaveShift 2s linear infinite;
+}
+
+@keyframes promptWaveShift {
+  from { background-position: 0 0; }
+  to { background-position: 25px 0; }
 }
 
 .compactPrompts {
   display: none;
+}
+
+.voiceCaption {
+  position: absolute;
+  right: 0;
+  bottom: 30px;
+  left: 0;
+  z-index: 4;
+  width: min(680px, calc(100vw - 48px));
+  margin: 0 auto;
+  color: rgba(255, 255, 255, .88);
+  font-family: var(--ui-font);
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.5;
+  text-align: center;
+  text-shadow: 0 1px 5px #000;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 300ms ease;
+}
+
+.voiceCaptionTitle {
+  display: block;
+  margin-bottom: 6px;
+  color: rgba(255, 255, 255, .72);
+  font-size: 12px;
+  letter-spacing: .12em;
+}
+
+.voiceCaptionCopy {
+  margin: 0;
+  font-family: var(--jp-font);
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+.voiceCaptionVisible {
+  opacity: 1;
+  transition: opacity 400ms 300ms ease;
 }
 
 .insideControl,
@@ -290,7 +391,8 @@
   background: rgba(0, 0, 0, .2);
   font-family: var(--ui-font);
   font-size: 18px;
-  line-height: 1;
+  line-height: 1.4;
+  box-sizing: border-box;
   cursor: pointer;
   backdrop-filter: blur(2px);
 }
@@ -298,8 +400,8 @@
 .insideControl::before,
 .returnControl::before {
   position: absolute;
-  inset: 8px;
-  border: 1px solid rgba(255, 255, 255, .3);
+  inset: 5%;
+  border: 2px solid rgba(255, 255, 255, .15);
   border-radius: 50%;
   content: "";
 }
@@ -307,12 +409,57 @@
 .insideControl {
   left: calc(50% + 256px);
   top: 73.7%;
+  border-width: 3px;
+  border-color: rgba(255, 255, 255, .25);
+  animation: chromeArrival 760ms 2650ms cubic-bezier(.65, .03, .49, .95) both;
 }
 
-.insideControl > img,
+.insideControl::before {
+  inset: 5%;
+}
+
+.insideControl > img {
+  inset: 1% !important;
+  width: 98% !important;
+  height: 98% !important;
+  opacity: .5;
+  animation: slowSpin 4s linear infinite;
+}
+
 .returnControl > img {
-  opacity: .35;
-  animation: slowSpin 22s linear infinite;
+  position: absolute;
+  inset: 1%;
+  width: 98%;
+  height: 98%;
+  opacity: .5;
+  animation: slowSpin 4s linear infinite;
+}
+
+.insideControl::after,
+.returnControl::after {
+  position: absolute;
+  inset: 16px;
+  border-top: 1px solid rgba(255, 255, 255, .42);
+  border-bottom: 1px solid rgba(255, 255, 255, .14);
+  border-radius: 50%;
+  content: "";
+  animation: slowSpinReverse 13s linear infinite;
+}
+
+.insideControl::after {
+  display: none;
+}
+
+.returnControl::after {
+  display: none;
+}
+
+.insideControl {
+  transition: border-color .3s ease;
+}
+
+.insideControl:hover {
+  border-color: rgba(255, 255, 255, .4);
 }
 
 .insideControl span,
@@ -326,6 +473,7 @@
   inset: 0;
   z-index: 800;
   pointer-events: none;
+  animation: chromeArrival 760ms 2500ms cubic-bezier(.65, .03, .49, .95) both;
 }
 
 .brandControl,
@@ -349,10 +497,18 @@
 }
 
 .logo {
-  display: block;
+  display: flex;
   width: 57px;
   height: 51px;
-  object-fit: contain;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #fff;
+  color: #111;
+  font-family: Georgia, serif;
+  font-size: 34px;
+  line-height: 1;
+  letter-spacing: -.1em;
 }
 
 .contactLabel {
@@ -390,30 +546,65 @@
   inset: 0;
   overflow: hidden;
   background: #000;
-  animation: worldEnter 750ms cubic-bezier(.65, .03, .49, .95) both;
+  animation: insideArrival 2200ms cubic-bezier(.68, 0, .22, 1) both;
+}
+
+.insideJourneyDetail .returnControl,
+.insideJourneyDetail .journeyContact {
+  opacity: 0 !important;
+  pointer-events: none;
+  transition: opacity 300ms ease-out;
 }
 
 .journeyScroller {
   position: absolute;
   inset: 0;
+  z-index: 1;
   overflow-x: hidden;
   overflow-y: auto;
   overscroll-behavior-y: contain;
-  scroll-behavior: smooth;
-  scroll-snap-type: y mandatory;
   scrollbar-color: rgba(255, 255, 255, .8) transparent;
   scrollbar-width: thin;
 }
 
-.journeyFrame {
-  position: relative;
-  display: grid;
-  min-height: 100svh;
-  place-items: center;
+.journeyScrollTrigger {
+  width: 1px;
+  height: calc(100% + 6000px);
+  pointer-events: none;
+}
+
+.journeyStage {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
   overflow: hidden;
-  background: #000;
-  scroll-snap-align: start;
-  scroll-snap-stop: always;
+  pointer-events: none;
+}
+
+.journeyFrame {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  place-items: center;
+  pointer-events: none;
+  background: transparent;
+  transform: translate3d(var(--chapter-x, 0), var(--chapter-y, 0), 0);
+  will-change: opacity, transform;
+}
+
+.journeyFrameSelected,
+.journeyFrameReturning {
+  z-index: 20;
+  opacity: 1 !important;
+  visibility: visible !important;
+  transition: opacity 500ms cubic-bezier(.16, 1, .3, 1);
+}
+
+.journeyFrameSuppressed {
+  opacity: 0 !important;
+  pointer-events: none;
+  transition: opacity 500ms cubic-bezier(.16, 1, .3, 1);
 }
 
 .organicTexture {
@@ -422,32 +613,28 @@
   background-color: #000;
   background-image:
     radial-gradient(circle at 61% 52%, transparent 0 25%, rgba(0, 0, 0, .6) 64%),
-    url("/sites/homunculus-jp-1def24f0/root-8a5edab2/textures/bgTile0.webp"),
     url("/sites/homunculus-jp-1def24f0/root-8a5edab2/textures/bgTest.webp");
   background-position: center;
-  background-size: cover, 720px 720px, cover;
-  filter: saturate(.82) contrast(1.32) brightness(.56);
+  background-size: cover, cover;
+  filter: saturate(.72) contrast(1.34) brightness(.32);
   animation: textureDrift 18s ease-in-out infinite alternate;
 }
 
 .textureShift1 {
   background-image:
     radial-gradient(circle at 48% 50%, transparent 0 28%, rgba(0, 0, 0, .45) 66%),
-    url("/sites/homunculus-jp-1def24f0/root-8a5edab2/textures/bgTile1.webp"),
     url("/sites/homunculus-jp-1def24f0/root-8a5edab2/textures/bgTest.webp");
 }
 
 .textureShift2 {
   background-image:
     radial-gradient(circle at 56% 51%, transparent 0 29%, rgba(0, 0, 0, .5) 68%),
-    url("/sites/homunculus-jp-1def24f0/root-8a5edab2/textures/bgTile2.webp"),
     url("/sites/homunculus-jp-1def24f0/root-8a5edab2/textures/bgTest.webp");
 }
 
 .textureShift3 {
   background-image:
     radial-gradient(circle at 51% 56%, transparent 0 28%, rgba(0, 0, 0, .52) 68%),
-    url("/sites/homunculus-jp-1def24f0/root-8a5edab2/textures/bgTile3.webp"),
     url("/sites/homunculus-jp-1def24f0/root-8a5edab2/textures/bgTest.webp");
 }
 
@@ -457,6 +644,7 @@
   display: block;
   width: min(77vw, 1110px);
   transform: translateY(-1%);
+  opacity: 0;
 }
 
 .journeyIntroTitle img {
@@ -469,74 +657,292 @@
 .chapterComposition {
   position: relative;
   z-index: 1;
-  width: min(57vw, 820px);
-  height: min(70vh, 650px);
-  min-height: 520px;
+  width: 760px;
+  height: 650px;
+  opacity: 1;
+  transform: scale(var(--chapter-scale, 1));
+  transform-origin: 50% 50%;
+  will-change: transform;
+}
+
+.journeyFrameSelected .chapterTitle {
+  opacity: 0;
+  transition: opacity 1000ms cubic-bezier(.65, 0, .35, 1);
+}
+
+.journeyFrameReturning .chapterTitle {
+  opacity: 1;
+  transition: opacity 1000ms cubic-bezier(.65, 0, .35, 1);
+}
+
+.journeyFrameSelected .chapterMedia,
+.journeyFrameSelected .chapterArrow,
+.journeyFrameReturning .chapterMedia,
+.journeyFrameReturning .chapterArrow {
+  pointer-events: none;
+}
+
+.journeyFrameSelected .chapterMedia,
+.journeyFrameReturning .chapterMedia {
+  opacity: 0;
 }
 
 .chapterMedia {
   position: absolute;
   top: 50%;
   left: 50%;
-  width: min(30vw, 430px);
+  width: var(--chapter-media-size, 474px);
+  padding: 0;
   aspect-ratio: 1;
+  overflow: visible;
+  border: 0;
+  border-radius: 50%;
+  box-shadow: none;
+  background: transparent;
+  cursor: pointer;
+  pointer-events: auto;
+  transform: translate(-50%, -50%);
+}
+
+.chapterMedia img,
+.chapterMedia video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.chapterMedia video {
+  display: block;
   overflow: hidden;
   border: 1px solid rgba(255, 255, 255, .46);
   border-radius: 50%;
-  box-shadow:
-    0 0 0 18px rgba(0, 0, 0, .38),
-    0 0 0 19px rgba(255, 255, 255, .32),
-    0 0 0 64px rgba(0, 0, 0, .1),
-    0 0 0 65px rgba(255, 255, 255, .18);
-  transform: translate(-48%, -48%);
+  filter: saturate(.88) brightness(.82);
+  clip-path: circle(49.7% at 50% 50%);
+  transform: scale(1.03);
+  transition: opacity 240ms linear;
 }
 
-.chapterMedia img {
-  object-fit: cover;
+.chapterMediaCanvas {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 1;
+  display: block;
+  width: 137.14%;
+  height: 137.14%;
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  transition: opacity 240ms linear;
+}
+
+.chapterMedia[data-webgl-ready="true"] video {
+  /* Keep the decoded video in the compositor. Chromium aggressively throttles
+     fully transparent videos even when a VideoTexture is consuming them. A
+     non-zero alpha keeps decoding active without double-exposing the circle. */
+  opacity: .001;
+}
+
+.chapterMedia[data-webgl-ready="true"] .chapterMediaCanvas {
+  opacity: 1;
+}
+
+.chapterMedia::before,
+.chapterMedia::after {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: -1;
+  width: 108%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: url("/sites/homunculus-jp-1def24f0/root-8a5edab2/journey/s2thumRing.webp") center / contain no-repeat;
+  opacity: .6;
+  transform: translate(-50%, -50%);
+  content: "";
+  animation: chapterRingSpin 18s linear infinite;
+}
+
+.chapterMedia::after {
+  width: 131%;
+  opacity: .44;
+  animation-duration: 25s;
+  animation-direction: reverse;
+}
+
+.chapterMedia[data-webgl-ready="true"]::before,
+.chapterMedia[data-webgl-ready="true"]::after {
+  display: none;
 }
 
 .chapterTitle {
   position: absolute;
-  top: 8%;
-  left: 2%;
+  top: 7%;
+  left: -3%;
   z-index: 2;
   width: min(35vw, 500px);
-  height: auto;
-  object-fit: contain;
-  object-position: left top;
+  display: flex;
+  flex-direction: column;
+  color: #f4f2ee;
+  font-family: var(--editorial-font);
+  font-size: clamp(66px, 8vw, 116px);
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: -.06em;
   filter: drop-shadow(0 2px 5px rgba(0, 0, 0, .55));
 }
 
+.chapterTitleNumber {
+  margin-bottom: 8px;
+  font-family: Georgia, serif;
+  font-size: .34em;
+  letter-spacing: -.04em;
+}
+
 .chapterNumber {
-  position: absolute;
-  top: 9%;
-  left: 3%;
-  z-index: 3;
-  font-family: var(--editorial-font);
-  font-size: 30px;
-  line-height: 1;
-  text-shadow: 0 2px 5px #000;
+  display: none;
 }
 
 .chapterArrow {
   position: absolute;
-  top: 67%;
-  left: 72%;
+  top: 466px;
+  left: 551px;
   z-index: 3;
-  width: 82px;
-  height: 82px;
+  width: 90px;
+  height: 90px;
   padding: 0;
-  overflow: hidden;
-  border: 1px solid rgba(255, 255, 255, .48);
-  border-radius: 50%;
-  background: rgba(255, 255, 255, .78);
+  overflow: visible;
+  border: 0;
+  background: transparent;
   cursor: pointer;
-  transition: transform 300ms ease, filter 300ms ease;
+  pointer-events: auto;
 }
 
-.chapterArrow:hover {
-  filter: brightness(1.2);
-  transform: rotate(10deg) scale(1.04);
+.chapterArrowFallback {
+  position: absolute;
+  inset: 0;
+  display: block;
+  background: url("/sites/homunculus-jp-1def24f0/root-8a5edab2/journey/s2ribbon_sSize.webp") center / cover no-repeat;
+  filter: saturate(.72) brightness(1.16) drop-shadow(0 0 3px rgba(255, 255, 255, .7));
+  mask: url("/sites/homunculus-jp-1def24f0/root-8a5edab2/journey/thumArrow.webp") center / contain no-repeat;
+  -webkit-mask: url("/sites/homunculus-jp-1def24f0/root-8a5edab2/journey/thumArrow.webp") center / contain no-repeat;
+  opacity: .95;
+}
+
+.chapterComposition:has(.chapterMedia[data-webgl-ready="true"]) .chapterArrowFallback {
+  opacity: 0;
+}
+
+.chapterArrow:focus-visible {
+  outline: 1px solid rgba(255, 255, 255, .84);
+  outline-offset: 4px;
+}
+
+.journeyContact {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate3d(calc(-50% + var(--chapter-x, 0px)), calc(-50% + var(--chapter-y, 0px)), 0);
+  will-change: opacity, transform;
+}
+
+.journeyContact {
+  display: flex;
+  width: min(58vw, 560px);
+  flex-direction: column;
+  align-items: center;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: rgba(255, 255, 255, .82);
+  cursor: pointer;
+  pointer-events: none;
+}
+
+.journeyContactActive {
+  pointer-events: auto;
+}
+
+.journeyContactBrand {
+  font-family: Georgia, serif;
+  font-size: clamp(42px, 6vw, 82px);
+  line-height: 1.1;
+  letter-spacing: -.06em;
+  text-shadow: 0 0 18px rgba(255, 255, 255, .22);
+}
+
+.journeyContactLabel {
+  margin-top: 22px;
+  font-family: var(--ui-font);
+  font-size: 16px;
+  letter-spacing: .08em;
+}
+
+.journeyContact::after {
+  position: absolute;
+  top: 55%;
+  left: 10%;
+  width: 80%;
+  height: 1px;
+  background: rgba(255, 255, 255, .72);
+  content: "";
+}
+
+/* The scene is laid out in the source site's 40deg perspective world. These
+   higher-specificity rules keep responsive page-layout rules from resizing the
+   individual WebGL-equivalent nodes a second time. */
+.journeyStage .chapterComposition {
+  width: 760px;
+  height: 650px;
+  min-height: 0;
+}
+
+.journeyStage .chapterMedia {
+  top: 50%;
+  width: var(--chapter-media-size, 474px);
+  max-width: none;
+  transform: translate(-50%, -50%);
+}
+
+.journeyStage .chapterTitle {
+  top: 7%;
+  left: -3%;
+  width: 500px;
+  max-width: none;
+}
+
+.journeyStage .chapterArrow {
+  top: 466px;
+  left: 551px;
+  width: 90px;
+  height: 90px;
+}
+
+.chapterDetailViewport {
+  position: fixed;
+  inset: 0;
+  z-index: 21;
+  overflow: hidden;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.chapterDetailViewportActive {
+  opacity: 1;
+}
+
+.chapterDetailViewportCanvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.chapterDetailVideoSource {
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  opacity: .001;
+  pointer-events: none;
 }
 
 .returnControl {
@@ -544,9 +950,36 @@
   right: 58px;
   bottom: 48px;
   z-index: 250;
-  width: 112px;
-  height: 112px;
+  width: 106.64px;
+  height: 106.64px;
+  overflow: visible;
+  border-width: 2px;
+  border-color: rgba(255, 255, 255, .3);
+  background: rgba(0, 0, 0, .25);
   font-size: 16px;
+  line-height: 1.3;
+  transition: border-color .3s ease;
+}
+
+.returnControl:hover {
+  border-color: rgba(255, 255, 255, .4);
+}
+
+.returnControl .returnHoverRing {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  box-sizing: border-box;
+  border: 1.5px solid rgba(255, 255, 255, .4);
+  border-radius: 50%;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .3s ease, transform .3s ease;
+}
+
+.returnControl:hover .returnHoverRing {
+  opacity: 1;
+  transform: scale(1.4);
 }
 
 .detailOverlay,
@@ -558,7 +991,13 @@
   animation: overlayAppear 550ms cubic-bezier(.65, .03, .49, .95) both;
 }
 
+.overlayLeaving {
+  pointer-events: none;
+  animation: overlayLeave 540ms cubic-bezier(.7, 0, .84, 0) both;
+}
+
 .detailOverlay {
+  background: transparent;
   overflow-x: hidden;
   overflow-y: auto;
   scrollbar-color: rgba(255, 255, 255, .75) transparent;
@@ -568,25 +1007,23 @@
 .detailBackdrop {
   position: fixed;
   inset: 0;
-  background-color: #071318;
-  background-image:
-    linear-gradient(rgba(2, 12, 18, .16), rgba(2, 12, 18, .16)),
-    url("/sites/homunculus-jp-1def24f0/root-8a5edab2/textures/bgTile3.webp");
-  background-position: center;
-  background-size: cover, 620px 620px;
-  filter: saturate(.82) brightness(.58) contrast(1.22);
+  background: rgba(0, 0, 0, .13);
+  backdrop-filter: blur(.8px);
+  mask: url("/sites/homunculus-jp-1def24f0/root-8a5edab2/journey/s2blurMask.webp") center / cover;
+  -webkit-mask: url("/sites/homunculus-jp-1def24f0/root-8a5edab2/journey/s2blurMask.webp") center / cover;
+  animation: detailDisplayEnter 1500ms 800ms cubic-bezier(.65, 0, .35, 1) both;
+}
+
+.detailOverlay .closeControl {
+  animation: detailControlEnter 300ms 1000ms ease-out both;
 }
 
 .detail_who .detailBackdrop {
-  background-image:
-    linear-gradient(rgba(9, 12, 16, .1), rgba(9, 12, 16, .12)),
-    url("/sites/homunculus-jp-1def24f0/root-8a5edab2/textures/bgTile1.webp");
+  filter: none;
 }
 
 .detail_works .detailBackdrop {
-  background-image:
-    linear-gradient(rgba(8, 9, 18, .12), rgba(8, 9, 18, .12)),
-    url("/sites/homunculus-jp-1def24f0/root-8a5edab2/textures/bgTile2.webp");
+  filter: none;
 }
 
 .detailDocument {
@@ -595,15 +1032,28 @@
   width: 100%;
   min-height: 100%;
   padding-top: 90px;
+  opacity: 0;
+  animation: detailDocumentEnter 1000ms 1500ms cubic-bezier(.16, 1, .3, 1) both;
 }
 
 .detailTitle {
   position: relative;
   z-index: 1;
-  display: block;
+  display: flex;
   width: min(58vw, 834px);
-  height: auto;
+  min-height: 330px;
+  align-items: center;
+  justify-content: center;
   margin: 0 auto;
+  padding: 24px;
+  color: #eee;
+  font-family: var(--editorial-font);
+  font-size: clamp(66px, 8.5vw, 132px);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -.06em;
+  text-align: center;
+  text-shadow: 0 4px 28px rgba(0, 0, 0, .7);
 }
 
 .detailBody {
@@ -675,21 +1125,37 @@
   aspect-ratio: 1.44;
   margin-bottom: 12px;
   overflow: hidden;
-  background: #bbb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at 48% 52%, #4b4d50 0, #17191b 47%, #080809 100%);
 }
 
-.workImage img {
-  object-fit: cover;
-  transition: transform 550ms cubic-bezier(.65, .03, .49, .95), filter 550ms ease;
+.workImageBrand {
+  color: #f2f2ef;
+  font-family: Georgia, serif;
+  font-size: clamp(28px, 3vw, 42px);
+  letter-spacing: -.06em;
+  transition: transform 550ms cubic-bezier(.65, .03, .49, .95);
 }
 
-.workCard:hover .workImage img {
-  filter: saturate(1.12);
+.workCard:hover .workImageBrand {
   transform: scale(1.035);
 }
 
+.workCard small {
+  display: block;
+  margin-top: 8px;
+  opacity: .7;
+}
+
 .companyBlock h2 {
-  margin-bottom: 54px;
+  margin-bottom: 30px;
+}
+
+.companyDescription {
+  margin-bottom: 54px !important;
+  line-height: 1.75;
 }
 
 .companyAddress {
@@ -702,6 +1168,13 @@
 .companyBlock > p {
   margin-top: 54px;
   line-height: 1.45;
+}
+
+.detailEmail {
+  display: inline-block;
+  margin-top: 42px;
+  color: inherit;
+  text-underline-offset: 4px;
 }
 
 .detailLinks,
@@ -773,6 +1246,7 @@
   left: 50%;
   width: 662px;
   transform: translate(-50%, -50%);
+  animation: contactSetEnter 950ms 180ms cubic-bezier(.16, 1, .3, 1) both;
 }
 
 .contactPrompt,
@@ -817,8 +1291,48 @@
 }
 
 @keyframes contentAppear {
-  from { opacity: 0; transform: scale(.985); }
-  to { opacity: 1; transform: scale(1); }
+  from { opacity: 0; transform: translate(-50%, -50%) scale(.985); }
+  to { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+}
+
+@keyframes loadingBarAppear {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes loadingBarProgress {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+@keyframes loadingBarDisappear {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+
+@keyframes loadingCoverReveal {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+
+@keyframes entryControlsReveal {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes gateDeparture {
+  0% { opacity: 1; filter: brightness(1); }
+  55% { opacity: 1; filter: brightness(.18); }
+  100% { opacity: 0; filter: brightness(0); }
+}
+
+@keyframes entryAtmosphereDeparture {
+  from { opacity: 1; transform: scale(1); }
+  to { opacity: 0; transform: scale(1.08); }
+}
+
+@keyframes entryCopyDeparture {
+  to { opacity: 0; filter: blur(6px); transform: translate(-50%, -50%) scale(.94); }
 }
 
 @keyframes worldEnter {
@@ -826,9 +1340,52 @@
   to { opacity: 1; transform: scale(1); }
 }
 
+@keyframes portraitArrival {
+  0% { opacity: 0; filter: brightness(0) contrast(1.8); transform: scale(1.18); }
+  34% { opacity: .14; filter: brightness(.08) contrast(1.6); transform: scale(1.13); }
+  68% { opacity: .78; filter: brightness(.62) contrast(1.18); transform: scale(1.035); }
+  100% { opacity: 1; filter: brightness(.93) contrast(1.02); transform: scale(1); }
+}
+
+@keyframes chromeArrival {
+  from { opacity: 0; filter: blur(8px); }
+  to { opacity: 1; filter: blur(0); }
+}
+
+@keyframes insideArrival {
+  0% { opacity: 0; filter: brightness(0) blur(12px); transform: scale(1.12); }
+  48% { opacity: .6; filter: brightness(.35) blur(5px); }
+  100% { opacity: 1; filter: brightness(1) blur(0); transform: scale(1); }
+}
+
 @keyframes overlayAppear {
   from { opacity: 0; }
   to { opacity: 1; }
+}
+
+@keyframes overlayLeave {
+  from { opacity: 1; filter: blur(0); }
+  to { opacity: 0; filter: blur(12px); transform: scale(1.025); }
+}
+
+@keyframes detailDocumentEnter {
+  from { opacity: 0; transform: translate3d(0, -80px, 0); }
+  to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+
+@keyframes detailDisplayEnter {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes detailControlEnter {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes contactSetEnter {
+  from { opacity: 0; filter: blur(10px); transform: translate(-50%, calc(-50% + 60px)); }
+  to { opacity: 1; filter: blur(0); transform: translate(-50%, -50%); }
 }
 
 @keyframes portraitPulse {
@@ -839,6 +1396,15 @@
 
 @keyframes slowSpin {
   to { transform: rotate(360deg); }
+}
+
+@keyframes chapterRingSpin {
+  from { transform: translate(-50%, -50%) rotate(0deg); }
+  to { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+@keyframes slowSpinReverse {
+  to { transform: rotate(-360deg); }
 }
 
 @keyframes grainShift {
@@ -859,7 +1425,6 @@
 }
 
 @media (max-width: 899px) {
-  .entryRing,
   .entryContent {
     width: 690px;
   }
@@ -891,6 +1456,28 @@
     display: block;
     height: 32px;
     overflow: hidden;
+    transition: opacity 400ms ease, visibility 0s linear 400ms;
+  }
+
+  .compactPrompts.promptsSpeaking {
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 400ms 200ms ease, visibility 0s linear 600ms;
+  }
+
+  .voiceCaption {
+    bottom: 25px;
+    font-size: 13px;
+  }
+
+  .voiceCaptionTitle {
+    margin-bottom: 3px;
+    font-size: 10px;
+  }
+
+  .voiceCaptionCopy {
+    font-size: 13px;
+    line-height: 1.6;
   }
 
   .promptMarquee {
@@ -942,6 +1529,7 @@
   .logo {
     width: 49px;
     height: 44px;
+    font-size: 29px;
   }
 
   .contactLabel {
@@ -959,8 +1547,8 @@
   .returnControl {
     right: 20px;
     bottom: 72px;
-    width: 100px;
-    height: 100px;
+    width: 86px;
+    height: 86px;
     font-size: 15px;
   }
 
@@ -1012,8 +1600,42 @@
   }
 }
 
+@media (min-width: 900px) {
+  .journeyIntroTitle {
+    transform: translateY(-10%);
+  }
+
+  .chapterMedia {
+    top: 54%;
+  }
+
+  .chapterMedia img {
+    filter: saturate(.86) brightness(.78);
+  }
+
+  .chapterTitle {
+    top: 13%;
+    left: 8%;
+    width: min(24vw, 350px);
+  }
+
+  .chapterArrow {
+    top: 76%;
+    left: 69%;
+  }
+}
+
 @media (max-width: 700px) {
-  .entryRing,
+  .journeyScroller,
+  .detailOverlay {
+    scrollbar-width: none;
+  }
+
+  .journeyScroller::-webkit-scrollbar,
+  .detailOverlay::-webkit-scrollbar {
+    display: none;
+  }
+
   .entryContent {
     width: 690px;
   }
@@ -1055,6 +1677,7 @@
     left: 0;
     width: 76vw;
     max-width: 340px;
+    font-size: clamp(54px, 12vw, 84px);
   }
 
   .chapterNumber {
@@ -1075,6 +1698,8 @@
 
   .detailTitle {
     width: 100vw;
+    min-height: 220px;
+    font-size: clamp(50px, 12vw, 78px);
   }
 
   .detailBody {
@@ -1135,8 +1760,19 @@
     line-height: 25.6px;
   }
 
+  .contactAddressLine {
+    display: block;
+  }
+
   .contactLinks {
     margin-top: 30px;
+  }
+}
+
+@media (max-width: 600px) {
+  .detailBackdrop {
+    mask-image: url("/sites/homunculus-jp-1def24f0/root-8a5edab2/journey/s2blurMask_sp.webp");
+    -webkit-mask-image: url("/sites/homunculus-jp-1def24f0/root-8a5edab2/journey/s2blurMask_sp.webp");
   }
 }
 
@@ -1146,6 +1782,7 @@
   .insideControl > img,
   .returnControl > img,
   .organicTexture,
+  .promptWave,
   .promptMarquee {
     animation: none;
   }
@@ -1153,4 +1790,35 @@
   .journeyScroller {
     scroll-behavior: auto;
   }
+}
+
+
+/* Standalone /notes/[slug] instant display & CJK editorial font fallbacks */
+.experience {
+  --jp-font: "Noto Sans SC", "Noto Sans JP", "PingFang SC", "Microsoft YaHei", "Yu Gothic", sans-serif;
+  --editorial-font: "Noto Serif SC", "Zen Old Mincho", "Songti SC", "Yu Mincho", serif;
+}
+
+.detailOverlayInstant {
+  background: #071318;
+  animation: none;
+}
+
+.detailOverlayInstant .detailBackdrop {
+  background-color: #071318;
+  background-image:
+    linear-gradient(rgba(2, 12, 18, .22), rgba(2, 12, 18, .28)),
+    url("/sites/homunculus-jp-1def24f0/root-8a5edab2/textures/bgTile3.webp");
+  background-position: center;
+  background-size: cover, 620px 620px;
+  mask: none;
+  -webkit-mask: none;
+  filter: saturate(.82) brightness(.58) contrast(1.22);
+  animation: none;
+}
+
+.detailOverlayInstant .detailDocument,
+.detailOverlayInstant .closeControl {
+  opacity: 1;
+  animation: none;
 }

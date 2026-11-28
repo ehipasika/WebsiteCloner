@@ -1,40 +1,51 @@
 "use client";
 
+import { Fragment } from "react";
 import Image from "next/image";
 
+import { siteCopy } from "@/content/siteCopy";
 import styles from "./Homunculus.module.css";
 
 const ASSET_ROOT = "/sites/homunculus-jp-1def24f0/root-8a5edab2";
 
 type ContactOverlayProps = {
+  closing?: boolean;
   onClose: () => void;
 };
 
 const externalProps = { target: "_blank", rel: "noreferrer noopener" } as const;
 
-export function ContactOverlay({ onClose }: ContactOverlayProps) {
+export function ContactOverlay({ closing = false, onClose }: ContactOverlayProps) {
+  const copy = siteCopy.contact;
+
   return (
-    <section className={styles.contactOverlay} role="dialog" aria-modal="true" aria-labelledby="contact-title">
-      <button className={styles.closeControl} type="button" onClick={onClose} aria-label="Close contact information">
+    <section className={`${styles.contactOverlay} ${closing ? styles.overlayLeaving : ""}`} role="dialog" aria-modal="true" aria-labelledby="contact-title">
+      <button className={styles.closeControl} type="button" onClick={onClose} aria-label={copy.closeAriaLabel}>
         <Image src={`${ASSET_ROOT}/chrome/detail_close.webp`} alt="" fill sizes="40px" />
       </button>
       <div className={styles.contactSet}>
-        <p id="contact-title" className={styles.contactPrompt}>下記のメールアドレスよりお問い合わせください</p>
-        <a className={styles.contactEmail} href="mailto:info@homunculus.jp">info@homunculus.jp</a>
+        <p id="contact-title" className={styles.contactPrompt}>{copy.prompt}</p>
+        <a className={styles.contactEmail} href={`mailto:${copy.email}`}>{copy.email}</a>
         <address className={styles.contactAddress}>
-          <strong>株式会社ホムンクルス</strong>
+          <strong>{copy.companyName}</strong>
           <br />
-          〒151-0051 東京都渋谷区千駄ヶ谷5-4-9 第20スカイビル 401
+          {copy.addressLines.map((line, index) => (
+            <Fragment key={line}>
+              <span className={styles.contactAddressLine}>{line}</span>
+              {index < copy.addressLines.length - 1 ? " " : null}
+            </Fragment>
+          ))}
         </address>
-        <nav className={styles.contactLinks} aria-label="Company links">
-          <a href="https://maps.google.com/?q=5-4-9+Sendagaya+Shibuya-ku+Tokyo" {...externalProps}>Map</a>
-          <span>/</span>
-          <a href="https://www.facebook.com/homunculus.jp/" {...externalProps}>Facebook</a>
-          <span>/</span>
-          <a href="https://x.com/homunculusjp" {...externalProps}>X</a>
-          <span>/</span>
-          <a href="https://note.com/homunculus_inc" {...externalProps}>note</a>
-        </nav>
+        {copy.links.length > 0 ? (
+          <nav className={styles.contactLinks} aria-label={copy.linksLabel}>
+            {copy.links.map((link, index) => (
+              <Fragment key={link.href}>
+                {index > 0 ? <span>/</span> : null}
+                <a href={link.href} {...externalProps}>{link.label}</a>
+              </Fragment>
+            ))}
+          </nav>
+        ) : null}
       </div>
     </section>
   );

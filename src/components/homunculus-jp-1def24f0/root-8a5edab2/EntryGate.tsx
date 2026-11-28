@@ -2,56 +2,97 @@
 
 import { useEffect, useState } from "react";
 
+import { siteCopy } from "@/content/siteCopy";
+import { EntryAtmosphere } from "./EntryAtmosphere";
 import styles from "./Homunculus.module.css";
 
+const ASSET_ROOT = "/sites/homunculus-jp-1def24f0/root-8a5edab2";
+const CRITICAL_ASSETS = [
+  `${ASSET_ROOT}/models/face.glb`,
+  `${ASSET_ROOT}/models/eye.glb`,
+  `${ASSET_ROOT}/models/tooth.glb`,
+  `${ASSET_ROOT}/models/outline8.glb`,
+  `${ASSET_ROOT}/textures/diffuse.webp`,
+  `${ASSET_ROOT}/textures/diffuseCol.webp`,
+  `${ASSET_ROOT}/textures/face_mask.png`,
+  `${ASSET_ROOT}/textures/eye_diffuse.jpg`,
+  `${ASSET_ROOT}/textures/hitomi.png`,
+  `${ASSET_ROOT}/textures/tooth.webp`,
+] as const;
+
+type EntryPhase = "loading" | "revealing" | "ready";
+
 type EntryGateProps = {
+  onBeginSound: (soundEnabled: boolean) => void;
   onEnter: (soundEnabled: boolean) => void;
 };
 
-export function EntryGate({ onEnter }: EntryGateProps) {
-  const [progress, setProgress] = useState(0);
+export function EntryGate({ onBeginSound, onEnter }: EntryGateProps) {
+  const [phase, setPhase] = useState<EntryPhase>("loading");
+  const [isLeaving, setIsLeaving] = useState(false);
 
   useEffect(() => {
-    const startedAt = performance.now();
-    let animationFrame = 0;
+    const controller = new AbortController();
+    let readyTimer = 0;
+    let maxWaitTimer = 0;
+    const minimumDisplay = new Promise<void>((resolve) => {
+      readyTimer = window.setTimeout(resolve, 650);
+    });
+    const maxPreloadWait = new Promise<void>((resolve) => {
+      maxWaitTimer = window.setTimeout(resolve, 3500);
+    });
+    const preload = Promise.allSettled(
+      CRITICAL_ASSETS.map(async (source) => {
+        const response = await fetch(source, { cache: "force-cache", signal: controller.signal });
+        if (!response.ok) throw new Error(`Unable to preload ${source}`);
+        await response.arrayBuffer();
+      }),
+    );
 
-    const advance = (now: number) => {
-      const nextProgress = Math.min(100, Math.round(((now - startedAt) / 650) * 100));
-      setProgress(nextProgress);
+    void Promise.all([minimumDisplay, Promise.race([preload, maxPreloadWait])]).then(() => {
+      if (controller.signal.aborted) return;
+      setPhase("revealing");
+      readyTimer = window.setTimeout(() => setPhase("ready"), 750);
+    });
 
-      if (nextProgress < 100) {
-        animationFrame = requestAnimationFrame(advance);
-      }
+    return () => {
+      controller.abort();
+      window.clearTimeout(readyTimer);
+      window.clearTimeout(maxWaitTimer);
     };
-
-    animationFrame = requestAnimationFrame(advance);
-    return () => cancelAnimationFrame(animationFrame);
   }, []);
 
+  const enter = (soundEnabled: boolean) => {
+    if (isLeaving || phase !== "ready") return;
+    onBeginSound(soundEnabled);
+    setIsLeaving(true);
+    window.setTimeout(() => onEnter(soundEnabled), 720);
+  };
+
   return (
-    <section className={styles.entryGate} aria-label="Enter homunculus">
-      <div className={styles.entryHaze} aria-hidden="true" />
-      <div className={styles.entryRing} aria-hidden="true" />
-      {progress < 100 ? (
-        <div className={styles.loader} aria-live="polite">
-          <span>{progress.toString().padStart(3, "0")}</span>
-          <span className={styles.loaderTrack}>
-            <span className={styles.loaderFill} data-progress={Math.floor(progress / 10)} />
-          </span>
-        </div>
-      ) : (
-        <div className={styles.entryContent}>
-          <p className={styles.entryBrand}>homunculus Inc.</p>
-          <button className={styles.soundEntry} type="button" onClick={() => onEnter(true)}>
-            <span className={styles.enterLabel}>Enter</span>
-            <span className={styles.soundChoice}>with Sound</span>
-          </button>
-          <button className={styles.silentEntry} type="button" onClick={() => onEnter(false)}>
-            without Sound
-          </button>
-        </div>
-      )}
+    <section
+      className={`${styles.entryGate} ${styles[`entryGate_${phase}`]} ${isLeaving ? styles.entryGateLeaving : ""}`}
+      aria-label={siteCopy.entry.regionLabel}
+      aria-busy={phase !== "ready"}
+    >
+      <EntryAtmosphere />
+
+      <div className={styles.entryLoadingCover} aria-hidden={phase === "ready"}>
+        <span className={styles.loaderTrack}>
+          <span className={styles.loaderFill} />
+        </span>
+      </div>
+
+      <div className={styles.entryContent}>
+        <p className={styles.entryBrand}>{siteCopy.entry.brand}</p>
+        <button className={styles.soundEntry} type="button" onClick={() => enter(true)} disabled={phase !== "ready" || isLeaving}>
+          <span className={styles.enterLabel}>{siteCopy.entry.enterLabel}</span>
+          <span className={styles.soundChoice}>{siteCopy.entry.withSoundLabel}</span>
+        </button>
+        <button className={styles.silentEntry} type="button" onClick={() => enter(false)} disabled={phase !== "ready" || isLeaving}>
+          {siteCopy.entry.withoutSoundLabel}
+        </button>
+      </div>
     </section>
   );
 }
-

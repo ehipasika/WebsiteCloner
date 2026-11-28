@@ -1,59 +1,130 @@
 "use client";
 
 import Image from "next/image";
-import { useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 
+import { siteCopy } from "@/content/siteCopy";
+import { MotionPortrait } from "./MotionPortrait";
+import { WebGLFace } from "./WebGLFace";
+import { VOICE_CUES, type VoiceCue, type VoiceRuntimeState } from "./voiceCues";
 import styles from "./Homunculus.module.css";
 
 const ASSET_ROOT = "/sites/homunculus-jp-1def24f0/root-8a5edab2";
-const INITIAL_PROMPTS = ["Policy #3", "Feature #1", "Origin #1", "Attitude #1"];
 
 type WorldStageProps = {
   onInside: () => void;
+  soundEnabled: boolean;
 };
 
-export function WorldStage({ onInside }: WorldStageProps) {
-  const [prompts, setPrompts] = useState(INITIAL_PROMPTS);
-  const [isPulsing, setIsPulsing] = useState(false);
-  const pulseTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+export function WorldStage({ onInside, soundEnabled }: WorldStageProps) {
+  const [activeCue, setActiveCue] = useState<VoiceCue | null>(null);
+  const [portraitVariant, setPortraitVariant] = useState(0);
+  const stageRef = useRef<HTMLElement>(null);
+  const audioRef = useRef<HTMLAudioElement>(null);
+  const audioContextRef = useRef<AudioContext | null>(null);
+  const gainNodeRef = useRef<GainNode | null>(null);
+  const voiceRuntimeRef = useRef<VoiceRuntimeState>({
+    active: false,
+    analyser: null,
+    spectrum: new Uint8Array(512),
+    cueId: null,
+  });
 
-  useEffect(() => () => {
-    if (pulseTimer.current) clearTimeout(pulseTimer.current);
+  const finishVoice = useCallback(() => {
+    voiceRuntimeRef.current.active = false;
+    voiceRuntimeRef.current.cueId = null;
+    setActiveCue(null);
   }, []);
 
-  const rotatePrompts = (index: number) => {
-    setPrompts((current) => current.map((_, itemIndex) => current[(itemIndex + index + 1) % current.length]));
-    setIsPulsing(false);
-    requestAnimationFrame(() => setIsPulsing(true));
-    if (pulseTimer.current) clearTimeout(pulseTimer.current);
-    pulseTimer.current = setTimeout(() => setIsPulsing(false), 500);
-  };
+  useEffect(() => {
+    const gain = gainNodeRef.current;
+    if (gain) gain.gain.value = soundEnabled ? 1 : 0;
+  }, [soundEnabled]);
+
+  useEffect(() => () => {
+    audioRef.current?.pause();
+    void audioContextRef.current?.close();
+    voiceRuntimeRef.current.active = false;
+  }, []);
+
+  const ensureAudioGraph = useCallback(() => {
+    const audio = audioRef.current;
+    if (!audio) return null;
+    if (audioContextRef.current && voiceRuntimeRef.current.analyser) return audioContextRef.current;
+
+    const context = new AudioContext();
+    const source = context.createMediaElementSource(audio);
+    const analyser = context.createAnalyser();
+    const gain = context.createGain();
+    analyser.fftSize = 1024;
+    analyser.smoothingTimeConstant = .1;
+    gain.gain.value = soundEnabled ? 1 : 0;
+    source.connect(analyser);
+    analyser.connect(gain);
+    gain.connect(context.destination);
+    audioContextRef.current = context;
+    gainNodeRef.current = gain;
+    voiceRuntimeRef.current.analyser = analyser;
+    voiceRuntimeRef.current.spectrum = new Uint8Array(analyser.frequencyBinCount);
+    return context;
+  }, [soundEnabled]);
+
+  const playCue = useCallback(async (cue: VoiceCue, index: number) => {
+    if (voiceRuntimeRef.current.active) return;
+    const audio = audioRef.current;
+    if (!audio) return;
+
+    try {
+      const context = ensureAudioGraph();
+      if (!context) return;
+      await context.resume();
+      audio.src = cue.source;
+      audio.currentTime = 0;
+      voiceRuntimeRef.current.active = true;
+      voiceRuntimeRef.current.cueId = cue.id;
+      setPortraitVariant(index);
+      setActiveCue(cue);
+      await audio.play();
+    } catch (error) {
+      finishVoice();
+      console.error("Homunculus voice playback failed", error);
+    }
+  }, [ensureAudioGraph, finishVoice]);
+
+  const isSpeaking = activeCue !== null;
 
   return (
-    <section className={styles.worldStage} aria-label="Interactive portrait world">
-      <picture className={`${styles.worldPlate} ${isPulsing ? styles.worldPulse : ""}`}>
-        <source media="(max-width: 899px)" srcSet={`${ASSET_ROOT}/captures/target-mobile-canvas.png`} />
-        <img src={`${ASSET_ROOT}/captures/target-desktop-canvas.png`} alt="A monochrome digital human portrait" />
-      </picture>
+    <section className={styles.worldStage} aria-label={siteCopy.world.regionLabel} ref={stageRef}>
+      <audio ref={audioRef} preload="auto" onEnded={finishVoice} onError={finishVoice} aria-hidden="true" />
+      <div className={styles.worldPlate}>
+        <MotionPortrait containerRef={stageRef} morphing={isSpeaking} variant={portraitVariant} />
+        <WebGLFace containerRef={stageRef} morphing={isSpeaking} voiceRuntimeRef={voiceRuntimeRef} />
+      </div>
       <div className={styles.sand} aria-hidden="true" />
 
-      <nav className={styles.desktopPrompts} aria-label="Portrait prompts">
-        {prompts.map((prompt, index) => (
-          <button key={`${prompt}-${index}`} type="button" onClick={() => rotatePrompts(index)}>
-            <Image src={`${ASSET_ROOT}/chrome/top_navi_wave.webp`} alt="" width={25} height={14} />
-            <span>{prompt}</span>
+      <nav className={`${styles.desktopPrompts} ${isSpeaking ? styles.promptsSpeaking : ""}`} aria-label={siteCopy.world.promptsLabel}>
+        {VOICE_CUES.map((cue, index) => (
+          <button key={cue.id} type="button" onClick={() => void playCue(cue, index)} disabled={isSpeaking}>
+            <span className={styles.promptWave} aria-hidden="true" />
+            <span>{cue.label}</span>
           </button>
         ))}
       </nav>
 
-      <nav className={styles.compactPrompts} aria-label="Portrait prompts">
+      <nav className={`${styles.compactPrompts} ${isSpeaking ? styles.promptsSpeaking : ""}`} aria-label={siteCopy.world.promptsLabel}>
         <div className={styles.promptMarquee}>
           {[0, 1, 2].map((setIndex) => (
             <div className={styles.promptSet} key={setIndex} aria-hidden={setIndex > 0}>
-              {prompts.map((prompt, index) => (
-                <button key={`${setIndex}-${prompt}-${index}`} type="button" onClick={() => rotatePrompts(index)} tabIndex={setIndex > 0 ? -1 : 0}>
-                  <Image src={`${ASSET_ROOT}/chrome/top_navi_wave.webp`} alt="" width={25} height={14} />
-                  <span>{prompt}</span>
+              {VOICE_CUES.map((cue, index) => (
+                <button
+                  key={`${setIndex}-${cue.id}`}
+                  type="button"
+                  onClick={() => void playCue(cue, index)}
+                  disabled={isSpeaking}
+                  tabIndex={setIndex > 0 ? -1 : 0}
+                >
+                  <span className={styles.promptWave} aria-hidden="true" />
+                  <span>{cue.label}</span>
                 </button>
               ))}
             </div>
@@ -61,11 +132,20 @@ export function WorldStage({ onInside }: WorldStageProps) {
         </div>
       </nav>
 
-      <button className={styles.insideControl} type="button" onClick={onInside} aria-label="Enter inside homunculus">
+      <div className={`${styles.voiceCaption} ${isSpeaking ? styles.voiceCaptionVisible : ""}`} aria-live="polite">
+        <span className={styles.voiceCaptionTitle}>{activeCue?.label ?? ""}</span>
+        <p className={styles.voiceCaptionCopy}>{activeCue?.caption ?? ""}</p>
+      </div>
+
+      <button
+        className={styles.insideControl}
+        type="button"
+        onClick={onInside}
+        aria-label={siteCopy.world.insideAriaLabel}
+      >
         <Image className={styles.insideRingImage} src={`${ASSET_ROOT}/chrome/top_go_ring.png`} alt="" fill sizes="124px" />
-        <span>Inside</span>
+        <span>{siteCopy.world.insideLabel}</span>
       </button>
     </section>
   );
 }
-

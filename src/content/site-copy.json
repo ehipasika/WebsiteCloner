@@ -1,0 +1,119 @@
+{
+  "metadata": {
+    "title": "ehipasika的游乐场",
+    "description": "游戏艺术与设计 - ehipasika",
+    "language": "zh-CN"
+  },
+  "entry": {
+    "regionLabel": "进入ehipasika的游乐场",
+    "brand": "ehipasika",
+    "enterLabel": "Enter",
+    "withSoundLabel": "with Sound",
+    "withoutSoundLabel": "without Sound"
+  },
+  "world": {
+    "regionLabel": "ehipasika 互动世界",
+    "promptsLabel": "创作主题",
+    "insideLabel": "Inside",
+    "insideAriaLabel": "进入 ehipasika 的世界",
+    "voiceCues": [
+      {
+        "id": "attitude-3",
+        "label": "01 构境",
+        "title": "构境",
+        "caption": "以光影写山河，以声息造万象。世界虽出于虚构，众缘和合，便足以使人信其为真。"
+      },
+      {
+        "id": "attitude-2",
+        "label": "02 制则",
+        "title": "制则",
+        "caption": "为天地立法，为众生定序。规则彼此相依，牵一而动全局，正如诸法缘起，无一孤生。"
+      },
+      {
+        "id": "policy-2",
+        "label": "03 塑生",
+        "title": "塑生",
+        "caption": "赋角色以形貌、欲念与命途，使玩家借他身历百世。身份皆是暂名，聚散之间，本无定我。"
+      },
+      {
+        "id": "policy-1",
+        "label": "04 成验",
+        "title": "成验",
+        "caption": "游戏之成，不止于胜负，贵在使人经幻见真。入局而不迷，出局而有悟，乃于万象流转中，照见空性。"
+      }
+    ]
+  },
+  "chrome": {
+    "contactLabel": "联系 ehipasika",
+    "contactAriaLabel": "查看 ehipasika 的联系方式",
+    "soundOnLabel": "Sound On",
+    "soundOffLabel": "Sound"
+  },
+  "journey": {
+    "regionLabel": "ehipasika 的创作空间",
+    "introTitle": "ehipasika Inc.",
+    "introSubtitleLines": ["Game Design/", "Art/Coding"],
+    "returnLabel": "Return",
+    "openDetailPrefix": "查看",
+    "contactLabel": "联系 ehipasika",
+    "contactAriaLabel": "联系 ehipasika",
+    "chapters": [
+      {
+        "number": "#001",
+        "title": "我是谁",
+        "posterAsset": "1_video.webp",
+        "videoAsset": "1_video.mp4",
+        "detail": "who"
+      },
+      {
+        "number": "#002",
+        "title": "我的项目",
+        "posterAsset": "2_video.webp",
+        "videoAsset": "2_video.mp4",
+        "detail": "works"
+      },
+      {
+        "number": "#003",
+        "title": "我的博客",
+        "posterAsset": "3_video.webp",
+        "videoAsset": "3_video.mp4",
+        "detail": "company"
+      }
+    ]
+  },
+  "details": {
+    "titles": {
+      "who": { "display": "关于 ehipasika" },
+      "works": { "display": "我的项目" },
+      "company": { "display": "我的博客" }
+    },
+    "closePrefix": "关闭",
+    "who": {
+      "heading": "关于 ehipasika",
+      "primaryCopy": "ehipasika 是一个围绕游戏艺术与设计展开的个人创作空间。这里关注世界构建、规则设计、角色塑造与体验表达。",
+      "secondaryCopy": "从构境、制则、塑生到成验，探索如何让想象成为可以进入、感受和思考的世界。"
+    },
+    "works": {
+      "heading": "我的项目",
+      "primaryCopy": "ehipasika 的游乐场是一个游戏艺术与互动设计的线上实验。",
+      "secondaryCopy": "在这里，视觉、声音和交互共同构成一个可以探索的空间。",
+      "items": [
+        { "title": "ehipasika 的游乐场", "description": "游戏艺术与互动设计的线上实验", "href": "/" }
+      ]
+    },
+    "company": {
+      "heading": "ehipasika 的创作方式",
+      "description": "以游戏和互动为媒介，记录从概念、规则到视听体验的探索过程。欢迎交流创意与合作。",
+      "imageAlt": "Microscopic organic structures"
+    }
+  },
+  "contact": {
+    "closeAriaLabel": "关闭联系方式",
+    "prompt": "请给我发邮件吧",
+    "email": "ehipasika@gmail.com",
+    "companyName": "ehipasika's playground",
+    "addressLines": ["〒510180", "广州市广州大学桂花岗校区", "2号楼808室"],
+    "linksLabel": "ehipasika 的其他链接",
+    "links": []
+  }
+}

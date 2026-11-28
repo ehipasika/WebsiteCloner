@@ -1,14 +1,12 @@
 "use client";
 
-import Image from "next/image";
-
+import { siteCopy } from "@/content/siteCopy";
 import styles from "./Homunculus.module.css";
-
-const ASSET_ROOT = "/sites/homunculus-jp-1def24f0/root-8a5edab2";
 
 type SiteChromeProps = {
   soundEnabled: boolean;
   onContact: () => void;
+  onContactFocusChange?: (active: boolean) => void;
   onToggleSound: () => void;
   hideSound?: boolean;
 };
@@ -16,28 +14,31 @@ type SiteChromeProps = {
 export function SiteChrome({
   soundEnabled,
   onContact,
+  onContactFocusChange,
   onToggleSound,
   hideSound = false,
 }: SiteChromeProps) {
   return (
     <div className={styles.siteChrome}>
-      <button className={styles.brandControl} type="button" onClick={onContact} aria-label="Open contact information">
-        <Image
-          className={styles.logo}
-          src={`${ASSET_ROOT}/chrome/head_logo.webp`}
-          alt="homunculus"
-          width={57}
-          height={51}
-          priority
-        />
+      <button
+        className={styles.brandControl}
+        type="button"
+        onClick={onContact}
+        onFocus={() => onContactFocusChange?.(true)}
+        onBlur={() => onContactFocusChange?.(false)}
+        onPointerEnter={() => onContactFocusChange?.(true)}
+        onPointerLeave={() => onContactFocusChange?.(false)}
+        aria-label={siteCopy.chrome.contactAriaLabel}
+      >
+        <span className={styles.logo} aria-hidden="true">e.</span>
         <span className={styles.contactLabel}>
           <span aria-hidden="true">/</span>
-          Contact
+          {siteCopy.chrome.contactLabel}
         </span>
       </button>
       {!hideSound ? (
         <button className={styles.soundControl} type="button" onClick={onToggleSound} aria-pressed={soundEnabled}>
-          {soundEnabled ? "Sound On" : "Sound"}
+          {soundEnabled ? siteCopy.chrome.soundOnLabel : siteCopy.chrome.soundOffLabel}
         </button>
       ) : null}
     </div>

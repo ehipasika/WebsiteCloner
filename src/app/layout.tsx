@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import "katex/dist/katex.min.css";
+import { siteCopy } from "@/content/siteCopy";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -13,8 +15,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "homunculus Inc.",
-  description: "Digital Design & Development — homunculus Inc.",
+  title: siteCopy.metadata.title,
+  description: siteCopy.metadata.description,
 };
 
 export default function RootLayout({
@@ -24,8 +26,10 @@ export default function RootLayout({
 }>) {
   return (
     <html
-      lang="ja"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      lang={siteCopy.metadata.language}
+      translate="no"
+      suppressHydrationWarning
+      className={`${geistSans.variable} ${geistMono.variable} notranslate h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">{children}</body>
     </html>
