@@ -1,9 +1,9 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useRef } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 
-import type { NoteDetail } from "@/lib/notes/types";
+import type { NoteDetail, RenderedWikiSubPage } from "@/lib/notes/types";
 
 import blogStyles from "./BlogProse.module.css";
 import styles from "./Homunculus.module.css";
@@ -26,6 +26,57 @@ export function DevNoteReader({
   onSelectNote,
 }: DevNoteReaderProps) {
   const proseRef = useRef<HTMLDivElement | null>(null);
+  const [wikiPageState, setWikiPageState] = useState<{
+    noteSlug: string;
+    pageSlug: string | null;
+  }>(() => ({
+    noteSlug: note?.meta.slug ?? "",
+    pageSlug:
+      typeof window !== "undefined"
+        ? new URLSearchParams(window.location.search).get("page")
+        : null,
+  }));
+
+  const activeWikiPageSlug =
+    note && wikiPageState.noteSlug === note.meta.slug ? wikiPageState.pageSlug : null;
+
+  const flatWikiPages = useMemo<RenderedWikiSubPage[]>(() => {
+    if (!note?.wiki?.sections) return [];
+    return note.wiki.sections.flatMap((section) => section.pages);
+  }, [note]);
+
+  const activeWikiPage = useMemo<RenderedWikiSubPage | null>(() => {
+    if (!activeWikiPageSlug || flatWikiPages.length === 0) return null;
+    return (
+      flatWikiPages.find(
+        (page) => page.slug.toLowerCase() === activeWikiPageSlug.toLowerCase(),
+      ) ?? null
+    );
+  }, [activeWikiPageSlug, flatWikiPages]);
+
+  const selectWikiPage = useCallback(
+    (pageSlug: string | null) => {
+      if (!note) return;
+      setWikiPageState({ noteSlug: note.meta.slug, pageSlug });
+      if (typeof window !== "undefined") {
+        const url = new URL(window.location.href);
+        if (pageSlug) {
+          url.searchParams.set("page", pageSlug);
+        } else {
+          url.searchParams.delete("page");
+        }
+        window.history.replaceState(null, "", `${url.pathname}${url.search}`);
+      }
+      proseRef.current?.closest("section[role='dialog']")?.scrollTo({
+        top: 0,
+        behavior: "smooth",
+      });
+    },
+    [note],
+  );
+
+  const displayedHtml = activeWikiPage ? activeWikiPage.html : (note?.html ?? "");
+  const displayedToc = activeWikiPage ? activeWikiPage.toc : (note?.toc ?? []);
 
   useEffect(() => {
     const container = proseRef.current;
@@ -83,12 +134,23 @@ export function DevNoteReader({
     return () => {
       cancelled = true;
     };
-  }, [note]);
+  }, [note, displayedHtml]);
 
   const handleProseClick = (event: React.MouseEvent<HTMLDivElement>) => {
     if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
 
     const target = event.target as HTMLElement | null;
+
+    const wikiAnchor = target?.closest<HTMLAnchorElement>("a[data-wiki-page]");
+    if (wikiAnchor) {
+      const wikiPageSlug = wikiAnchor.getAttribute("data-wiki-page");
+      if (wikiPageSlug) {
+        event.preventDefault();
+        selectWikiPage(wikiPageSlug);
+        return;
+      }
+    }
+
     const anchor = target?.closest<HTMLAnchorElement>("a[data-note-slug]");
     if (!anchor) return;
 
@@ -125,6 +187,21 @@ export function DevNoteReader({
     );
   }
 
+  const wikiSections = note.wiki?.sections ?? [];
+  const isWiki = wikiSections.length > 0;
+  const activeWikiIndex = activeWikiPage
+    ? flatWikiPages.findIndex((p) => p.slug === activeWikiPage.slug)
+    : -1;
+  const prevWikiPage = activeWikiIndex > 0 ? flatWikiPages[activeWikiIndex - 1] : null;
+  const nextWikiPage =
+    activeWikiIndex >= 0 && activeWikiIndex < flatWikiPages.length - 1
+      ? flatWikiPages[activeWikiIndex + 1]
+      : null;
+
+  const displayTitle = activeWikiPage ? activeWikiPage.title : note.meta.title;
+  const displayIcon = activeWikiPage ? activeWikiPage.icon : note.meta.icon;
+  const displayReadingTime = activeWikiPage ? activeWikiPage.readingTime : note.meta.readingTime;
+
   return (
     <div className={blogStyles.notesBlock}>
       <div className={blogStyles.readerToolbar}>
@@ -142,39 +219,61 @@ export function DevNoteReader({
           >
             {note.meta.category}
           </button>
+          {activeWikiPage ? (
+            <>
+              <span className={blogStyles.breadcrumbSlash} aria-hidden="true">
+                /
+              </span>
+              <button
+                type="button"
+                className={blogStyles.backButton}
+                onClick={() => selectWikiPage(null)}
+              >
+                {note.meta.title}
+              </button>
+            </>
+          ) : null}
         </div>
         <Link
           className={blogStyles.permalink}
-          href={`/notes/${encodeURIComponent(note.meta.slug)}`}
+          href={
+            activeWikiPage
+              ? `/notes/${encodeURIComponent(note.meta.slug)}?page=${encodeURIComponent(activeWikiPage.slug)}`
+              : `/notes/${encodeURIComponent(note.meta.slug)}`
+          }
         >
-          /notes/{note.meta.slug} ↗
+          /notes/{note.meta.slug}
+          {activeWikiPage ? `?page=${activeWikiPage.slug}` : ""} ↗
         </Link>
       </div>
 
       <header className={blogStyles.readerHeader}>
         <span className={styles.detailRule} aria-hidden="true" />
-        {note.meta.cover ? (
+        {!activeWikiPage && note.meta.cover ? (
           <figure className={blogStyles.readerCover}>
             {/* eslint-disable-next-line @next/next/no-img-element -- external/proxied Notion cover asset */}
             <img src={note.meta.cover} alt={note.meta.title} loading="eager" />
           </figure>
         ) : null}
         <h1 className={blogStyles.readerTitle}>
-          {note.meta.icon && !note.meta.icon.startsWith("http") && !note.meta.icon.startsWith("/") ? (
+          {displayIcon && !displayIcon.startsWith("http") && !displayIcon.startsWith("/") ? (
             <span className={blogStyles.noteIcon} aria-hidden="true">
-              {note.meta.icon}
+              {displayIcon}
             </span>
           ) : null}
-          {note.meta.title}
+          {displayTitle}
         </h1>
         <div className={blogStyles.readerMeta}>
           <time dateTime={note.meta.date}>{note.meta.date}</time>
           <span className={blogStyles.noteCategoryBadge}>{note.meta.category}</span>
+          {isWiki ? (
+            <span className={blogStyles.wikiBadge}>WIKI · {flatWikiPages.length} 篇</span>
+          ) : null}
           {note.meta.subCategory ? <span>{note.meta.subCategory}</span> : null}
           {note.meta.updated && note.meta.updated !== note.meta.date ? (
             <span>updated {note.meta.updated}</span>
           ) : null}
-          <span>{note.meta.readingTime} min read</span>
+          <span>{displayReadingTime} min read</span>
         </div>
         {note.meta.tags.length > 0 ? (
           <div className={blogStyles.noteTags}>
@@ -187,11 +286,63 @@ export function DevNoteReader({
         ) : null}
       </header>
 
-      {note.toc.length >= 2 ? (
+      {isWiki ? (
+        <details className={blogStyles.wikiDrawer} open={Boolean(activeWikiPage)}>
+          <summary className={blogStyles.wikiDrawerSummary}>
+            <span className={blogStyles.wikiDrawerLabel}>
+              WIKI 专题目录 · 共 {flatWikiPages.length} 篇
+            </span>
+            <span className={blogStyles.wikiDrawerCurrent}>
+              当前：{activeWikiPage ? activeWikiPage.title : "总览"}
+            </span>
+          </summary>
+          <div className={blogStyles.wikiDrawerBody}>
+            <div className={blogStyles.wikiDrawerOverviewRow}>
+              <button
+                type="button"
+                className={`${blogStyles.wikiDrawerItem} ${
+                  !activeWikiPage ? blogStyles.wikiDrawerItemActive : ""
+                }`}
+                onClick={() => selectWikiPage(null)}
+              >
+                {note.meta.icon && !note.meta.icon.startsWith("http") ? `${note.meta.icon} ` : ""}
+                总览 · {note.meta.title}
+              </button>
+            </div>
+            {wikiSections.map((section) => (
+              <div key={section.id} className={blogStyles.wikiDrawerSection}>
+                <p className={blogStyles.wikiDrawerSectionTitle}>
+                  {section.title} ({section.pages.length})
+                </p>
+                <div className={blogStyles.wikiDrawerGrid}>
+                  {section.pages.map((sub) => {
+                    const isCurrent = activeWikiPage?.slug === sub.slug;
+                    return (
+                      <button
+                        key={sub.id}
+                        type="button"
+                        className={`${blogStyles.wikiDrawerItem} ${
+                          isCurrent ? blogStyles.wikiDrawerItemActive : ""
+                        }`}
+                        onClick={() => selectWikiPage(sub.slug)}
+                      >
+                        {sub.icon ? `${sub.icon} ` : ""}
+                        {sub.title}
+                      </button>
+                    );
+                  })}
+                </div>
+              </div>
+            ))}
+          </div>
+        </details>
+      ) : null}
+
+      {displayedToc.length >= 2 ? (
         <nav className={blogStyles.tocBox} aria-label="Table of contents">
           <p className={blogStyles.tocHeading}>Contents</p>
           <ul className={blogStyles.tocList}>
-            {note.toc.map((item) => (
+            {displayedToc.map((item) => (
               <li
                 key={item.id}
                 className={`${blogStyles.tocItem} ${
@@ -209,10 +360,53 @@ export function DevNoteReader({
         ref={proseRef}
         className={blogStyles.blogProse}
         onClick={handleProseClick}
-        dangerouslySetInnerHTML={{ __html: note.html }}
+        dangerouslySetInnerHTML={{ __html: displayedHtml }}
       />
 
-      {note.backlinks.length > 0 || note.prev || note.next ? (
+      {activeWikiPage ? (
+        <footer className={blogStyles.readerFooter}>
+          <nav className={blogStyles.adjacentNav} aria-label="Wiki chapter navigation">
+            {prevWikiPage ? (
+              <button
+                type="button"
+                className={blogStyles.adjacentButton}
+                onClick={() => selectWikiPage(prevWikiPage.slug)}
+              >
+                <span className={blogStyles.adjacentLabel}>← 上一节</span>
+                <span className={blogStyles.adjacentTitle}>{prevWikiPage.title}</span>
+              </button>
+            ) : (
+              <button
+                type="button"
+                className={blogStyles.adjacentButton}
+                onClick={() => selectWikiPage(null)}
+              >
+                <span className={blogStyles.adjacentLabel}>← 返回专题总览</span>
+                <span className={blogStyles.adjacentTitle}>{note.meta.title}</span>
+              </button>
+            )}
+            {nextWikiPage ? (
+              <button
+                type="button"
+                className={`${blogStyles.adjacentButton} ${blogStyles.adjacentButtonNext}`}
+                onClick={() => selectWikiPage(nextWikiPage.slug)}
+              >
+                <span className={blogStyles.adjacentLabel}>下一节 →</span>
+                <span className={blogStyles.adjacentTitle}>{nextWikiPage.title}</span>
+              </button>
+            ) : (
+              <button
+                type="button"
+                className={`${blogStyles.adjacentButton} ${blogStyles.adjacentButtonNext}`}
+                onClick={() => selectWikiPage(null)}
+              >
+                <span className={blogStyles.adjacentLabel}>专题总览 ↗</span>
+                <span className={blogStyles.adjacentTitle}>{note.meta.title}</span>
+              </button>
+            )}
+          </nav>
+        </footer>
+      ) : note.backlinks.length > 0 || note.prev || note.next ? (
         <footer className={blogStyles.readerFooter}>
           {note.backlinks.length > 0 ? (
             <section className={blogStyles.backlinksSection} aria-label="Backlinks">

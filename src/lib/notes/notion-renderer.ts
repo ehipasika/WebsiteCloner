@@ -10,6 +10,19 @@ import type {
 export interface NotionRenderOptions {
   resolvePageMention?: (pageId: string) => { slug: string; title: string } | null;
   resolveMediaUrl?: (block: NotionBlockNode) => string | null;
+  resolveWikiPage?: (
+    pageId: string,
+  ) => { slug: string; title: string; icon?: string; summary?: string; readingTime?: number } | null;
+  resolveWikiDatabase?: (databaseId: string) => {
+    title: string;
+    pages: Array<{
+      slug: string;
+      title: string;
+      icon?: string;
+      summary?: string;
+      readingTime?: number;
+    }>;
+  } | null;
 }
 
 export interface NotionRenderResult {
@@ -489,12 +502,45 @@ async function renderSingleBlock(
       return childrenHtml;
 
     case "child_page": {
+      const wikiSub = options.resolveWikiPage?.(block.id);
+      if (wikiSub) {
+        const iconHtml = wikiSub.icon
+          ? `<span class="notion-wiki-card-icon" aria-hidden="true">${escapeHtml(wikiSub.icon)}</span>`
+          : "";
+        const summaryHtml = wikiSub.summary
+          ? `<span class="notion-wiki-card-summary">${escapeHtml(wikiSub.summary.slice(0, 72))}${wikiSub.summary.length > 72 ? "…" : ""}</span>`
+          : "";
+        return `<div class="notion-wiki-inline-card"><a class="notion-wiki-card-link" href="#wiki-${encodeURIComponent(wikiSub.slug)}" data-wiki-page="${escapeAttr(wikiSub.slug)}"><span class="notion-wiki-card-head">${iconHtml}<span class="notion-wiki-card-title">${escapeHtml(wikiSub.title)}</span><span class="notion-wiki-card-arrow" aria-hidden="true">→</span></span>${summaryHtml}</a></div>`;
+      }
+
       const target = options.resolvePageMention?.(block.id);
       const label = escapeHtml(block.title || target?.title || "Untitled");
       if (target) {
         return `<div class="notion-bookmark"><a class="notion-bookmark-link obsidian-wikilink" href="/notes/${encodeURIComponent(target.slug)}" data-note-slug="${escapeAttr(target.slug)}"><span class="notion-bookmark-title">${label}</span><span class="notion-bookmark-host">PAGE →</span></a></div>`;
       }
       return "";
+    }
+
+    case "child_database": {
+      const wikiDb = options.resolveWikiDatabase?.(block.id);
+      if (!wikiDb || wikiDb.pages.length === 0) return "";
+
+      const cardsHtml = wikiDb.pages
+        .map((page) => {
+          const iconHtml = page.icon
+            ? `<span class="notion-wiki-card-icon" aria-hidden="true">${escapeHtml(page.icon)}</span>`
+            : "";
+          const summaryHtml = page.summary
+            ? `<span class="notion-wiki-card-summary">${escapeHtml(page.summary.slice(0, 76))}${page.summary.length > 76 ? "…" : ""}</span>`
+            : "";
+          const metaHtml = page.readingTime
+            ? `<span class="notion-wiki-card-meta">${page.readingTime} min read</span>`
+            : "";
+          return `<a class="notion-wiki-card-link" href="#wiki-${encodeURIComponent(page.slug)}" data-wiki-page="${escapeAttr(page.slug)}"><span class="notion-wiki-card-head">${iconHtml}<span class="notion-wiki-card-title">${escapeHtml(page.title)}</span><span class="notion-wiki-card-arrow" aria-hidden="true">→</span></span>${summaryHtml}${metaHtml}</a>`;
+        })
+        .join("");
+
+      return `<section class="notion-wiki-db-section"><div class="notion-wiki-db-header"><h3 class="notion-wiki-db-title">${escapeHtml(wikiDb.title)}</h3><span class="notion-wiki-db-count">${wikiDb.pages.length} 篇</span></div><div class="notion-wiki-card-grid">${cardsHtml}</div></section>`;
     }
 
     case "table_of_contents":

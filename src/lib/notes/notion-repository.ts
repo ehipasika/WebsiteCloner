@@ -17,8 +17,10 @@ import type {
   NotesSourceInfo,
   NoteSummary,
   NotionBlockNode,
+  RenderedWikiSection,
   SyncedNotionIndex,
   SyncedNotionPost,
+  SyncedWikiSection,
 } from "./types";
 
 const DEFAULT_CATEGORY = "随笔";
@@ -117,6 +119,95 @@ export function getSyncedNotionSnapshot(): {
   };
 }
 
+async function renderWikiSectionsData(
+  wikiSections: SyncedWikiSection[] | undefined,
+  resolvePageMention: (pageId: string) => { slug: string; title: string } | null,
+  resolveMediaUrl: (block: NotionBlockNode) => string | null,
+): Promise<{
+  sections: RenderedWikiSection[];
+  byPageId: Map<string, { slug: string; title: string; icon?: string; summary?: string; readingTime?: number }>;
+  byDatabaseId: Map<
+    string,
+    {
+      title: string;
+      pages: Array<{ slug: string; title: string; icon?: string; summary?: string; readingTime?: number }>;
+    }
+  >;
+}> {
+  const byPageId = new Map<
+    string,
+    { slug: string; title: string; icon?: string; summary?: string; readingTime?: number }
+  >();
+  const byDatabaseId = new Map<
+    string,
+    {
+      title: string;
+      pages: Array<{ slug: string; title: string; icon?: string; summary?: string; readingTime?: number }>;
+    }
+  >();
+
+  if (!wikiSections || wikiSections.length === 0) {
+    return { sections: [], byPageId, byDatabaseId };
+  }
+
+  for (const sec of wikiSections) {
+    for (const sub of sec.pages) {
+      byPageId.set(sub.id.toLowerCase(), {
+        slug: sub.slug,
+        title: sub.title,
+        icon: sub.icon,
+        summary: sub.summary,
+        readingTime: sub.readingTime,
+      });
+    }
+    if (sec.kind === "database") {
+      byDatabaseId.set(sec.id.toLowerCase(), {
+        title: sec.title,
+        pages: sec.pages.map((sub) => ({
+          slug: sub.slug,
+          title: sub.title,
+          icon: sub.icon,
+          summary: sub.summary,
+          readingTime: sub.readingTime,
+        })),
+      });
+    }
+  }
+
+  const sections: RenderedWikiSection[] = [];
+  for (const sec of wikiSections) {
+    const renderedPages = await Promise.all(
+      sec.pages.map(async (sub) => {
+        const rendered = await renderNotionBlocks(sub.blocks, {
+          resolvePageMention,
+          resolveMediaUrl,
+          resolveWikiPage: (pageId) => byPageId.get(pageId.toLowerCase()) ?? null,
+          resolveWikiDatabase: (dbId) => byDatabaseId.get(dbId.toLowerCase()) ?? null,
+        });
+        return {
+          id: sub.id,
+          slug: sub.slug,
+          title: sub.title,
+          icon: sub.icon,
+          summary: sub.summary,
+          readingTime: sub.readingTime,
+          html: rendered.html,
+          toc: rendered.toc,
+        };
+      }),
+    );
+
+    sections.push({
+      id: sec.id,
+      title: sec.title,
+      kind: sec.kind,
+      pages: renderedPages,
+    });
+  }
+
+  return { sections, byPageId, byDatabaseId };
+}
+
 export async function getSyncedNotionDetailBySlug(rawSlug: string): Promise<NoteDetail | null> {
   const index = readSyncedIndex();
   if (!index) return null;
@@ -135,12 +226,24 @@ export async function getSyncedNotionDetailBySlug(rawSlug: string): Promise<Note
     }
   }
 
+  const resolvePageMention = (pageId: string) => {
+    const target = byPageId.get(pageId.toLowerCase());
+    return target ? { slug: target.slug, title: target.title } : null;
+  };
+  const resolveMediaUrl = (block: NotionBlockNode) =>
+    block.media?.localPath ?? block.media?.url ?? null;
+
+  const wikiData = await renderWikiSectionsData(
+    post.wikiSections,
+    resolvePageMention,
+    resolveMediaUrl,
+  );
+
   const { html, toc } = await renderNotionBlocks(post.blocks, {
-    resolvePageMention: (pageId) => {
-      const target = byPageId.get(pageId.toLowerCase());
-      return target ? { slug: target.slug, title: target.title } : null;
-    },
-    resolveMediaUrl: (block: NotionBlockNode) => block.media?.localPath ?? block.media?.url ?? null,
+    resolvePageMention,
+    resolveMediaUrl,
+    resolveWikiPage: (pageId) => wikiData.byPageId.get(pageId.toLowerCase()) ?? null,
+    resolveWikiDatabase: (dbId) => wikiData.byDatabaseId.get(dbId.toLowerCase()) ?? null,
   });
 
   // Compute backlinks across synced posts
@@ -174,6 +277,7 @@ export async function getSyncedNotionDetailBySlug(rawSlug: string): Promise<Note
     backlinks,
     prev: prev ? { slug: prev.slug, title: prev.title } : null,
     next: next ? { slug: next.slug, title: next.title } : null,
+    wiki: wikiData.sections.length > 0 ? { sections: wikiData.sections } : undefined,
   };
 }
 
@@ -237,18 +341,29 @@ export async function getLiveNotionDetailBySlug(rawSlug: string): Promise<NoteDe
 
   const fetched = await fetchNotionPostContent(config.token, pageRecord);
 
+  const resolvePageMention = (pageId: string) => {
+    const target = index.byPageId.get(pageId.toLowerCase());
+    return target ? { slug: target.summary.slug, title: target.summary.title } : null;
+  };
+  const resolveMediaUrl = (block: NotionBlockNode) => {
+    if (!block.media) return null;
+    if (block.media.sourceType === "file" || block.type === "image") {
+      return `/api/notion/media?blockId=${encodeURIComponent(block.id)}`;
+    }
+    return block.media.url;
+  };
+
+  const wikiData = await renderWikiSectionsData(
+    fetched.wikiSections,
+    resolvePageMention,
+    resolveMediaUrl,
+  );
+
   const { html, toc } = await renderNotionBlocks(fetched.blocks, {
-    resolvePageMention: (pageId) => {
-      const target = index.byPageId.get(pageId.toLowerCase());
-      return target ? { slug: target.summary.slug, title: target.summary.title } : null;
-    },
-    resolveMediaUrl: (block: NotionBlockNode) => {
-      if (!block.media) return null;
-      if (block.media.sourceType === "file" || block.type === "image") {
-        return `/api/notion/media?blockId=${encodeURIComponent(block.id)}`;
-      }
-      return block.media.url;
-    },
+    resolvePageMention,
+    resolveMediaUrl,
+    resolveWikiPage: (pageId) => wikiData.byPageId.get(pageId.toLowerCase()) ?? null,
+    resolveWikiDatabase: (dbId) => wikiData.byDatabaseId.get(dbId.toLowerCase()) ?? null,
   });
 
   const currentIndex = index.pages.findIndex(
@@ -267,6 +382,7 @@ export async function getLiveNotionDetailBySlug(rawSlug: string): Promise<NoteDe
     backlinks: [],
     prev: prev ? { slug: prev.summary.slug, title: prev.summary.title } : null,
     next: next ? { slug: next.summary.slug, title: next.summary.title } : null,
+    wiki: wikiData.sections.length > 0 ? { sections: wikiData.sections } : undefined,
   };
 
   livePostCache.set(decoded, { timestamp: Date.now(), detail });

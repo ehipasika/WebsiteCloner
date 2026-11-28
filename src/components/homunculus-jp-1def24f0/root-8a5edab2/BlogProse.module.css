@@ -1045,3 +1045,215 @@
 .blogProse :global(.notion-bg-purple_background) { background: rgba(92, 58, 122, 0.12); padding: 1px 4px; }
 .blogProse :global(.notion-bg-pink_background) { background: rgba(140, 50, 91, 0.12); padding: 1px 4px; }
 .blogProse :global(.notion-bg-red_background) { background: rgba(156, 43, 43, 0.12); padding: 1px 4px; }
+
+/* Notion Wiki badge, collapsible top drawer, and editorial card wall */
+.wikiBadge {
+  padding: 1px 7px;
+  background: #111;
+  color: #e0e0e0;
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  line-height: 1.5;
+}
+
+.wikiDrawer {
+  margin: 0 0 32px;
+  border: 1px solid rgba(17, 17, 17, 0.2);
+  background: rgba(17, 17, 17, 0.035);
+}
+
+.wikiDrawerSummary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+  padding: 13px 18px;
+  cursor: pointer;
+  list-style: none;
+  user-select: none;
+}
+
+.wikiDrawerSummary::-webkit-details-marker {
+  display: none;
+}
+
+.wikiDrawerLabel {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  color: #111;
+}
+
+.wikiDrawerCurrent {
+  color: rgba(17, 17, 17, 0.62);
+  font-family: var(--jp-font);
+  font-size: 13px;
+}
+
+.wikiDrawerBody {
+  padding: 14px 18px 18px;
+  border-top: 1px solid rgba(17, 17, 17, 0.14);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.wikiDrawerOverviewRow {
+  display: flex;
+}
+
+.wikiDrawerSection {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.wikiDrawerSectionTitle {
+  margin: 0;
+  color: rgba(17, 17, 17, 0.56);
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+}
+
+.wikiDrawerGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.wikiDrawerItem {
+  padding: 6px 12px;
+  border: 1px solid rgba(17, 17, 17, 0.18);
+  background: transparent;
+  color: #111;
+  font-family: var(--jp-font);
+  font-size: 13px;
+  line-height: 1.4;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 180ms ease, border-color 180ms ease, color 180ms ease;
+}
+
+.wikiDrawerItem:hover {
+  border-color: #111;
+  background: rgba(17, 17, 17, 0.06);
+}
+
+.wikiDrawerItemActive {
+  border-color: #111;
+  background: #111;
+  color: #e0e0e0;
+}
+
+.wikiDrawerItemActive:hover {
+  background: #111;
+  color: #e0e0e0;
+}
+
+/* Inline Wiki child_page cards & child_database card wall */
+.blogProse :global(.notion-wiki-inline-card) {
+  margin: 12px 0;
+}
+
+.blogProse :global(.notion-wiki-db-section) {
+  margin: 34px 0;
+}
+
+.blogProse :global(.notion-wiki-db-header) {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(17, 17, 17, 0.18);
+}
+
+.blogProse :global(.notion-wiki-db-title) {
+  margin: 0 !important;
+  font-family: var(--editorial-font);
+  font-size: 19px;
+  font-weight: 600;
+  color: #111;
+}
+
+.blogProse :global(.notion-wiki-db-count) {
+  color: rgba(17, 17, 17, 0.52);
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: 0.06em;
+}
+
+.blogProse :global(.notion-wiki-card-grid) {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.blogProse :global(.notion-wiki-card-link) {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px 18px;
+  border: 1px solid rgba(17, 17, 17, 0.18);
+  background: rgba(17, 17, 17, 0.03);
+  color: #111;
+  text-decoration: none !important;
+  transition: border-color 200ms ease, background-color 200ms ease, transform 200ms ease;
+}
+
+.blogProse :global(.notion-wiki-card-link):hover {
+  border-color: #111;
+  background: rgba(17, 17, 17, 0.065);
+  transform: translateY(-1px);
+}
+
+.blogProse :global(.notion-wiki-card-head) {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.blogProse :global(.notion-wiki-card-icon) {
+  flex: 0 0 auto;
+}
+
+.blogProse :global(.notion-wiki-card-title) {
+  flex: 1 1 auto;
+  font-family: var(--editorial-font);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: #111;
+}
+
+.blogProse :global(.notion-wiki-card-arrow) {
+  flex: 0 0 auto;
+  color: rgba(17, 17, 17, 0.45);
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 13px;
+}
+
+.blogProse :global(.notion-wiki-card-summary) {
+  color: rgba(17, 17, 17, 0.72);
+  font-family: var(--jp-font);
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.blogProse :global(.notion-wiki-card-meta) {
+  margin-top: auto;
+  color: rgba(17, 17, 17, 0.48);
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 11px;
+}
+
+@media (max-width: 700px) {
+  .blogProse :global(.notion-wiki-card-grid) {
+    grid-template-columns: 1fr;
+  }
+}

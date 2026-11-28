@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "syncedAt": "2026-11-28T22:46:42.182Z",
+  "syncedAt": "2026-11-28T23:38:55.187Z",
   "sourceKind": "database",
   "sourceId": "426d82e7-4ed2-80aa-9a41-fc45621e7875",
   "categories": [
@@ -35,20 +35,25 @@
   ],
   "posts": [
     {
-      "slug": "Untitled",
-      "title": "Untitled",
+      "slug": "月陨创生架空世界观",
+      "title": "月陨创生架空世界观",
       "date": "2026-11-28",
       "category": "游戏策划",
       "tags": [
         "世界观",
         "机制设计"
       ],
-      "summary": "",
-      "readingTime": 1,
+      "summary": "何为《月陨创生》 “月陨之灾”。他们称这一天为世界的终结。那一天，月亮从天而降，燃烧的碎片如雨点般倾泻而下，焚烧大地，炙烤生灵。星球颤抖，痛苦地抽搐，犹如发烧的病人在极度痛苦中挣扎。尽管地球幸存下来，但已永远改变。 当月陨之灾降临，古民灭亡之时，他们带走了长达万年的文化积淀。幸存…",
+      "readingTime": 3,
+      "cover": "https://app.notion.com/images/page-cover/nasa_earth_grid.jpg",
+      "icon": "🌔",
+      "kind": "wiki",
+      "wikiTargetId": "106d82e7-4ed2-808e-9181-dcbd93780e48",
       "notionPageId": "426d82e7-4ed2-8050-9735-ee89809f4c98",
       "notionUrl": "https://app.notion.com/p/426d82e74ed280509735ee89809f4c98",
-      "lastEditedTime": "2026-11-28T22:41:00.000Z",
-      "relativePath": "notion:426d82e7-4ed2-8050-9735-ee89809f4c98"
+      "lastEditedTime": "2026-11-28T23:36:00.000Z",
+      "relativePath": "notion:426d82e7-4ed2-8050-9735-ee89809f4c98",
+      "wikiPageCount": 13
     },
     {
       "slug": "回响体-·-同频者-Echoform·In-Phase",

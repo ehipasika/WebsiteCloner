@@ -13,6 +13,9 @@ export interface NoteSummary {
   cover?: string;
   icon?: string;
   pinned?: boolean;
+  kind?: "article" | "wiki";
+  wikiTargetId?: string;
+  wikiPageCount?: number;
   notionPageId?: string;
   notionUrl?: string;
   lastEditedTime?: string;
@@ -41,6 +44,24 @@ export interface AdjacentNote {
   title: string;
 }
 
+export interface RenderedWikiSubPage {
+  id: string;
+  slug: string;
+  title: string;
+  icon?: string;
+  summary: string;
+  readingTime: number;
+  html: string;
+  toc: TocItem[];
+}
+
+export interface RenderedWikiSection {
+  id: string;
+  title: string;
+  kind: "pages" | "database";
+  pages: RenderedWikiSubPage[];
+}
+
 export interface NoteDetail {
   meta: NoteSummary;
   html: string;
@@ -48,6 +69,9 @@ export interface NoteDetail {
   backlinks: BacklinkItem[];
   prev: AdjacentNote | null;
   next: AdjacentNote | null;
+  wiki?: {
+    sections: RenderedWikiSection[];
+  };
 }
 
 export interface NotesSourceInfo {
@@ -75,6 +99,7 @@ export interface NotionRichTextItem {
   mention?: {
     type: string;
     pageId?: string;
+    databaseId?: string;
     dateStart?: string;
     dateEnd?: string | null;
     linkUrl?: string;
@@ -110,10 +135,29 @@ export interface NotionBlockNode {
   children?: NotionBlockNode[];
 }
 
+export interface SyncedWikiSubPage {
+  id: string;
+  slug: string;
+  title: string;
+  icon?: string;
+  summary: string;
+  readingTime: number;
+  lastEditedTime?: string;
+  blocks: NotionBlockNode[];
+}
+
+export interface SyncedWikiSection {
+  id: string;
+  title: string;
+  kind: "pages" | "database";
+  pages: SyncedWikiSubPage[];
+}
+
 export interface SyncedNotionPost {
   meta: NoteSummary;
   blocks: NotionBlockNode[];
   outboundPageIds: string[];
+  wikiSections?: SyncedWikiSection[];
 }
 
 export interface SyncedNotionIndex {

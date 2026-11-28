@@ -22,6 +22,7 @@ import type {
   NotionMediaRef,
   SyncedNotionIndex,
   SyncedNotionPost,
+  SyncedWikiSection,
 } from "../src/lib/notes/types";
 
 const DEFAULT_CATEGORY = "随笔";
@@ -219,7 +220,11 @@ function buildCategories(posts: NoteSummary[]): NoteCategory[] {
     .map(([name, count]) => ({ name, count }));
 }
 
-function buildMarkdownFile(meta: NoteSummary, blocks: NotionBlockNode[]): string {
+function buildMarkdownFile(
+  meta: NoteSummary,
+  blocks: NotionBlockNode[],
+  wikiSections?: SyncedWikiSection[],
+): string {
   const frontmatterLines = [
     "---",
     `title: ${JSON.stringify(meta.title)}`,
@@ -228,6 +233,7 @@ function buildMarkdownFile(meta: NoteSummary, blocks: NotionBlockNode[]): string
     ...(meta.updated ? [`updated: ${JSON.stringify(meta.updated)}`] : []),
     `category: ${JSON.stringify(meta.category)}`,
     ...(meta.subCategory ? [`subCategory: ${JSON.stringify(meta.subCategory)}`] : []),
+    ...(meta.kind === "wiki" ? [`kind: "wiki"`, `wikiPageCount: ${meta.wikiPageCount ?? 0}`] : []),
     `tags: ${JSON.stringify(meta.tags)}`,
     ...(meta.summary ? [`summary: ${JSON.stringify(meta.summary)}`] : []),
     ...(meta.cover ? [`cover: ${JSON.stringify(meta.cover)}`] : []),
@@ -235,7 +241,18 @@ function buildMarkdownFile(meta: NoteSummary, blocks: NotionBlockNode[]): string
     "---",
     "",
   ];
-  return `${frontmatterLines.join("\n")}${blocksToMarkdownSnapshot(blocks)}\n`;
+
+  const parts: string[] = [blocksToMarkdownSnapshot(blocks)];
+  if (wikiSections && wikiSections.length > 0) {
+    for (const sec of wikiSections) {
+      parts.push(`\n## ${sec.title}\n`);
+      for (const sub of sec.pages) {
+        parts.push(`### ${sub.title}\n\n${blocksToMarkdownSnapshot(sub.blocks)}`);
+      }
+    }
+  }
+
+  return `${frontmatterLines.join("\n")}${parts.filter(Boolean).join("\n\n")}\n`;
 }
 
 function removeStaleFiles(dir: string, validFileNames: Set<string>): void {
@@ -270,6 +287,7 @@ function collectExistingLocalAssets(
   blocks: NotionBlockNode[],
   cover: string | undefined,
   keptFiles: Set<string>,
+  wikiSections?: SyncedWikiSection[],
 ): void {
   const registerUrl = (publicUrl?: string) => {
     if (!publicUrl || !publicUrl.startsWith("/notion-assets/")) return;
@@ -289,16 +307,38 @@ function collectExistingLocalAssets(
     }
   };
   walk(blocks);
+  for (const sec of wikiSections ?? []) {
+    for (const sub of sec.pages) {
+      walk(sub.blocks);
+    }
+  }
 }
 
-function readExistingSyncedPost(slug: string): SyncedNotionPost | null {
-  const jsonPath = path.join(NOTION_POSTS_DIR, `${slug}.json`);
-  if (!fs.existsSync(jsonPath)) return null;
-  try {
-    return JSON.parse(fs.readFileSync(jsonPath, "utf-8")) as SyncedNotionPost;
-  } catch {
-    return null;
+function readExistingSyncedPostBySlugOrPageId(
+  slug: string,
+  notionPageId: string,
+): SyncedNotionPost | null {
+  const directPath = path.join(NOTION_POSTS_DIR, `${slug}.json`);
+  if (fs.existsSync(directPath)) {
+    try {
+      return JSON.parse(fs.readFileSync(directPath, "utf-8")) as SyncedNotionPost;
+    } catch {
+      // fall through
+    }
   }
+  if (!fs.existsSync(NOTION_POSTS_DIR)) return null;
+  for (const entry of fs.readdirSync(NOTION_POSTS_DIR, { withFileTypes: true })) {
+    if (!entry.isFile() || !entry.name.endsWith(".json")) continue;
+    try {
+      const parsed = JSON.parse(
+        fs.readFileSync(path.join(NOTION_POSTS_DIR, entry.name), "utf-8"),
+      ) as SyncedNotionPost;
+      if (parsed.meta.notionPageId === notionPageId) return parsed;
+    } catch {
+      // ignore corrupted file
+    }
+  }
+  return null;
 }
 
 async function main(): Promise<void> {
@@ -339,34 +379,45 @@ async function main(): Promise<void> {
 
   for (let i = 0; i < pages.length; i += 1) {
     const pageRecord = pages[i]!;
-    const jsonName = `${pageRecord.summary.slug}.json`;
-    const mdName = `${pageRecord.summary.slug}.md`;
-    const existing = !forceFullSync ? readExistingSyncedPost(pageRecord.summary.slug) : null;
+    const isWiki = Boolean(pageRecord.summary.wikiTargetId);
+    const existing = !forceFullSync
+      ? readExistingSyncedPostBySlugOrPageId(pageRecord.summary.slug, pageRecord.pageId)
+      : null;
 
     if (
+      !isWiki &&
       existing &&
       existing.meta.notionPageId === pageRecord.pageId &&
       existing.meta.lastEditedTime &&
       pageRecord.summary.lastEditedTime &&
       existing.meta.lastEditedTime === pageRecord.summary.lastEditedTime &&
-      fs.existsSync(path.join(NOTION_MARKDOWN_DIR, mdName))
+      fs.existsSync(path.join(NOTION_MARKDOWN_DIR, `${existing.meta.slug}.md`))
     ) {
-      // Unchanged in Notion — reuse cached blocks, markdown, and local media!
-      collectExistingLocalAssets(existing.blocks, existing.meta.cover, keptAssetFiles);
+      // Unchanged article in Notion — reuse cached blocks, markdown, and local media!
+      collectExistingLocalAssets(
+        existing.blocks,
+        existing.meta.cover,
+        keptAssetFiles,
+        existing.wikiSections,
+      );
       summaries.push(existing.meta);
-      validJsonFiles.add(jsonName);
-      validMdFiles.add(mdName);
+      validJsonFiles.add(`${existing.meta.slug}.json`);
+      validMdFiles.add(`${existing.meta.slug}.md`);
       validSlugs.add(existing.meta.slug);
       skippedCount += 1;
       continue;
     }
 
     console.log(
-      `[sync:notion] (${i + 1}/${pages.length}) Syncing "${pageRecord.summary.title}" (${pageRecord.summary.slug})...`,
+      `[sync:notion] (${i + 1}/${pages.length}) Syncing ${isWiki ? "Wiki " : ""}"${pageRecord.summary.title}" (${pageRecord.summary.slug})...`,
     );
     syncedCount += 1;
 
-    const fetched = await fetchNotionPostContent(config.token, pageRecord);
+    const fetched = await fetchNotionPostContent(
+      config.token,
+      pageRecord,
+      existing?.wikiSections,
+    );
 
     if (fetched.coverMedia && fetched.coverMedia.sourceType === "file") {
       fetched.summary.cover = await downloadMediaAsset(
@@ -378,20 +429,28 @@ async function main(): Promise<void> {
     }
 
     await localizeBlockMedia(fetched.blocks, fetched.summary.slug, keptAssetFiles);
+    for (const sec of fetched.wikiSections ?? []) {
+      for (const sub of sec.pages) {
+        await localizeBlockMedia(sub.blocks, fetched.summary.slug, keptAssetFiles);
+      }
+    }
 
     const syncedPost: SyncedNotionPost = {
       meta: fetched.summary,
       blocks: fetched.blocks,
       outboundPageIds: fetched.outboundPageIds,
+      wikiSections: fetched.wikiSections,
     };
 
+    const jsonName = `${fetched.summary.slug}.json`;
+    const mdName = `${fetched.summary.slug}.md`;
     await writeFileSafe(
       path.join(NOTION_POSTS_DIR, jsonName),
       `${JSON.stringify(syncedPost, null, 2)}\n`,
     );
     await writeFileSafe(
       path.join(NOTION_MARKDOWN_DIR, mdName),
-      buildMarkdownFile(fetched.summary, fetched.blocks),
+      buildMarkdownFile(fetched.summary, fetched.blocks, fetched.wikiSections),
     );
 
     summaries.push(fetched.summary);

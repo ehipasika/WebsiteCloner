@@ -168,6 +168,11 @@ export function DevNotesIndex({
                 {resolvedTab === ALL_TAB ? (
                   <span className={blogStyles.noteCategoryBadge}>{note.category}</span>
                 ) : null}
+                {note.kind === "wiki" ? (
+                  <span className={blogStyles.wikiBadge}>
+                    WIKI{note.wikiPageCount ? ` · ${note.wikiPageCount} 篇` : ""}
+                  </span>
+                ) : null}
                 {note.subCategory ? <span>{note.subCategory}</span> : null}
                 <span>{note.readingTime} min read</span>
               </div>
