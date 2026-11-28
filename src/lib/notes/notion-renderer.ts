@@ -387,7 +387,7 @@ async function renderSingleBlock(
       if (!resolvedUrl) {
         return `<figure class="notion-figure"><span class="obsidian-unresolved-asset">Image unavailable</span></figure>`;
       }
-      return `<figure class="notion-figure"><img src="${escapeAttr(resolvedUrl)}" alt="${escapeAttr(alt)}" loading="lazy" decoding="async" />${caption ? `<figcaption class="notion-caption">${caption}</figcaption>` : ""}</figure>`;
+      return `<figure class="notion-figure"><img src="${escapeAttr(resolvedUrl)}" alt="${escapeAttr(alt)}" decoding="async" referrerpolicy="no-referrer" />${caption ? `<figcaption class="notion-caption">${caption}</figcaption>` : ""}</figure>`;
     }
 
     case "video": {

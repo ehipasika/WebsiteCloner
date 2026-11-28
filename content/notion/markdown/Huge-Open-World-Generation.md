@@ -72,7 +72,7 @@ There’re some spot we have confirm as below:
 
 01 Kangrinboqe Peak,  Tibet 31.068086410150073, 81.31181540122296
 
-![](https://i.pinimg.com/564x/e0/aa/e8/e0aae82f6db9e22df87a8a2435f4407d.jpg)
+![](/notion-assets/Huge-Open-World-Generation/6851e8b5276c48dbb560b2ccc3d8695c.jpg)
 
 02 Grand Canyon National Park, Arizon 36.09442207792618, -112.12060955149535
 

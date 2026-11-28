@@ -244,7 +244,7 @@ export async function getLiveNotionDetailBySlug(rawSlug: string): Promise<NoteDe
     },
     resolveMediaUrl: (block: NotionBlockNode) => {
       if (!block.media) return null;
-      if (block.media.sourceType === "file") {
+      if (block.media.sourceType === "file" || block.type === "image") {
         return `/api/notion/media?blockId=${encodeURIComponent(block.id)}`;
       }
       return block.media.url;

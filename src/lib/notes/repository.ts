@@ -543,16 +543,14 @@ function resolveActiveBackend(): ActiveBackend {
   }
 
   // auto mode:
-  // - In production, prefer GitHub-versioned synced Notion snapshots if present (fast, zero API flakiness).
-  // - In development (or when no synced files exist yet), use live Notion API if credentials are configured.
-  if (process.env.NODE_ENV === "production" && hasSynced) {
+  // - Prefer GitHub-versioned synced Notion snapshots & local images whenever available (instant load, zero hotlink/expiry issues).
+  // - Fall back to live Notion API when credentials exist and no synced snapshot is present yet.
+  // - To force live preview during editing, set NOTION_SOURCE_MODE=live in .env.local.
+  if (hasSynced) {
     return "notion-synced";
   }
   if (hasCreds) {
     return "notion-live";
-  }
-  if (hasSynced) {
-    return "notion-synced";
   }
   return "local";
 }

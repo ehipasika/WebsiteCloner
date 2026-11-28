@@ -83,18 +83,40 @@ async function downloadMediaAsset(
   slug: string,
   baseName: string,
   keptFiles: Set<string>,
+  allowExternal = false,
 ): Promise<string> {
-  if (media.sourceType !== "file") {
+  if (media.sourceType !== "file" && !allowExternal) {
     return media.url;
   }
 
-  const response = await fetch(media.url, { cache: "no-store" });
+  let response: Response;
+  try {
+    response = await fetch(media.url, {
+      cache: "no-store",
+      headers: {
+        "User-Agent": "Mozilla/5.0 (compatible; ehipasika-notion-sync/1.0)",
+      },
+      redirect: "follow",
+      signal: AbortSignal.timeout(15_000),
+    });
+  } catch (error) {
+    const msg = error instanceof Error ? error.message : String(error);
+    console.warn(`  [warn] Failed to download media (${msg}): ${baseName}`);
+    return media.url;
+  }
+
   if (!response.ok) {
-    console.warn(`  [warn] Failed to download media (${response.status}): ${baseName}`);
+    console.warn(`  [warn] Failed to download media (${response.status}): ${baseName} (${media.url.slice(0, 80)})`);
     return media.url;
   }
 
-  const ext = guessExtension(media.url, response.headers.get("content-type"));
+  const contentType = response.headers.get("content-type");
+  if (allowExternal && contentType && contentType.includes("text/html")) {
+    console.warn(`  [warn] External image returned HTML instead of image: ${baseName}`);
+    return media.url;
+  }
+
+  const ext = guessExtension(media.url, contentType);
   const fileName = `${baseName}${ext}`;
   const slugDir = path.join(NOTION_PUBLIC_ASSETS_DIR, slug);
   fs.mkdirSync(slugDir, { recursive: true });
@@ -115,8 +137,14 @@ async function localizeBlockMedia(
   keptFiles: Set<string>,
 ): Promise<void> {
   for (const block of blocks) {
-    if (block.media && block.media.sourceType === "file") {
-      await downloadMediaAsset(block.media, slug, block.id.replace(/-/g, ""), keptFiles);
+    if (block.media && (block.media.sourceType === "file" || block.type === "image")) {
+      await downloadMediaAsset(
+        block.media,
+        slug,
+        block.id.replace(/-/g, ""),
+        keptFiles,
+        block.type === "image",
+      );
     }
     if (block.children && block.children.length > 0) {
       await localizeBlockMedia(block.children, slug, keptFiles);

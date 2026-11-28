@@ -12,13 +12,13 @@ CG电影流程
 
 # 
 
-![](https://mblogthumb-phinf.pstatic.net/MjAxNjExMjFfMTEx/MDAxNDc5NjU2ODUxOTgy.1wfXjtqWNf0AJpJeDnhT48dTYP0Iv5c2-7sksLZ3dVQg.a2Ssca8n7K4oFG4Her2pNPgazQOSY89aAKpDSUgs6UQg.JPEG.wroseboy/3d_production_timelines.jpeg?type=w800)
+![](/notion-assets/CG-Movie-Production-Pipeline/c726b0152c5a485d8bc5b97b0f0cd5aa.jpg)
 
 # Story Board/Animating 故事板
 
 **Intern team to finish **
 
-![For Ref.](https://img-c.udemycdn.com/course/750x422/5354908_4c54.jpg)
+![For Ref.](/notion-assets/CG-Movie-Production-Pipeline/4d2de9f681834c99b96a720170b164c7.jpg)
 
 # Concept Design 概念设计
 
