@@ -12,7 +12,7 @@ function parseDetailKind(raw?: string): DetailKind | null {
   if (raw === "who" || raw === "works" || raw === "company") {
     return raw;
   }
-  if (raw === "notes") {
+  if (raw === "blog" || raw === "notes") {
     return "company";
   }
   return null;

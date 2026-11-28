@@ -47,7 +47,7 @@ export function StandaloneNoteShell({
       } else if (activeSlug) {
         setActiveSlug(null);
       } else {
-        router.push("/?detail=company");
+        router.push("/?detail=blog");
       }
     };
 
@@ -59,8 +59,8 @@ export function StandaloneNoteShell({
     setActiveTab(tab);
     if (!activeSlug) {
       const target = tab
-        ? `/?detail=company&tab=${encodeURIComponent(tab)}`
-        : "/?detail=company";
+        ? `/?detail=blog&tab=${encodeURIComponent(tab)}`
+        : "/?detail=blog";
       window.history.replaceState(null, "", target);
     }
   };
@@ -71,8 +71,8 @@ export function StandaloneNoteShell({
       window.history.pushState(null, "", `/notes/${encodeURIComponent(slug)}`);
     } else {
       const target = activeTab
-        ? `/?detail=company&tab=${encodeURIComponent(activeTab)}`
-        : "/?detail=company";
+        ? `/?detail=blog&tab=${encodeURIComponent(activeTab)}`
+        : "/?detail=blog";
       window.history.pushState(null, "", target);
     }
   };
@@ -100,7 +100,7 @@ export function StandaloneNoteShell({
         initialNoteDetail={initialNote}
         onSelectTab={handleSelectTab}
         onSelectNoteSlug={handleSelectNote}
-        onClose={() => router.push("/?detail=company")}
+        onClose={() => router.push("/?detail=blog")}
       />
 
       {contactOpen ? <ContactOverlay closing={contactClosing} onClose={closeContact} /> : null}

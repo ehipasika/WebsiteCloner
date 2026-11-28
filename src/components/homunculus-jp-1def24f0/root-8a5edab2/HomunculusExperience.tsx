@@ -50,7 +50,7 @@ export function HomunculusExperience({
       if (typeof window === "undefined") return;
       const url = new URL(window.location.href);
       if (nextDetail) {
-        url.searchParams.set("detail", nextDetail);
+        url.searchParams.set("detail", nextDetail === "company" ? "blog" : nextDetail);
       } else {
         url.searchParams.delete("detail");
       }
