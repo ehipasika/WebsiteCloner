@@ -26,6 +26,29 @@ import type {
 
 const DEFAULT_CATEGORY = "随笔";
 
+async function writeFileSafe(filePath: string, data: string | Buffer): Promise<void> {
+  if (typeof data === "string" && fs.existsSync(filePath)) {
+    try {
+      const existing = fs.readFileSync(filePath, "utf-8");
+      if (existing === data) return;
+    } catch {
+      // fall through to overwrite
+    }
+  }
+
+  for (let attempt = 0; attempt < 5; attempt += 1) {
+    try {
+      const tmpPath = `${filePath}.${process.pid}.${attempt}.tmp`;
+      fs.writeFileSync(tmpPath, data);
+      fs.renameSync(tmpPath, filePath);
+      return;
+    } catch (error) {
+      if (attempt === 4) throw error;
+      await new Promise((resolve) => setTimeout(resolve, 150 * (attempt + 1)));
+    }
+  }
+}
+
 function loadEnvFile(filePath: string): void {
   if (!fs.existsSync(filePath)) return;
   const content = fs.readFileSync(filePath, "utf-8");
@@ -89,6 +112,24 @@ async function downloadMediaAsset(
     return media.url;
   }
 
+  const slugDir = path.join(NOTION_PUBLIC_ASSETS_DIR, slug);
+
+  // Reuse already-downloaded asset for this block (faster sync & avoids Windows file-lock issues during dev)
+  if (fs.existsSync(slugDir)) {
+    const existing = fs
+      .readdirSync(slugDir, { withFileTypes: true })
+      .find((entry) => entry.isFile() && entry.name.startsWith(`${baseName}.`));
+    if (existing) {
+      const existingPath = path.join(slugDir, existing.name);
+      if (fs.statSync(existingPath).size > 0) {
+        keptFiles.add(existingPath);
+        const publicUrl = `/notion-assets/${encodeURIComponent(slug)}/${encodeURIComponent(existing.name)}`;
+        media.localPath = publicUrl;
+        return publicUrl;
+      }
+    }
+  }
+
   let response: Response;
   try {
     response = await fetch(media.url, {
@@ -118,12 +159,11 @@ async function downloadMediaAsset(
 
   const ext = guessExtension(media.url, contentType);
   const fileName = `${baseName}${ext}`;
-  const slugDir = path.join(NOTION_PUBLIC_ASSETS_DIR, slug);
   fs.mkdirSync(slugDir, { recursive: true });
 
   const destPath = path.join(slugDir, fileName);
   const buffer = Buffer.from(await response.arrayBuffer());
-  fs.writeFileSync(destPath, buffer);
+  await writeFileSafe(destPath, buffer);
   keptFiles.add(destPath);
 
   const publicUrl = `/notion-assets/${encodeURIComponent(slug)}/${encodeURIComponent(fileName)}`;
@@ -281,15 +321,13 @@ async function main(): Promise<void> {
 
     const jsonName = `${fetched.summary.slug}.json`;
     const mdName = `${fetched.summary.slug}.md`;
-    fs.writeFileSync(
+    await writeFileSafe(
       path.join(NOTION_POSTS_DIR, jsonName),
       `${JSON.stringify(syncedPost, null, 2)}\n`,
-      "utf-8",
     );
-    fs.writeFileSync(
+    await writeFileSafe(
       path.join(NOTION_MARKDOWN_DIR, mdName),
       buildMarkdownFile(fetched.summary, fetched.blocks),
-      "utf-8",
     );
 
     summaries.push(fetched.summary);
@@ -311,7 +349,7 @@ async function main(): Promise<void> {
     posts: summaries,
   };
 
-  fs.writeFileSync(NOTION_INDEX_PATH, `${JSON.stringify(indexPayload, null, 2)}\n`, "utf-8");
+  await writeFileSafe(NOTION_INDEX_PATH, `${JSON.stringify(indexPayload, null, 2)}\n`);
 
   console.log(
     `[sync:notion] Done! Synced ${summaries.length} post(s), ${keptAssetFiles.size} local asset(s) to content/notion/.`,

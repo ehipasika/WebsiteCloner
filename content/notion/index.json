@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "syncedAt": "2026-11-28T22:07:11.688Z",
+  "syncedAt": "2026-11-28T22:39:11.433Z",
   "sourceKind": "database",
   "sourceId": "426d82e7-4ed2-80aa-9a41-fc45621e7875",
   "categories": [
@@ -10,7 +10,7 @@
     },
     {
       "name": "游戏策划",
-      "count": 5
+      "count": 6
     },
     {
       "name": "概念艺术",
@@ -64,6 +64,23 @@
       "notionPageId": "26bd82e7-4ed2-8060-8abb-e17d0b1242fb",
       "notionUrl": "https://app.notion.com/p/26bd82e74ed280608abbe17d0b1242fb",
       "relativePath": "notion:26bd82e7-4ed2-8060-8abb-e17d0b1242fb"
+    },
+    {
+      "slug": "虚妄之爱：红月相亲app",
+      "title": "虚妄之爱：红月相亲app",
+      "date": "2025-08-27",
+      "updated": "2026-11-28",
+      "category": "游戏策划",
+      "tags": [
+        "乙女向",
+        "微恐"
+      ],
+      "summary": "游戏类型： 荒诞恐怖·反诈·心理惊悚·轮回AVG 核心概念： 女主下载的并非普通相亲APP，而是一个名为“红月”的超自然实体的捕猎界面。这个实体连接着13个并非人类的“求偶者”——它们是披着人皮、源自不同恐怖维度或扭曲规则的诡异存在。它们追求的并非简单的金钱或肉体，而是更珍贵的东…",
+      "readingTime": 21,
+      "icon": "😍",
+      "notionPageId": "25cd82e7-4ed2-804f-8901-eb06516a0be1",
+      "notionUrl": "https://app.notion.com/p/app-25cd82e74ed2804f8901eb06516a0be1",
+      "relativePath": "notion:25cd82e7-4ed2-804f-8901-eb06516a0be1"
     },
     {
       "slug": "祝融圣帝-AI-祈福交互流程",
@@ -242,6 +259,7 @@
       ],
       "summary": "1. 游戏概念 游戏概况： 游戏名称：《佛系宝宝》 游戏类型：使用AI全息设备的修行养成游戏 发行渠道: 佛寺法务流通处/佛具销售 核心理念： 在《佛系宝宝》的世界里，每一位玩家都化身为一位虔诚的供养者，肩负着神圣的使命——培养一个拥有纯净佛性的宝宝。这不仅是一场游戏，更是一次心…",
       "readingTime": 9,
+      "icon": "👶",
       "notionPageId": "dfc59bf0-700c-4c4d-a010-b3e6c326c126",
       "notionUrl": "https://app.notion.com/p/GDD-AI-dfc59bf0700c4c4da010b3e6c326c126",
       "relativePath": "notion:dfc59bf0-700c-4c4d-a010-b3e6c326c126"
@@ -289,6 +307,7 @@
       ],
       "summary": "游戏概述 BeamNG国民飞车是一款沉浸式赛车元宇宙游戏，玩家可以在惊险刺激的虚拟世界中参加比赛。它将高速赛车的刺激与元宇宙的无限可能性相结合，为玩家提供独特而动态的赛车体验。玩家可以自由地定制他们的车辆、探索各种环境、参加竞争比赛，并在充满活力的在线社区中与其他玩家互动。 游戏…",
       "readingTime": 4,
+      "icon": "🏁",
       "notionPageId": "0cac3fc3-468e-4404-935d-78fe67b6df14",
       "notionUrl": "https://app.notion.com/p/CAMF-x-BeamNG-0cac3fc3468e4404935d78fe67b6df14",
       "relativePath": "notion:0cac3fc3-468e-4404-935d-78fe67b6df14"
@@ -304,6 +323,7 @@
       ],
       "summary": "“智控野性，越野尽兴” 项目投资亮点 巨大的市场潜力：越野自动驾驶市场正迅速发展，越野车辆的普及和冒险旅游的增加都推动了这一市场的增长。越野自动驾驶在自驾游、矿业、农业、林业、野外探险、军事训练等领域有着明确且迫切的商业需求。投资于越野自动驾驶项目可以抓住这个蓬勃发展的市场，获得…",
       "readingTime": 24,
+      "icon": "🏎️",
       "notionPageId": "9652af73-0990-4737-a5a4-5e446a0ddb9f",
       "notionUrl": "https://app.notion.com/p/TerrainTrek-9652af7309904737a5a45e446a0ddb9f",
       "relativePath": "notion:9652af73-0990-4737-a5a4-5e446a0ddb9f"
@@ -319,6 +339,7 @@
       ],
       "summary": "1. 游戏概述 1．1．游戏名称和运行环境 佛缘之路.饥饿餐台 前端是运行于微信及抖音的小游戏的网游，后端服务器为腾讯云。 1．2．游戏世界观及故事情节 一群追求佛学的可爱猫咪，踏上了佛缘之路，接受各种游戏性考验，只为证悟佛道。 本版本为信仰元宇宙demo核心玩法第一版，让猫咪接…",
       "readingTime": 13,
+      "icon": "😩",
       "notionPageId": "5fc0473c-0b6c-48d3-8457-5f15d1dcf4a6",
       "notionUrl": "https://app.notion.com/p/5fc0473c0b6c48d384575f15d1dcf4a6",
       "relativePath": "notion:5fc0473c-0b6c-48d3-8457-5f15d1dcf4a6"
@@ -353,6 +374,7 @@
       ],
       "summary": "在游戏里建造无穷大又逼真的元宇宙场景是对技术极大挑战，也是我一直思考的课题。 现时技术最适合的解决方案是运行时算法生成体素地形+高清卫星高程图。其制作过程主要分为三个阶段。 高清卫星高程图 World Creator 2022+ Maptiler + topaz up-scale…",
       "readingTime": 3,
+      "icon": "🌐",
       "notionPageId": "da11b127-0a11-4f6b-9323-c7356722128c",
       "notionUrl": "https://app.notion.com/p/da11b1270a114f6b9323c7356722128c",
       "relativePath": "notion:da11b127-0a11-4f6b-9323-c7356722128c"

@@ -1,0 +1,5215 @@
+{
+  "meta": {
+    "slug": "虚妄之爱：红月相亲app",
+    "title": "虚妄之爱：红月相亲app",
+    "date": "2025-08-27",
+    "updated": "2026-11-28",
+    "category": "游戏策划",
+    "tags": [
+      "乙女向",
+      "微恐"
+    ],
+    "summary": "游戏类型： 荒诞恐怖·反诈·心理惊悚·轮回AVG 核心概念： 女主下载的并非普通相亲APP，而是一个名为“红月”的超自然实体的捕猎界面。这个实体连接着13个并非人类的“求偶者”——它们是披着人皮、源自不同恐怖维度或扭曲规则的诡异存在。它们追求的并非简单的金钱或肉体，而是更珍贵的东…",
+    "readingTime": 21,
+    "icon": "😍",
+    "notionPageId": "25cd82e7-4ed2-804f-8901-eb06516a0be1",
+    "notionUrl": "https://app.notion.com/p/app-25cd82e74ed2804f8901eb06516a0be1",
+    "relativePath": "notion:25cd82e7-4ed2-804f-8901-eb06516a0be1"
+  },
+  "blocks": [
+    {
+      "id": "25cd82e7-4ed2-80fe-81ad-e91f860e050f",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "游戏类型： 荒诞恐怖·反诈·心理惊悚·轮回AVG",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "25cd82e7-4ed2-80ab-8244-e49cbc99f693",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "核心概念：",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "25cd82e7-4ed2-8017-a69b-cd80ecea12d5",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "女主下载的并非普通相亲APP，而是一个名为“",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "红月",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "”的",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "超自然实体",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "的捕猎界面。这个实体连接着13个并非人类的“",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "求偶者",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "”——它们是披着人皮、源自不同恐怖维度或扭曲规则的诡异存在。它们追求的并非简单的金钱或肉体，而是更珍贵的东西：",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "你的“特质”",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "——你的记忆、你的情感、你的时间、你的社会存在，甚至你的“人生剧本”。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "25cd82e7-4ed2-807d-9f64-eaf38043fbdc",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "每一周目，",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "“红月”",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": " 会随机为女主匹配7位求偶者。其中只有一位是真正迷茫、被卷入此地的",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "“同类”",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "（真命天子），其余六位皆是猎手。失败的下场不是死亡，而是比死亡更可怕的——",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "被“解构”并成为对方收藏的一部分",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "25cd82e7-4ed2-8085-a528-d6f8e0447a96",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "女主身份： “心疤者” (The Scarred-One) 或 “空洞容器” (The Hollow Vessel)",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "25cd82e7-4ed2-8071-9294-ce6753b0ad56",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "核心设定",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "25cd82e7-4ed2-8018-86fc-eaeceac7f043",
+      "type": "numbered_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "创伤的根源：",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "25cd82e7-4ed2-8053-82a6-d52736886af0",
+          "type": "bulleted_list_item",
+          "color": "default",
+          "richText": [
+            {
+              "type": "text",
+              "plain_text": "设定：",
+              "href": null,
+              "annotations": {
+                "bold": true,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": " 她的前夫并非普通人。他可能是一个",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": "低阶的“心髓海”潜行者",
+              "href": null,
+              "annotations": {
+                "bold": true,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": "，或者是一个被“求偶者”寄生操控的傀儡。这场婚姻本身就是一次未完成的“捕猎”。",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            }
+          ]
+        },
+        {
+          "id": "25cd82e7-4ed2-8077-b377-fcd94e981fa1",
+          "type": "bulleted_list_item",
+          "color": "default",
+          "richText": [
+            {
+              "type": "text",
+              "plain_text": "结果：",
+              "href": null,
+              "annotations": {
+                "bold": true,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": " 女主在不知情的情况下，其部分“情感特质”（例如“无条件信任的能力”、“对婚姻的憧憬”）已经被前夫",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": "“剥离”或“污染”",
+              "href": null,
+              "annotations": {
+                "bold": true,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": "。这在她灵魂中留下了一个巨大的、无形的“伤疤”或“空洞”。这个“空洞”非同寻常，它既是她的弱点，也成为了她的特殊标志。",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "25cd82e7-4ed2-808f-8dfc-e4d11320bc5f",
+      "type": "numbered_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "特殊的体质：“心髓海超敏受体”",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "25cd82e7-4ed2-8089-a245-fbf1f85cb900",
+          "type": "bulleted_list_item",
+          "color": "default",
+          "richText": [
+            {
+              "type": "text",
+              "plain_text": "由于经历过“心髓海”力量的直接接触（来自前夫），女主对心髓海的感知变得异常敏锐。这表现为：",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            }
+          ],
+          "children": [
+            {
+              "id": "25cd82e7-4ed2-8098-bb0d-dd31c07e1f77",
+              "type": "bulleted_list_item",
+              "color": "default",
+              "richText": [
+                {
+                  "type": "text",
+                  "plain_text": "“灵视”直觉：",
+                  "href": null,
+                  "annotations": {
+                    "bold": true,
+                    "italic": false,
+                    "strikethrough": false,
+                    "underline": false,
+                    "code": false,
+                    "color": "default"
+                  }
+                },
+                {
+                  "type": "text",
+                  "plain_text": " 在游戏中选择时，除了逻辑选项，偶尔会出现闪烁的、扭曲的",
+                  "href": null,
+                  "annotations": {
+                    "bold": false,
+                    "italic": false,
+                    "strikethrough": false,
+                    "underline": false,
+                    "code": false,
+                    "color": "default"
+                  }
+                },
+                {
+                  "type": "text",
+                  "plain_text": "“灵视选项”",
+                  "href": null,
+                  "annotations": {
+                    "bold": true,
+                    "italic": false,
+                    "strikethrough": false,
+                    "underline": false,
+                    "code": false,
+                    "color": "default"
+                  }
+                },
+                {
+                  "type": "text",
+                  "plain_text": "。选择它，女主能短暂地看破对方语言的伪装，直视其“求偶者”的本质（可能是一团扭曲的能量、一个空洞的符号、或一段循环的痛苦记忆），但这会剧烈消耗她的精神，甚至可能引来对方更直接的关注。",
+                  "href": null,
+                  "annotations": {
+                    "bold": false,
+                    "italic": false,
+                    "strikethrough": false,
+                    "underline": false,
+                    "code": false,
+                    "color": "default"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "25cd82e7-4ed2-80e9-98dd-ce82eedf6a72",
+              "type": "bulleted_list_item",
+              "color": "default",
+              "richText": [
+                {
+                  "type": "text",
+                  "plain_text": "环境共感：",
+                  "href": null,
+                  "annotations": {
+                    "bold": true,
+                    "italic": false,
+                    "strikethrough": false,
+                    "underline": false,
+                    "code": false,
+                    "color": "default"
+                  }
+                },
+                {
+                  "type": "text",
+                  "plain_text": " 当强大的“求偶者”靠近或情绪波动时，她周围的现实会产生更剧烈的",
+                  "href": null,
+                  "annotations": {
+                    "bold": false,
+                    "italic": false,
+                    "strikethrough": false,
+                    "underline": false,
+                    "code": false,
+                    "color": "default"
+                  }
+                },
+                {
+                  "type": "text",
+                  "plain_text": "“蚀化现象”",
+                  "href": null,
+                  "annotations": {
+                    "bold": true,
+                    "italic": false,
+                    "strikethrough": false,
+                    "underline": false,
+                    "code": false,
+                    "color": "default"
+                  }
+                },
+                {
+                  "type": "text",
+                  "plain_text": "（如墙壁渗出黑色粘液、电子产品闪现噩梦般的画面、听到无数人的痛苦低语）。这不仅是恐怖元素，也是重要的线索来源。",
+                  "href": null,
+                  "annotations": {
+                    "bold": false,
+                    "italic": false,
+                    "strikethrough": false,
+                    "underline": false,
+                    "code": false,
+                    "color": "default"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "25cd82e7-4ed2-8012-922d-d9b55d93099c",
+              "type": "bulleted_list_item",
+              "color": "default",
+              "richText": [
+                {
+                  "type": "text",
+                  "plain_text": "特质残留：",
+                  "href": null,
+                  "annotations": {
+                    "bold": true,
+                    "italic": false,
+                    "strikethrough": false,
+                    "underline": false,
+                    "code": false,
+                    "color": "default"
+                  }
+                },
+                {
+                  "type": "text",
+                  "plain_text": " 她能从“求偶者”身上",
+                  "href": null,
+                  "annotations": {
+                    "bold": false,
+                    "italic": false,
+                    "strikethrough": false,
+                    "underline": false,
+                    "code": false,
+                    "color": "default"
+                  }
+                },
+                {
+                  "type": "text",
+                  "plain_text": "感知到它们曾掠夺过的其他受害者的“情感残响”",
+                  "href": null,
+                  "annotations": {
+                    "bold": true,
+                    "italic": false,
+                    "strikethrough": false,
+                    "underline": false,
+                    "code": false,
+                    "color": "default"
+                  }
+                },
+                {
+                  "type": "text",
+                  "plain_text": "。例如，触碰“时间绅士”的手，可能会瞬间感受到无数个被剥夺时间的人的焦虑和空洞。",
+                  "href": null,
+                  "annotations": {
+                    "bold": false,
+                    "italic": false,
+                    "strikethrough": false,
+                    "underline": false,
+                    "code": false,
+                    "color": "default"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "25cd82e7-4ed2-808b-8d11-e6b4823c41bb",
+      "type": "numbered_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "行动动机的升华：",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "25cd82e7-4ed2-8064-9088-e735dd35138d",
+          "type": "bulleted_list_item",
+          "color": "default",
+          "richText": [
+            {
+              "type": "text",
+              "plain_text": "原动机：",
+              "href": null,
+              "annotations": {
+                "bold": true,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": " 寻找真爱。",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            }
+          ]
+        },
+        {
+          "id": "25cd82e7-4ed2-8075-ac72-e4b7d95fcb91",
+          "type": "bulleted_list_item",
+          "color": "default",
+          "richText": [
+            {
+              "type": "text",
+              "plain_text": "新动机：",
+              "href": null,
+              "annotations": {
+                "bold": true,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            }
+          ],
+          "children": [
+            {
+              "id": "25cd82e7-4ed2-8036-aebd-e2e07bffb8a0",
+              "type": "numbered_list_item",
+              "color": "default",
+              "richText": [
+                {
+                  "type": "text",
+                  "plain_text": "复仇与救赎：",
+                  "href": null,
+                  "annotations": {
+                    "bold": true,
+                    "italic": false,
+                    "strikethrough": false,
+                    "underline": false,
+                    "code": false,
+                    "color": "default"
+                  }
+                },
+                {
+                  "type": "text",
+                  "plain_text": " 她隐约感觉到前夫和“红月”的异常有关。她寻找真爱，更深层的是想",
+                  "href": null,
+                  "annotations": {
+                    "bold": false,
+                    "italic": false,
+                    "strikethrough": false,
+                    "underline": false,
+                    "code": false,
+                    "color": "default"
+                  }
+                },
+                {
+                  "type": "text",
+                  "plain_text": "理解自己身上发生了什么",
+                  "href": null,
+                  "annotations": {
+                    "bold": true,
+                    "italic": false,
+                    "strikethrough": false,
+                    "underline": false,
+                    "code": false,
+                    "color": "default"
+                  }
+                },
+                {
+                  "type": "text",
+                  "plain_text": "，并向造成这一切的元凶复仇。同时，她渴望填补内心的空洞，但方式从“被爱”转变为“",
+                  "href": null,
+                  "annotations": {
+                    "bold": false,
+                    "italic": false,
+                    "strikethrough": false,
+                    "underline": false,
+                    "code": false,
+                    "color": "default"
+                  }
+                },
+                {
+                  "type": "text",
+                  "plain_text": "夺回",
+                  "href": null,
+                  "annotations": {
+                    "bold": true,
+                    "italic": false,
+                    "strikethrough": false,
+                    "underline": false,
+                    "code": false,
+                    "color": "default"
+                  }
+                },
+                {
+                  "type": "text",
+                  "plain_text": "”或“",
+                  "href": null,
+                  "annotations": {
+                    "bold": false,
+                    "italic": false,
+                    "strikethrough": false,
+                    "underline": false,
+                    "code": false,
+                    "color": "default"
+                  }
+                },
+                {
+                  "type": "text",
+                  "plain_text": "重塑",
+                  "href": null,
+                  "annotations": {
+                    "bold": true,
+                    "italic": false,
+                    "strikethrough": false,
+                    "underline": false,
+                    "code": false,
+                    "color": "default"
+                  }
+                },
+                {
+                  "type": "text",
+                  "plain_text": "”完整的自我。",
+                  "href": null,
+                  "annotations": {
+                    "bold": false,
+                    "italic": false,
+                    "strikethrough": false,
+                    "underline": false,
+                    "code": false,
+                    "color": "default"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "25cd82e7-4ed2-8091-9bb0-ed5b81de9c8f",
+              "type": "numbered_list_item",
+              "color": "default",
+              "richText": [
+                {
+                  "type": "text",
+                  "plain_text": "狩猎猎手：",
+                  "href": null,
+                  "annotations": {
+                    "bold": true,
+                    "italic": false,
+                    "strikethrough": false,
+                    "underline": false,
+                    "code": false,
+                    "color": "default"
+                  }
+                },
+                {
+                  "type": "text",
+                  "plain_text": " 随着游戏进行，她可能从“猎物”心态转变为“猎人”心态。她意识到自己的“空洞”是完美的陷阱——可以用来反向吸收那些试图填充它的“求偶者”的力量。她的目标从“避开坏结局”变为“",
+                  "href": null,
+                  "annotations": {
+                    "bold": false,
+                    "italic": false,
+                    "strikethrough": false,
+                    "underline": false,
+                    "code": false,
+                    "color": "default"
+                  }
+                },
+                {
+                  "type": "text",
+                  "plain_text": "主动剥离求偶者的特质，武装自己，最终直面红月",
+                  "href": null,
+                  "annotations": {
+                    "bold": true,
+                    "italic": false,
+                    "strikethrough": false,
+                    "underline": false,
+                    "code": false,
+                    "color": "default"
+                  }
+                },
+                {
+                  "type": "text",
+                  "plain_text": "”。",
+                  "href": null,
+                  "annotations": {
+                    "bold": false,
+                    "italic": false,
+                    "strikethrough": false,
+                    "underline": false,
+                    "code": false,
+                    "color": "default"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "25cd82e7-4ed2-8078-a685-d16a6e6b5531",
+      "type": "numbered_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "外在表现：",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "25cd82e7-4ed2-80cb-aa46-d550c5b6a773",
+          "type": "bulleted_list_item",
+          "color": "default",
+          "richText": [
+            {
+              "type": "text",
+              "plain_text": "她不再是单纯的“渴望爱的小女人”。她外表可能略显疲惫和疏离，带着一种",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": "看透世情的冷漠",
+              "href": null,
+              "annotations": {
+                "bold": true,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": "，这是她的保护色。但在冷漠之下，是被压抑的、更强烈的",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": "情感火山",
+              "href": null,
+              "annotations": {
+                "bold": true,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": "和对“真实”的极致渴望。",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            }
+          ]
+        },
+        {
+          "id": "25cd82e7-4ed2-803d-98df-cd58f1889133",
+          "type": "bulleted_list_item",
+          "color": "default",
+          "richText": [
+            {
+              "type": "text",
+              "plain_text": "她的对话选项中会自然流露出一种",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": "讥诮和警惕",
+              "href": null,
+              "annotations": {
+                "bold": true,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": "，但面对“真命天子”时，会展现出罕见的、笨拙的温柔，因为这需要她卸下所有防备，风险极高。",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "25cd82e7-4ed2-809e-af04-ea2b244ea45b",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "游戏性上的体现：",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "25cd82e7-4ed2-80fe-98d2-e9fcbba73fcb",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "“灵视”系统：",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": " 替代简单的直觉提示。消耗“精神稳定值”来激活，获取关键信息。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "25cd82e7-4ed2-80d4-b452-e5817311c380",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "“特质熔炉”:",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": " 女主可以将从坏结局中收集到的“求偶者”的碎片化特质（击败或识破他们后获得），在自己的“空洞”中进行熔炼，转化为临时或永久的能力。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "25cd82e7-4ed2-8031-a9cb-c883c967da24",
+          "type": "bulleted_list_item",
+          "color": "default",
+          "richText": [
+            {
+              "type": "text",
+              "plain_text": "例如：",
+              "href": null,
+              "annotations": {
+                "bold": true,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": " 熔炼“时间绅士”的碎片，获得“短暂暂停对话选择时间”的能力；熔炼“镜像双生”的碎片，获得“一次对话选项重roll”的机会。",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "25cd82e7-4ed2-8091-a402-df5eb7a59cb2",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "多重好结局：",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": " 根据女主的成长方向，好结局不再单一。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "25cd82e7-4ed2-8066-871d-eb2bde0f04fc",
+          "type": "bulleted_list_item",
+          "color": "default",
+          "richText": [
+            {
+              "type": "text",
+              "plain_text": "【救赎之路】:",
+              "href": null,
+              "annotations": {
+                "bold": true,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": " 与“真命天子”合作，净化了自身的空洞，彻底关闭了通道，回归平凡但充实的生活。",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            }
+          ]
+        },
+        {
+          "id": "25cd82e7-4ed2-8044-88f3-cda2ecf41289",
+          "type": "bulleted_list_item",
+          "color": "default",
+          "richText": [
+            {
+              "type": "text",
+              "plain_text": "【复仇之路】:",
+              "href": null,
+              "annotations": {
+                "bold": true,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": " 吸收了足够多的“求偶者”力量，反而成为了心髓海中新生的、强大的“守护者”或“狩猎者”，专门猎杀那些危害现实的存在，但也因此永远徘徊在两个世界之间。",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            }
+          ]
+        },
+        {
+          "id": "25cd82e7-4ed2-8002-9cca-eaa562ef724e",
+          "type": "bulleted_list_item",
+          "color": "default",
+          "richText": [
+            {
+              "type": "text",
+              "plain_text": "【融合之路】:",
+              "href": null,
+              "annotations": {
+                "bold": true,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": " 理解了“红月”的本质，并非摧毁它，而是以一种意想不到的方式（或许与“真命天子”一起）成为了它的新管理者，试图建立新的、更公平的规则。",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "25cd82e7-4ed2-803e-96ea-d0257063dd58",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "核心机制升级：",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "25cd82e7-4ed2-8004-9623-cda6efa936dd",
+      "type": "numbered_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "“特质”交易系统：",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": " 求偶者会以“爱”为名，索要你的特定“特质”。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "25cd82e7-4ed2-80f2-b691-f589e71faee5",
+          "type": "bulleted_list_item",
+          "color": "default",
+          "richText": [
+            {
+              "type": "text",
+              "plain_text": "“能让我保管你童年最快乐的记忆吗？这能让我感觉离你更近。”",
+              "href": null,
+              "annotations": {
+                "bold": true,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": " （同意后，相关记忆CG会变成灰色并上锁）",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            }
+          ]
+        },
+        {
+          "id": "25cd82e7-4ed2-8061-9464-e59107917d1c",
+          "type": "bulleted_list_item",
+          "color": "default",
+          "richText": [
+            {
+              "type": "text",
+              "plain_text": "“我把我的‘幸运’给你，你把你的‘悲伤’给我吧，我不想你难过。”",
+              "href": null,
+              "annotations": {
+                "bold": true,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": " （同意后，游戏中的随机数会变得真正“幸运”，但女主的表情永远失去悲伤，变得诡异麻木）",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            }
+          ]
+        },
+        {
+          "id": "25cd82e7-4ed2-80b9-9e33-f0644aaed3e8",
+          "type": "bulleted_list_item",
+          "color": "default",
+          "richText": [
+            {
+              "type": "text",
+              "plain_text": "每失去一份特质，女主的“人性”就会减少一点，界面会变得更加扭曲，更容易落入更深的陷阱。",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "25cd82e7-4ed2-80cb-bcc7-c7de2284b46e",
+      "type": "numbered_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "“规则怪谈”式互动：",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": " 与求偶者的聊天界面本身就可能是不安全的。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "25cd82e7-4ed2-809e-886b-e02518e168b1",
+          "type": "bulleted_list_item",
+          "color": "default",
+          "richText": [
+            {
+              "type": "text",
+              "plain_text": "对方发来的图片，放大后可能在角落里看到不该有的东西。",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            }
+          ]
+        },
+        {
+          "id": "25cd82e7-4ed2-8034-b84c-c87487d0978d",
+          "type": "bulleted_list_item",
+          "color": "default",
+          "richText": [
+            {
+              "type": "text",
+              "plain_text": "对方可能会发来一条语音，点开后是长达10秒的寂静，然后是一声非人的叹息。",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            }
+          ]
+        },
+        {
+          "id": "25cd82e7-4ed2-8038-bd63-fd60574c221f",
+          "type": "bulleted_list_item",
+          "color": "default",
+          "richText": [
+            {
+              "type": "text",
+              "plain_text": "选择肢可能包含“被污染”的选项，文字会轻微扭曲跳动。",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "25cd82e7-4ed2-807c-8671-c2539a76f3c6",
+      "type": "numbered_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "环境异化：",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": " 随着剧情推进，女主的“现实世界”也会被求偶者的力量侵蚀。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "25cd82e7-4ed2-808e-b664-e03847023caa",
+          "type": "bulleted_list_item",
+          "color": "default",
+          "richText": [
+            {
+              "type": "text",
+              "plain_text": "和“时间小偷”约会后，回家的路会莫名变长，时钟会疯狂旋转。",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            }
+          ]
+        },
+        {
+          "id": "25cd82e7-4ed2-8007-a059-feb473bd7d2a",
+          "type": "bulleted_list_item",
+          "color": "default",
+          "richText": [
+            {
+              "type": "text",
+              "plain_text": "被“收藏家”盯上后，家里的物品会偶尔消失，出现在对方发来的“藏品室”照片里。",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "25cd82e7-4ed2-804f-bcbb-f5f7646f8460",
+      "type": "paragraph",
+      "color": "default",
+      "richText": []
+    },
+    {
+      "id": "25cd82e7-4ed2-80aa-8d73-dc96a3b52c1e",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "世界设定：边陲都市 & 心髓海",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "25cd82e7-4ed2-80c9-9d95-e44dc601466a",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "这个世界观将现实社会的病症（孤独、焦虑、消费主义、情感欺诈等等）",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "升格并隐喻",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "为一个超自然的恐怖实体生态系统。“红月”APP是现代科技与古老恐惧的结合体，而求偶者们则是人类集体潜意识中阴暗面的怪物。游戏的过程，就是女主在这个黑暗森林般的宇宙中，挣扎求存，并重新找回“自我”定义权的旅程。这让所有的荒诞和恐怖都拥有了一个深刻且合理的根基。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "25cd82e7-4ed2-8085-bdeb-f5646813688e",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "1. 表层世界：边陲都市 (The Frontier City)",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "25cd82e7-4ed2-803a-ba67-fbc79e4bc48b",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "外观：",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": " 一个看似正常，甚至有些过度繁华的现代大都市。科技水平略高于现实，全息广告、神经接入接口、生物识别技术随处可见。城市总是阴雨绵绵，或者被永不消散的霓虹灯光所笼罩，给人一种潮湿、拥挤、疏离的感觉。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "25cd82e7-4ed2-8023-8552-d1646319212f",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "社会氛围：",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": " 高度资本化、消费主义盛行。人们追求效率、成功和即时的情感满足，真实的、深层的人际关系变得稀有而珍贵。孤独感是一种普遍的“城市病”。大量的数据公司、生物科技公司和神秘的“用户体验优化”企业占据着经济主导。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "25cd82e7-4ed2-80a0-ba64-d3dd664c498f",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "关键点：",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": " 这个世界的人们",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "潜意识里都知道“有什么不对劲”",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "，但一种强大的、无形的力量（来自“心髓海”的渗透）让人们习惯于接受荒诞，将其合理化。新闻里偶尔会出现“离奇失踪”或“群体性癔症”的报道，但很快就会被新的娱乐热点淹没。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "25cd82e7-4ed2-80fb-958e-eff6f73842d3",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "2. 里层世界：心髓海 (The Psyche-Marrow Sea)",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "25cd82e7-4ed2-807e-a721-c1b89ccdef8e",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "本质：",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": " 并非物理意义上的海洋，而是一个",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "依附于现实世界的情感与意识维度",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "。它是所有智慧生物思维、记忆、欲望和恐惧的沉淀层，一个由纯粹“信息”和“特质”构成的混乱海洋。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "25cd82e7-4ed2-807f-a1cb-fa634c6d263b",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "特性：",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "25cd82e7-4ed2-806a-adaa-c40b5fd89d5a",
+          "type": "bulleted_list_item",
+          "color": "default",
+          "richText": [
+            {
+              "type": "text",
+              "plain_text": "信息即实在：",
+              "href": null,
+              "annotations": {
+                "bold": true,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": " 在心髓海中，一个强烈的念头、一段深刻的记忆、一种被广泛共享的情感（如集体的焦虑），都可以凝结成具有形体的怪异存在，或形成具有逻辑的“规则领域”。这就是各种“求偶者”的起源。",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            }
+          ]
+        },
+        {
+          "id": "25cd82e7-4ed2-808f-aba3-c559b6720d76",
+          "type": "bulleted_list_item",
+          "color": "default",
+          "richText": [
+            {
+              "type": "text",
+              "plain_text": "渴望锚点：",
+              "href": null,
+              "annotations": {
+                "bold": true,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": " 心髓海中的存在没有固定的形态，它们极度渴望来自现实世界的“锚点”——即拥有稳定形态和丰富“特质”的智慧生物（人类）。吞噬或绑定一个人类，能让他们获得更稳定的存在形式和力量。",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            }
+          ]
+        },
+        {
+          "id": "25cd82e7-4ed2-807f-bd61-c88c49d07687",
+          "type": "bulleted_list_item",
+          "color": "default",
+          "richText": [
+            {
+              "type": "text",
+              "plain_text": "污染与渗透：",
+              "href": null,
+              "annotations": {
+                "bold": true,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": " 心髓海会不断试图渗透现实世界。强大的情感波动（极度的恐惧、狂喜、孤独）就像灯塔，会吸引它们。它们会通过梦境、电子设备的信号干扰、甚至城市传说等方式渗入现实。",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "25cd82e7-4ed2-809e-b617-fc27896a20be",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "3. “红月”APP：跨界捕猎的接口",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "25cd82e7-4ed2-800c-a727-f9db74dd58e9",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "起源：",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": " “红月”并非由人类开发。它是一个诞生于心髓海的",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "超自然实体",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "，其本质是“",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "孤独与渴望的交汇概念",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "”的具象化。它感知到了边陲都市中弥漫的、尤其是像女主这样具有特定情感空洞的人群所散发出的强烈“信号”。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "25cd82e7-4ed2-8017-b34a-f7ca59c97df0",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "运作原理：",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "25cd82e7-4ed2-80b1-a452-f1c8a311bef8",
+          "type": "bulleted_list_item",
+          "color": "default",
+          "richText": [
+            {
+              "type": "text",
+              "plain_text": "诱饵：",
+              "href": null,
+              "annotations": {
+                "bold": true,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": " 它将自己伪装成一款高端、神秘的相亲APP，通过精准的算法（实则是心髓海的感知力）推送给目标用户。它的图标——一轮红月——本身就带有微弱的精神污染，会激发人内心深处的渴望与不安。",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            }
+          ]
+        },
+        {
+          "id": "25cd82e7-4ed2-806d-9407-cc885e76c26c",
+          "type": "bulleted_list_item",
+          "color": "default",
+          "richText": [
+            {
+              "type": "text",
+              "plain_text": "通道：",
+              "href": null,
+              "annotations": {
+                "bold": true,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": " 当用户下载并注册后，就等于在心髓海与现实世界之间",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": "主动打开了一个微型的、针对个人的通道",
+              "href": null,
+              "annotations": {
+                "bold": true,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": "。这赋予了“红月”合法介入用户生活的规则权限。",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            }
+          ]
+        },
+        {
+          "id": "25cd82e7-4ed2-8084-a439-f55138b6d012",
+          "type": "bulleted_list_item",
+          "color": "default",
+          "richText": [
+            {
+              "type": "text",
+              "plain_text": "猎场：",
+              "href": null,
+              "annotations": {
+                "bold": true,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": " APP的服务器就是“红月”本体的一部分，它构建了一个数字猎场，并召唤或吸引了13个强大的“求偶者”（心髓海中的居民）作为猎手。",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            }
+          ]
+        },
+        {
+          "id": "25cd82e7-4ed2-80de-b5d0-d5f209ed6d10",
+          "type": "bulleted_list_item",
+          "color": "default",
+          "richText": [
+            {
+              "type": "text",
+              "plain_text": "规则：",
+              "href": null,
+              "annotations": {
+                "bold": true,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": " “红月”制定了一套看似公平的“求爱规则”（七日时限、互动选择），实则是",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": "捕猎的仪式",
+              "href": null,
+              "annotations": {
+                "bold": true,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": "。遵守规则能更快地吸引猎物，规则的约束力也保护了“红月”不被现实世界的某些底层规则（或更强大的存在）立刻排斥。",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "25cd82e7-4ed2-8038-929c-e98ab6400931",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "4. “求偶者”的合理化：心髓海的居民",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "25cd82e7-4ed2-806e-8a87-c940f4b16394",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "他们不再是简单的骗子，而是心髓海中各种",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "情感概念或信息集群",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "的化身：",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "25cd82e7-4ed2-809d-9b21-ea1b4eb5bf59",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "“时间绅士”克罗诺斯先生：",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": " 他是“",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "集体对时间焦虑",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "”的化身。他收集时间，是为了填补心髓海中因人类永恒觉得“时间不够用”而形成的巨大漩涡。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "25cd82e7-4ed2-8051-8e72-f0260a29d512",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "“镜像双生”林：",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": " 他是“",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "社交模仿与身份认同渴望",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "”的集群。他完美复制他人，是因为他本身没有自我，他的存在依赖于“成为他人”。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "25cd82e7-4ed2-80d7-82a0-d2fa023ef367",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "“甜蜜素供应商”糖浆：",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": " 他是“",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "成瘾性快乐与逃避现实",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "”的具象。他将一切转化为甜蜜的虚无，是对现实痛苦的终极否定。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "25cd82e7-4ed2-8009-9aca-ffde57a05f6c",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "“概念窃贼”空无：",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": " 他是“",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "存在主义危机与意义解构",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "”的阴影。他偷窃概念，是为了理解它们，最终目的是让一切重归“空无”的宁静。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "25cd82e7-4ed2-80d5-bc85-ecbf81fa9c23",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "“人生剧场导演”梅菲斯特：",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": " 他是“",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "被观看欲与表演型人格",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "”的结晶。他需要观众和演员来完成他的“戏剧”，从而证明自己的存在。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "25cd82e7-4ed2-806c-bf1d-f0b22d1a7505",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "（其他求偶者可以类推：",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": " “杀猪盘”可能是“贪婪与信任透支”的化身，“器官贩卖者”可能是“对生命物质性的极端物化”的体现，等等。）",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "25cd82e7-4ed2-802b-87d3-d7f5144c50e3",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "5. 女主与“真命天子”的特殊性",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "25cd82e7-4ed2-804e-b089-e8d50419229f",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "女主：",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": " 她的“大龄离异”、“情感创伤”和“内心空洞”在心髓海的感知中，就像一个",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "信号放大器",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "。她的“空洞”不仅让她更容易被诱惑，也意味着她有更大的“容量”来承载求偶者们想要的“特质”，使她成为一个",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "极具价值的“优质猎物”",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "25cd82e7-4ed2-8019-b36d-cf5d44f25fa9",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "真命天子：",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": " 他可能是：",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "25cd82e7-4ed2-80da-b8b0-eee0ed1aa18e",
+          "type": "numbered_list_item",
+          "color": "default",
+          "richText": [
+            {
+              "type": "text",
+              "plain_text": "一个曾经被“红月”捕获但",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": "侥幸逃脱的幸存者",
+              "href": null,
+              "annotations": {
+                "bold": true,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": "，他回来是为了救人或复仇。",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            }
+          ]
+        },
+        {
+          "id": "25cd82e7-4ed2-800b-abca-db343edc4930",
+          "type": "numbered_list_item",
+          "color": "default",
+          "richText": [
+            {
+              "type": "text",
+              "plain_text": "一个自发形成的“",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": "保护性概念",
+              "href": null,
+              "annotations": {
+                "bold": true,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": "”的化身（如“微小的希望”、“坚韧的善意”），在心髓海中诞生，试图对抗“红月”。",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            }
+          ]
+        },
+        {
+          "id": "25cd82e7-4ed2-809a-9eba-f4626b4c042f",
+          "type": "numbered_list_item",
+          "color": "default",
+          "richText": [
+            {
+              "type": "text",
+              "plain_text": "一个意识到“红月”存在并试图从内部破坏它的",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": "黑客或调查员",
+              "href": null,
+              "annotations": {
+                "bold": true,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": "，他的意识通过技术手段接入了这个系统。",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            }
+          ],
+          "children": [
+            {
+              "id": "25cd82e7-4ed2-8057-82e7-e44568bfea2e",
+              "type": "paragraph",
+              "color": "default",
+              "richText": [
+                {
+                  "type": "text",
+                  "plain_text": "他的“真心”之所以珍贵，是因为在充满交易和掠夺的心髓海规则下，",
+                  "href": null,
+                  "annotations": {
+                    "bold": false,
+                    "italic": false,
+                    "strikethrough": false,
+                    "underline": false,
+                    "code": false,
+                    "color": "default"
+                  }
+                },
+                {
+                  "type": "text",
+                  "plain_text": "“无偿的给予”本身就是一种最强大的、违反它们底层逻辑的力量",
+                  "href": null,
+                  "annotations": {
+                    "bold": true,
+                    "italic": false,
+                    "strikethrough": false,
+                    "underline": false,
+                    "code": false,
+                    "color": "default"
+                  }
+                },
+                {
+                  "type": "text",
+                  "plain_text": "。",
+                  "href": null,
+                  "annotations": {
+                    "bold": false,
+                    "italic": false,
+                    "strikethrough": false,
+                    "underline": false,
+                    "code": false,
+                    "color": "default"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "25cd82e7-4ed2-8070-a796-fd890af84265",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "荒诞恐怖型“求偶者”人设与坏结局（示例5个）：",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "25cd82e7-4ed2-80fe-ab2c-e05ff8c2950e",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "1. 人设： “时间绅士” - 克罗诺斯先生",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "25cd82e7-4ed2-8082-b374-ced254415f5c",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "表象：",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": " 一个永远穿着精致复古西装，怀表从不离手的苍白男子。言辞极度耐心，仿佛拥有无限的时间。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "25cd82e7-4ed2-809e-bc7a-f5e83623f04b",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "诈骗故事线：",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": " 他抱怨世界太匆忙，渴望“真正沉淀下来的感情”。他会赠送你“多余的时间”（让你的 deadlines 莫名其妙延迟），然后恳求你“分享”你生命中的一段时间——比如“大学四年”或“与前任在一起的三年”。他声称这会让你们“共享生命的厚度”。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "25cd82e7-4ed2-8087-8f46-d90715a7a84a",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "坏结局：【时之囚】",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "25cd82e7-4ed2-80a0-917c-feb1c7e41028",
+          "type": "bulleted_list_item",
+          "color": "default",
+          "richText": [
+            {
+              "type": "text",
+              "plain_text": "同意后，女主会瞬间失去那段时间的所有记忆、技能和社会关系。她可能会突然发现自己不会打字了（因为大学学了计算机），或者不认识最好的朋友（因为那是工作后认识的）。而她本人则被囚禁在克罗诺斯的怀表里，成为一个不断重复某个甜蜜瞬间的虚影，为他精致的收藏提供“情感动能”。结局画面：一个特写，怀表玻璃盖下，微小的女主在永远微笑、点头、喝茶。",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "25cd82e7-4ed2-8047-9593-cc2eb76c9199",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "2. 人设： “镜像双生” - 林",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "25cd82e7-4ed2-8063-9de2-fc0e305fb28a",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "表象：",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": " 一个和女主兴趣爱好、人生经历几乎完全重合的“灵魂伴侣”。他完美得不像真人。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "25cd82e7-4ed2-80bf-bdc0-e22efbc082e5",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "诈骗故事线：",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": " 他声称这是“天作之合”。但他会开始抱怨现实世界对“他们”这种人的不公，诱导女主和他一起建立一个“只有彼此的世界”。他需要女主提供更多的“人生数据”来完善这个空间。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "25cd82e7-4ed2-80aa-a210-f506c6e3cc14",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "坏结局：【替代完成】",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "25cd82e7-4ed2-801a-a592-c017a9fee3e3",
+          "type": "bulleted_list_item",
+          "color": "default",
+          "richText": [
+            {
+              "type": "text",
+              "plain_text": "当女主提供足够多的信息（照片、日记、指纹、声音）后，林会笑着说：“现在，‘女主’这个存在就由我来完美地继续下去了。” 真正的女主则被分解成数据流，注入一个冰冷的等身人偶中，摆放在林的“完美之家”的沙发上，成为一个装饰品。结局画面：屏幕视角变成人偶的玻璃眼珠，看着“林”用着女主的脸和生活，在外面过得光彩照人。",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "25cd82e7-4ed2-804c-8773-dd4bb44356b8",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "3. 人设： “甜蜜素供应商” - 糖浆",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "25cd82e7-4ed2-80d0-9cf6-de1a36fcc4bd",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "表象：",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": " 一个永远笑眯眯的、胖乎乎的、喜欢做甜点的男人。他出现的场合总是充满了糖果、蛋糕和甜蜜的气息。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "25cd82e7-4ed2-80d0-8d34-f30a88cc3653",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "诈骗故事线：",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": " 他不断用甜食和甜言蜜语轰炸女主，声称要让她成为“世界上最幸福的女人”。但他的食物有 addictive property，吃了会让人产生强烈的愉悦和依赖感，并逐渐排斥其他味道（包括日常饭菜和实话）。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "25cd82e7-4ed2-8010-bb8a-e7f0a467bb6e",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "坏结局：【甜蜜工厂的原料】",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "25cd82e7-4ed2-8004-9600-ea4ef78e2478",
+          "type": "bulleted_list_item",
+          "color": "default",
+          "richText": [
+            {
+              "type": "text",
+              "plain_text": "最终，女主会发现自己再也尝不出咸味和苦味，身体也因为过量糖分变得臃肿麻木。糖浆会温柔地牵着她，走进他的“工厂”——一个由粘稠糖浆和扭曲人体组成的噩梦之地。她被融化成一种新的“甜蜜素”，成为他用来引诱下一个目标的原料。结局画面：一个第一视角，视野是粉红色的、粘稠的，看到糖浆正将一勺闪着诡异光泽的糖浆喂给下一个女孩。",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "25cd82e7-4ed2-802b-af71-dba004ac91fb",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "4. 人设： “概念窃贼” - 空无",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "25cd82e7-4ed2-80c6-801c-d266f542d2d8",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "表象：",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": " 一个存在感很模糊的男人，说话经常引用哲学概念，显得高深莫测。但他似乎记不住具体的事情。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "25cd82e7-4ed2-8090-b363-e7a1008e7eb8",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "诈骗故事线：",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": " 他与你讨论“爱”、“自由”、“勇气”等抽象概念的定义。他会赞美女主对“爱情”的理解真深刻，然后请求“借”去这个概念观摩一下，承诺会还。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "25cd82e7-4ed2-803e-9fd5-d864402b497b",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "坏结局：【存在性抹杀】",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "25cd82e7-4ed2-80a8-ae72-feac7012bce4",
+          "type": "bulleted_list_item",
+          "color": "default",
+          "richText": [
+            {
+              "type": "text",
+              "plain_text": "一旦同意“出借”，女主将永久性地失去对“爱情”的理解和感受能力。她看到相关词汇会困惑，无法再理解任何形式的爱。这只是一个开始，“空无”会继续索要“悲伤”、“愤怒”、“欲望”……直到女主变成一个没有任何情感和驱动力的空壳，最终像被橡皮擦掉一样，从所有人的记忆和现实中彻底消失，成为一个“从未存在过”的人。结局画面：游戏存档界面，所有关于女主的存档文件名字一个个变成乱码，然后消失。",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "25cd82e7-4ed2-8058-b370-d03cdae538ee",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "5. 人设： “人生剧场导演” - 梅菲斯特",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "25cd82e7-4ed2-80e4-8e89-cb0348bfe201",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "表象：",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": " 一个充满魅力、戏剧张力的男人，言谈举止仿佛在舞台上表演。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "25cd82e7-4ed2-8050-9c84-d333cfde98e5",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "诈骗故事线：",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": " 他声称女主的人生是一出乏味的悲剧，他可以为她重写剧本。他会给她设计各种“戏剧性”的桥段（英雄救美、公众告白），让女主体验极致的情感波动。但他需要女主交出“人生的主导权”。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "25cd82e7-4ed2-8033-aa75-e1d3e518a83c",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "坏结局：【永恒配角】",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "25cd82e7-4ed2-8011-8029-eaa6655ead86",
+          "type": "bulleted_list_item",
+          "color": "default",
+          "richText": [
+            {
+              "type": "text",
+              "plain_text": "交出主导权后，女主发现自己的生活确实变得戏剧化，但永远是衬托别人的配角、遭遇不幸的丑角、推动剧情的工具人。她无法反抗“剧本”的安排。最终，她被永远困在梅菲斯特的“永恒剧场”里，穿着破旧戏服，在无尽的轮回中扮演着被抛弃、被欺骗的角色，为台下不存在的观众提供“悲剧的审美体验”。结局画面：女主在一个永不下演的舞台上，机械地重复着哭泣、奔跑、跌倒的动作，眼神空洞。",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "263d82e7-4ed2-80fe-a3d1-e8f51db6208d",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "剧情氛围：冷冽的优雅与无知的恐怖",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "263d82e7-4ed2-8096-a029-c8850e277716",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "语调：",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": " 采用第三人称，冷静、疏离，仿佛在观察显微镜下的标本，或阅读一份关于异常现象的古旧档案。即使描述最恐怖的事件，也保持一种近乎残忍的优雅。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "263d82e7-4ed2-80c5-8556-fa722861b893",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "知识即危险：",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": " 理解正在发生的事情，本身就会改变你。每一个被窥见的真相，都会在你灵魂上留下灼痕。求知欲是最大的驱动力，也是最深的陷阱。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "263d82e7-4ed2-8085-9c88-f835014d5f52",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "欲望即货币：",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": " 一切交易皆以“特质”结算。爱、记忆、时间、恐惧……这些是流通于心髓海的硬通货。你的渴望，是你唯一的筹码，也是你唯一的弱点。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "263d82e7-4ed2-8039-83ec-c1fe29edc6c6",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "仪式感：",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": " 每一次对话都是一次微小的降神仪式，每一次选择都是在对未知进行献祭。日常行为被赋予隐秘的、可怕的意义。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "263d82e7-4ed2-80ae-b677-d62e1643a510",
+      "type": "divider"
+    },
+    {
+      "id": "263d82e7-4ed2-8083-a3da-f34a3c3f843e",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "核心剧情叙述",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "263d82e7-4ed2-803e-ae33-e3a0ae6a1215",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "（一） 开端：一则无法拒绝的邀请",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "263d82e7-4ed2-800f-9303-e67c7104de81",
+      "type": "quote",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "档案编号：LY-737 // 对象：[女主] // 状态：已招募",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "263d82e7-4ed2-8061-9e87-f1f41ffb33a0",
+          "type": "paragraph",
+          "color": "default",
+          "richText": [
+            {
+              "type": "text",
+              "plain_text": "摘录：",
+              "href": null,
+              "annotations": {
+                "bold": true,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": " 对象于███日晚间，在个人电子设备上发现一未授权应用程序，图标为",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": "一轮侵蚀中的暗红色月亮",
+              "href": null,
+              "annotations": {
+                "bold": true,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": "。对象描述其为“一款能提供极致亲密体验的服务”。初始界面显示：“",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": "红月知悉你的渴求。",
+              "href": null,
+              "annotations": {
+                "bold": true,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": "” 对象出于……（数据抹除）……接受了条款。协议已生效。通道已打开。",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "263d82e7-4ed2-809d-8dea-d9cd828452de",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "叙事：",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": " 女主的生活是一杯冷却的咖啡，沉淀着过往婚姻的苦涩渣滓。她渴望温暖，而非这般死寂。于是，当“红月”在她手机屏幕上投下那不祥的光晕时，她指间的迟疑仅持续了片刻。那并非下载，更像是一种",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "认领",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "。一行字浮现，如同直接镌刻在视网膜上：“",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "你缺失的，必将寻回。于红月之下。",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "” 这不是安慰，这是一个预言，或者说，一个判决。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "263d82e7-4ed2-8062-b1eb-d108dd0f77c6",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "（二） 过程：在沙龙与猎场之间",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "263d82e7-4ed2-80e9-a9cf-e3aeb443dd5d",
+      "type": "quote",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "通信记录 // 来源：红月服务器（碎片化恢复）",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "263d82e7-4ed2-8021-a056-fbb0f59c685c",
+          "type": "paragraph",
+          "color": "default",
+          "richText": [
+            {
+              "type": "text",
+              "plain_text": "用户【■■■】（暂命名：克罗诺斯）：",
+              "href": null,
+              "annotations": {
+                "bold": true,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": " “时间之沙从不止息，亲爱的朋友。你怎能容忍它在你指缝间 wasted？我有一间沙龙，只对永恒的旅人开放。你只需支付……入场券。譬如，你",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": "十八岁生日那天的全部日光",
+              "href": null,
+              "annotations": {
+                "bold": true,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": "。那是微不足道的代价，为了……不朽的谈资。”",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            }
+          ]
+        },
+        {
+          "id": "263d82e7-4ed2-808c-bedf-e18920896a51",
+          "type": "paragraph",
+          "color": "default",
+          "richText": [
+            {
+              "type": "text",
+              "plain_text": "用户【女主】：",
+              "href": null,
+              "annotations": {
+                "bold": true,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": " “我……我不记得那天是否有阳光。”",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            }
+          ]
+        },
+        {
+          "id": "263d82e7-4ed2-809d-9421-c84536150c9f",
+          "type": "paragraph",
+          "color": "default",
+          "richText": [
+            {
+              "type": "text",
+              "plain_text": "用户【克罗诺斯】：",
+              "href": null,
+              "annotations": {
+                "bold": true,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": " “",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": "它存在过。这便足够。",
+              "href": null,
+              "annotations": {
+                "bold": true,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": "”",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "263d82e7-4ed2-800e-a7c6-fc00046c756d",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "叙事：",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": " 红月APP是一个扭曲的沙龙，而她的追求者们，是其中最彬彬有礼的掠食者。他们不谈爱，他们谈",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "交易",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "。一位自称克罗诺斯的绅士，言谈间带着古铜与尘埃的气息，他提议用女主记忆中一段“无用的光阴”换取进入他“永恒俱乐部”的资格。他称那光阴为“沉淀物”，而女主知道，那是她的一部分",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "脊梁",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "。\n另一位，代号“糖浆”，他的消息总伴随着一种近乎黏腻的甜味，承诺以“无瑕的愉悦”填充她内心的沟壑。他只要求一个小小的回报：",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "她味觉中关于‘苦’的感知",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "。“你不再需要它了，”他低语，“在我的世界里，只有蜜糖的永恒黎明。”\n每一次对话都是一场优雅的拍卖会，女主拍卖着自己作为人的组成部分。而每一次获胜，都让她离完整的“人”更远一步。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "263d82e7-4ed2-8032-b70f-f0f8a772ff5c",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "（三） 真相：心髓海的回响",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "263d82e7-4ed2-80fc-a8bb-f64d32a05daa",
+      "type": "quote",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "文献摘抄 // 疑似出自《心渊侧写》残章",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "263d82e7-4ed2-80f3-bcf0-ec3bcf1075cb",
+          "type": "paragraph",
+          "color": "default",
+          "richText": [
+            {
+              "type": "text",
+              "plain_text": "“",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": "心髓海",
+              "href": null,
+              "annotations": {
+                "bold": true,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": "非海，乃众生心绪沉淀之层，记忆与欲望的坟场。其中居民，乃念之凝结核，渴之化身。它们无具象，故渴求形态；它们无实质，故觊觎",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": "特质",
+              "href": null,
+              "annotations": {
+                "bold": true,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": "。红月，乃一强大意识，自心髓海中升腾，其本质为‘",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": "无餍的孤独",
+              "href": null,
+              "annotations": {
+                "bold": true,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": "’。它编织罗网，非为吞噬，实为……",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": "收集",
+              "href": null,
+              "annotations": {
+                "bold": true,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": "。它是一座博物馆的馆长，而你我，皆是其展品。”",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "263d82e7-4ed2-8083-83b6-f35b51efb035",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "叙事：",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": " 通过破碎的线索、错误的镜像、以及在灵视瞬间窥见的可怖真相，女主逐渐理解。她并非在约会，而是在为一座",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "超越理解的博物馆提供展品",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "。而她自己，正是那件即将完工的中心展品——“",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "承载千种碎片的空容器",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "”。求偶者们是热情的策展人，争相为这件杰作贡献自己的一份力量（从她身上剥离的一份特质）。\n唯一的微光，来自一位匿名者。他的信息没有任何甜美的承诺，只有冰冷的警告和晦涩的提示。他称她为“",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "同行者",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "”，而非“藏品”。他教导她如何解读心髓海的“潮汐”，如何在那充满恶意的优雅面前，用",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "冰冷的逻辑",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "和",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "未被交易的情感",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "作为武器。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "263d82e7-4ed2-80c6-a2c2-f5913d1abd67",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "（四） 结局：破妄，或成为典藏",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "263d82e7-4ed2-8099-91d2-c66fbf52b575",
+      "type": "quote",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "最终状态预测 // 多种可能",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "263d82e7-4ed2-803d-a519-dcdd10296bdc",
+          "type": "paragraph",
+          "color": "default",
+          "richText": [
+            {
+              "type": "text",
+              "plain_text": "结局A：【完美展品】",
+              "href": null,
+              "annotations": {
+                "bold": true,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": "\n女主成功集齐了某位（或多位）求偶者所需的全部“特质”。她作为“人”的存在被彻底解构，其空洞被完美的、来自心髓海的造物所填充。她端坐于红月的殿堂中，美丽、永恒、空洞，成为一件标志着红月收藏癖胜利的终极 trophy。",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            }
+          ]
+        },
+        {
+          "id": "263d82e7-4ed2-80df-96a6-d97b80bb7366",
+          "type": "paragraph",
+          "color": "default",
+          "richText": [
+            {
+              "type": "text",
+              "plain_text": "结局B：【虚妄自由】",
+              "href": null,
+              "annotations": {
+                "bold": true,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": "\n在匿名者的帮助下，女主切断了与红月的连接。她回归日常，阳光刺眼，人群喧嚣。但她的一部分已永远留在了心髓海。她失去了对“爱”的信任，或对“时间”的感知。她自由了，但也",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": "残破了",
+              "href": null,
+              "annotations": {
+                "bold": true,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": "。她永远在人群中感到孤独，因为她知道何种恐惧潜藏在甜蜜的承诺之下。",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            }
+          ]
+        },
+        {
+          "id": "263d82e7-4ed2-801b-9f34-db18fde96d8b",
+          "type": "paragraph",
+          "color": "default",
+          "richText": [
+            {
+              "type": "text",
+              "plain_text": "结局C：【新晋策展人】",
+              "href": null,
+              "annotations": {
+                "bold": true,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": "\n女主未能逃脱，但她理解了游戏的全部规则。她反向利用了求偶者们，吞噬了它们的核心概念，将它们化为己用。她不再是被收藏者，而是成为了",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": "心髓海中的新势力",
+              "href": null,
+              "annotations": {
+                "bold": true,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": "，一位拥有着人类过去与超自然现在的、危险的",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": "收藏家",
+              "href": null,
+              "annotations": {
+                "bold": true,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": "。她在红月的光芒之外，投下了属于自己的阴影。",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "263d82e7-4ed2-800a-ae39-ebcf75df4034",
+      "type": "divider"
+    },
+    {
+      "id": "263d82e7-4ed2-80a5-b2d6-fcb96ca5cd85",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "游戏内文本示例（求偶者消息）",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "263d82e7-4ed2-80e7-a544-ea3af8cf78ad",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "【镜像双生】",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "263d82e7-4ed2-800d-b42d-cd99a281fd24",
+          "type": "bulleted_list_item",
+          "color": "default",
+          "richText": [
+            {
+              "type": "text",
+              "plain_text": "“我注意到你灵魂的轮廓与我的空缺完美契合。让我们……交换阴影。把你的‘孤独’给我，我的‘完满’予你。我们将成为彼此最完美的倒影，直至所有镜子都失去意义。”",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "263d82e7-4ed2-8078-b60d-effaacdb7752",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "【概念窃贼】",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "263d82e7-4ed2-805c-8fa5-f5180a2ec6d3",
+          "type": "bulleted_list_item",
+          "color": "default",
+          "richText": [
+            {
+              "type": "text",
+              "plain_text": "“你对‘勇气’的定义令我着迷。如此……鲜活而脆弱。请允许我暂时保管它。我将把它置于我的思维殿堂中最荣耀的展台。作为回报，我将赠予你‘无知’的宁静——一种更高级的生存状态。”",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "263d82e7-4ed2-8068-92d1-c551e7a20cce",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "【真名天子/匿名者】",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "children": [
+        {
+          "id": "263d82e7-4ed2-8022-be18-c7c5c1d66ab8",
+          "type": "bulleted_list_item",
+          "color": "default",
+          "richText": [
+            {
+              "type": "text",
+              "plain_text": "“不要聆听它们的诗歌。它们的承诺是精心调制的毒药，针对你的渴望。",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": "保持饥饿。保持愚蠢。",
+              "href": null,
+              "annotations": {
+                "bold": true,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": " 你的不完美，是你最锋利的武器。记住，在心髓海，",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": "理解即是变形",
+              "href": null,
+              "annotations": {
+                "bold": true,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            },
+            {
+              "type": "text",
+              "plain_text": "。有时，无知是唯一的护盾。”",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "263d82e7-4ed2-803b-809b-e9ba3a6c2868",
+      "type": "paragraph",
+      "color": "default",
+      "richText": []
+    }
+  ],
+  "outboundPageIds": []
+}
