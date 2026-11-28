@@ -12,6 +12,7 @@ export interface NoteSummary {
   readingTime: number;
   cover?: string;
   icon?: string;
+  pinned?: boolean;
   notionPageId?: string;
   notionUrl?: string;
   relativePath: string;

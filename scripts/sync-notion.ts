@@ -6,6 +6,7 @@ import {
   fetchNotionPostContent,
 } from "../src/lib/notes/notion-client";
 import {
+  BLOG_PRIMARY_CATEGORIES,
   getNotionConfig,
   NOTION_CONTENT_DIR,
   NOTION_INDEX_PATH,
@@ -125,11 +126,24 @@ async function localizeBlockMedia(
 
 function buildCategories(posts: NoteSummary[]): NoteCategory[] {
   const counts = new Map<string, number>();
+  for (const primary of BLOG_PRIMARY_CATEGORIES) {
+    counts.set(primary, 0);
+  }
   for (const post of posts) {
     counts.set(post.category, (counts.get(post.category) ?? 0) + 1);
   }
+
+  const primaryOrder = new Map<string, number>(
+    BLOG_PRIMARY_CATEGORIES.map((name, idx) => [name, idx]),
+  );
+
   return [...counts.entries()]
     .sort((a, b) => {
+      const aPrimary = primaryOrder.get(a[0]);
+      const bPrimary = primaryOrder.get(b[0]);
+      if (aPrimary !== undefined && bPrimary !== undefined) return aPrimary - bPrimary;
+      if (aPrimary !== undefined) return -1;
+      if (bPrimary !== undefined) return 1;
       if (a[0] === DEFAULT_CATEGORY && b[0] !== DEFAULT_CATEGORY) return 1;
       if (b[0] === DEFAULT_CATEGORY && a[0] !== DEFAULT_CATEGORY) return -1;
       return a[0].localeCompare(b[0], "zh-CN");

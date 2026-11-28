@@ -18,6 +18,15 @@ export const NOTION_POSTS_DIR = path.join(NOTION_CONTENT_DIR, "posts");
 export const NOTION_MARKDOWN_DIR = path.join(NOTION_CONTENT_DIR, "markdown");
 export const NOTION_PUBLIC_ASSETS_DIR = path.join(process.cwd(), "public", "notion-assets");
 
+export const BLOG_PRIMARY_CATEGORIES = [
+  "佛学相关",
+  "游戏策划",
+  "概念艺术",
+  "计算机图形学",
+  "物理模拟仿真",
+  "技术策划",
+] as const;
+
 const DEFAULT_PUBLISH_STATUSES = [
   "published",
   "publish",

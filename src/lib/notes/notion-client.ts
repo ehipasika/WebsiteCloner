@@ -414,6 +414,11 @@ function extractPageRecord(
   ]);
   const summary = readPropertyPlainText(summaryProp);
 
+  const pinnedProp = findPropertyByNames(properties, ["pinned", "pin", "置顶", "精选"]);
+  const pinned = Boolean(
+    pinnedProp && asString(pinnedProp.type) === "checkbox" && pinnedProp.checkbox === true,
+  );
+
   const coverMedia = parseMediaRef(rawPage.cover);
   const icon = parseIcon(rawPage.icon);
   const iconMedia = icon?.type === "image" ? parseMediaRef(rawPage.icon) : undefined;
@@ -449,6 +454,7 @@ function extractPageRecord(
       readingTime: 1,
       cover: coverUrl,
       icon: iconDisplay,
+      pinned: pinned || undefined,
       notionPageId: pageId,
       notionUrl: asString(rawPage.url) || undefined,
       relativePath: `notion:${pageId}`,
@@ -743,6 +749,8 @@ export async function fetchNotionPageList(
   }
 
   pages.sort((a, b) => {
+    const pinnedDiff = Number(Boolean(b.summary.pinned)) - Number(Boolean(a.summary.pinned));
+    if (pinnedDiff !== 0) return pinnedDiff;
     const dateCompare = b.summary.date.localeCompare(a.summary.date);
     if (dateCompare !== 0) return dateCompare;
     return a.summary.title.localeCompare(b.summary.title, "zh-CN");
