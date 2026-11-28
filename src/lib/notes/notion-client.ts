@@ -457,6 +457,7 @@ function extractPageRecord(
       pinned: pinned || undefined,
       notionPageId: pageId,
       notionUrl: asString(rawPage.url) || undefined,
+      lastEditedTime: lastEditedTime || undefined,
       relativePath: `notion:${pageId}`,
     },
   };

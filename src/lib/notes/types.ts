@@ -15,6 +15,7 @@ export interface NoteSummary {
   pinned?: boolean;
   notionPageId?: string;
   notionUrl?: string;
+  lastEditedTime?: string;
   relativePath: string;
 }
 

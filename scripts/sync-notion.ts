@@ -266,9 +266,46 @@ function pruneStaleAssetDirs(validSlugs: Set<string>, keptFiles: Set<string>): v
   }
 }
 
+function collectExistingLocalAssets(
+  blocks: NotionBlockNode[],
+  cover: string | undefined,
+  keptFiles: Set<string>,
+): void {
+  const registerUrl = (publicUrl?: string) => {
+    if (!publicUrl || !publicUrl.startsWith("/notion-assets/")) return;
+    const rel = publicUrl
+      .slice("/notion-assets/".length)
+      .split("/")
+      .map((seg) => decodeURIComponent(seg))
+      .join(path.sep);
+    keptFiles.add(path.join(NOTION_PUBLIC_ASSETS_DIR, rel));
+  };
+
+  registerUrl(cover);
+  const walk = (nodes: NotionBlockNode[]) => {
+    for (const node of nodes) {
+      registerUrl(node.media?.localPath);
+      if (node.children?.length) walk(node.children);
+    }
+  };
+  walk(blocks);
+}
+
+function readExistingSyncedPost(slug: string): SyncedNotionPost | null {
+  const jsonPath = path.join(NOTION_POSTS_DIR, `${slug}.json`);
+  if (!fs.existsSync(jsonPath)) return null;
+  try {
+    return JSON.parse(fs.readFileSync(jsonPath, "utf-8")) as SyncedNotionPost;
+  } catch {
+    return null;
+  }
+}
+
 async function main(): Promise<void> {
   loadEnvFile(path.join(process.cwd(), ".env.local"));
   loadEnvFile(path.join(process.cwd(), ".env"));
+
+  const forceFullSync = process.argv.includes("--force") || process.argv.includes("-f");
 
   const config = getNotionConfig();
   if (!config.token) {
@@ -282,7 +319,9 @@ async function main(): Promise<void> {
     process.exit(1);
   }
 
-  console.log("[sync:notion] Fetching published pages from Notion...");
+  console.log(
+    `[sync:notion] Fetching published pages from Notion (${forceFullSync ? "full" : "incremental"} mode)...`,
+  );
   const { sourceKind, sourceId, pages } = await fetchNotionPageList(config);
   console.log(`[sync:notion] Found ${pages.length} published page(s) from ${sourceKind} (${sourceId}).`);
 
@@ -295,10 +334,37 @@ async function main(): Promise<void> {
   const validMdFiles = new Set<string>();
   const validSlugs = new Set<string>();
   const keptAssetFiles = new Set<string>();
+  let syncedCount = 0;
+  let skippedCount = 0;
 
   for (let i = 0; i < pages.length; i += 1) {
     const pageRecord = pages[i]!;
-    console.log(`[sync:notion] (${i + 1}/${pages.length}) Syncing "${pageRecord.summary.title}" (${pageRecord.summary.slug})...`);
+    const jsonName = `${pageRecord.summary.slug}.json`;
+    const mdName = `${pageRecord.summary.slug}.md`;
+    const existing = !forceFullSync ? readExistingSyncedPost(pageRecord.summary.slug) : null;
+
+    if (
+      existing &&
+      existing.meta.notionPageId === pageRecord.pageId &&
+      existing.meta.lastEditedTime &&
+      pageRecord.summary.lastEditedTime &&
+      existing.meta.lastEditedTime === pageRecord.summary.lastEditedTime &&
+      fs.existsSync(path.join(NOTION_MARKDOWN_DIR, mdName))
+    ) {
+      // Unchanged in Notion — reuse cached blocks, markdown, and local media!
+      collectExistingLocalAssets(existing.blocks, existing.meta.cover, keptAssetFiles);
+      summaries.push(existing.meta);
+      validJsonFiles.add(jsonName);
+      validMdFiles.add(mdName);
+      validSlugs.add(existing.meta.slug);
+      skippedCount += 1;
+      continue;
+    }
+
+    console.log(
+      `[sync:notion] (${i + 1}/${pages.length}) Syncing "${pageRecord.summary.title}" (${pageRecord.summary.slug})...`,
+    );
+    syncedCount += 1;
 
     const fetched = await fetchNotionPostContent(config.token, pageRecord);
 
@@ -319,8 +385,6 @@ async function main(): Promise<void> {
       outboundPageIds: fetched.outboundPageIds,
     };
 
-    const jsonName = `${fetched.summary.slug}.json`;
-    const mdName = `${fetched.summary.slug}.md`;
     await writeFileSafe(
       path.join(NOTION_POSTS_DIR, jsonName),
       `${JSON.stringify(syncedPost, null, 2)}\n`,
@@ -352,7 +416,7 @@ async function main(): Promise<void> {
   await writeFileSafe(NOTION_INDEX_PATH, `${JSON.stringify(indexPayload, null, 2)}\n`);
 
   console.log(
-    `[sync:notion] Done! Synced ${summaries.length} post(s), ${keptAssetFiles.size} local asset(s) to content/notion/.`,
+    `[sync:notion] Done! Updated ${syncedCount}, skipped ${skippedCount} unchanged (${summaries.length} total, ${keptAssetFiles.size} local asset(s)).`,
   );
 }
 

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "syncedAt": "2026-11-28T22:39:11.433Z",
+  "syncedAt": "2026-11-28T22:46:42.182Z",
   "sourceKind": "database",
   "sourceId": "426d82e7-4ed2-80aa-9a41-fc45621e7875",
   "categories": [
@@ -10,7 +10,7 @@
     },
     {
       "name": "游戏策划",
-      "count": 6
+      "count": 7
     },
     {
       "name": "概念艺术",
@@ -35,6 +35,22 @@
   ],
   "posts": [
     {
+      "slug": "Untitled",
+      "title": "Untitled",
+      "date": "2026-11-28",
+      "category": "游戏策划",
+      "tags": [
+        "世界观",
+        "机制设计"
+      ],
+      "summary": "",
+      "readingTime": 1,
+      "notionPageId": "426d82e7-4ed2-8050-9735-ee89809f4c98",
+      "notionUrl": "https://app.notion.com/p/426d82e74ed280509735ee89809f4c98",
+      "lastEditedTime": "2026-11-28T22:41:00.000Z",
+      "relativePath": "notion:426d82e7-4ed2-8050-9735-ee89809f4c98"
+    },
+    {
       "slug": "回响体-·-同频者-Echoform·In-Phase",
       "title": "回响体 · 同频者 Echoform·In-Phase",
       "date": "2026-01-10",
@@ -47,6 +63,7 @@
       "readingTime": 1,
       "notionPageId": "2e4d82e7-4ed2-80ef-a396-fa0094d03db2",
       "notionUrl": "https://app.notion.com/p/Echoform-In-Phase-2e4d82e74ed280efa396fa0094d03db2",
+      "lastEditedTime": "2026-11-28T21:02:00.000Z",
       "relativePath": "notion:2e4d82e7-4ed2-80ef-a396-fa0094d03db2"
     },
     {
@@ -63,6 +80,7 @@
       "readingTime": 4,
       "notionPageId": "26bd82e7-4ed2-8060-8abb-e17d0b1242fb",
       "notionUrl": "https://app.notion.com/p/26bd82e74ed280608abbe17d0b1242fb",
+      "lastEditedTime": "2026-11-28T21:02:00.000Z",
       "relativePath": "notion:26bd82e7-4ed2-8060-8abb-e17d0b1242fb"
     },
     {
@@ -80,6 +98,7 @@
       "icon": "😍",
       "notionPageId": "25cd82e7-4ed2-804f-8901-eb06516a0be1",
       "notionUrl": "https://app.notion.com/p/app-25cd82e74ed2804f8901eb06516a0be1",
+      "lastEditedTime": "2026-11-28T22:34:00.000Z",
       "relativePath": "notion:25cd82e7-4ed2-804f-8901-eb06516a0be1"
     },
     {
@@ -96,6 +115,7 @@
       "readingTime": 3,
       "notionPageId": "24fd82e7-4ed2-8094-94b6-e9a473c2b3f0",
       "notionUrl": "https://app.notion.com/p/AI-24fd82e74ed2809494b6e9a473c2b3f0",
+      "lastEditedTime": "2026-11-28T20:59:00.000Z",
       "relativePath": "notion:24fd82e7-4ed2-8094-94b6-e9a473c2b3f0"
     },
     {
@@ -111,6 +131,7 @@
       "readingTime": 5,
       "notionPageId": "249d82e7-4ed2-804a-a933-c895b9f3204a",
       "notionUrl": "https://app.notion.com/p/249d82e74ed2804aa933c895b9f3204a",
+      "lastEditedTime": "2026-11-28T20:58:00.000Z",
       "relativePath": "notion:249d82e7-4ed2-804a-a933-c895b9f3204a"
     },
     {
@@ -128,6 +149,7 @@
       "cover": "https://app.notion.com/images/page-cover/nationalMuseumOfAsianArt_sparrowsFeedingTheirYoung.jpg",
       "notionPageId": "23ed82e7-4ed2-80b5-a077-d792b66458a9",
       "notionUrl": "https://app.notion.com/p/Oracle-s-Burden-GDD-23ed82e74ed280b5a077d792b66458a9",
+      "lastEditedTime": "2026-11-28T20:58:00.000Z",
       "relativePath": "notion:23ed82e7-4ed2-80b5-a077-d792b66458a9"
     },
     {
@@ -143,6 +165,7 @@
       "readingTime": 8,
       "notionPageId": "232d82e7-4ed2-8040-ad32-cbb328edbef1",
       "notionUrl": "https://app.notion.com/p/F4-232d82e74ed28040ad32cbb328edbef1",
+      "lastEditedTime": "2026-11-28T20:58:00.000Z",
       "relativePath": "notion:232d82e7-4ed2-8040-ad32-cbb328edbef1"
     },
     {
@@ -158,6 +181,7 @@
       "readingTime": 15,
       "notionPageId": "226d82e7-4ed2-808d-b16c-c99fcae63a5b",
       "notionUrl": "https://app.notion.com/p/226d82e74ed2808db16cc99fcae63a5b",
+      "lastEditedTime": "2026-11-28T20:58:00.000Z",
       "relativePath": "notion:226d82e7-4ed2-808d-b16c-c99fcae63a5b"
     },
     {
@@ -171,6 +195,7 @@
       "readingTime": 6,
       "notionPageId": "1f3d82e7-4ed2-8004-bfe0-ea253e8ee36b",
       "notionUrl": "https://app.notion.com/p/1f3d82e74ed28004bfe0ea253e8ee36b",
+      "lastEditedTime": "2026-11-28T20:58:00.000Z",
       "relativePath": "notion:1f3d82e7-4ed2-8004-bfe0-ea253e8ee36b"
     },
     {
@@ -184,6 +209,7 @@
       "readingTime": 4,
       "notionPageId": "1d8d82e7-4ed2-806c-82c6-dd349ace15f6",
       "notionUrl": "https://app.notion.com/p/1d8d82e74ed2806c82c6dd349ace15f6",
+      "lastEditedTime": "2026-11-28T21:02:00.000Z",
       "relativePath": "notion:1d8d82e7-4ed2-806c-82c6-dd349ace15f6"
     },
     {
@@ -199,6 +225,7 @@
       "readingTime": 6,
       "notionPageId": "1c6d82e7-4ed2-8041-a153-df4846ed3769",
       "notionUrl": "https://app.notion.com/p/1c6d82e74ed28041a153df4846ed3769",
+      "lastEditedTime": "2026-11-28T21:40:00.000Z",
       "relativePath": "notion:1c6d82e7-4ed2-8041-a153-df4846ed3769"
     },
     {
@@ -214,6 +241,7 @@
       "readingTime": 13,
       "notionPageId": "1b2d82e7-4ed2-8085-ae14-f77cc4e2c4d0",
       "notionUrl": "https://app.notion.com/p/1b2d82e74ed28085ae14f77cc4e2c4d0",
+      "lastEditedTime": "2026-11-28T21:02:00.000Z",
       "relativePath": "notion:1b2d82e7-4ed2-8085-ae14-f77cc4e2c4d0"
     },
     {
@@ -230,6 +258,7 @@
       "readingTime": 70,
       "notionPageId": "57f89b34-635b-452e-b9f6-51a551eb48fe",
       "notionUrl": "https://app.notion.com/p/57f89b34635b452eb9f651a551eb48fe",
+      "lastEditedTime": "2026-11-28T20:58:00.000Z",
       "relativePath": "notion:57f89b34-635b-452e-b9f6-51a551eb48fe"
     },
     {
@@ -245,6 +274,7 @@
       "readingTime": 20,
       "notionPageId": "2190fd33-3ca3-4200-8c92-057a26802852",
       "notionUrl": "https://app.notion.com/p/AI-2190fd333ca342008c92057a26802852",
+      "lastEditedTime": "2026-11-28T20:58:00.000Z",
       "relativePath": "notion:2190fd33-3ca3-4200-8c92-057a26802852"
     },
     {
@@ -262,6 +292,7 @@
       "icon": "👶",
       "notionPageId": "dfc59bf0-700c-4c4d-a010-b3e6c326c126",
       "notionUrl": "https://app.notion.com/p/GDD-AI-dfc59bf0700c4c4da010b3e6c326c126",
+      "lastEditedTime": "2026-11-28T22:32:00.000Z",
       "relativePath": "notion:dfc59bf0-700c-4c4d-a010-b3e6c326c126"
     },
     {
@@ -277,6 +308,7 @@
       "readingTime": 2,
       "notionPageId": "c427d7f4-bc04-4f6c-bee9-6928b56eab1d",
       "notionUrl": "https://app.notion.com/p/CG-Movie-Production-Pipeline-c427d7f4bc044f6cbee96928b56eab1d",
+      "lastEditedTime": "2026-11-28T20:59:00.000Z",
       "relativePath": "notion:c427d7f4-bc04-4f6c-bee9-6928b56eab1d"
     },
     {
@@ -293,6 +325,7 @@
       "readingTime": 19,
       "notionPageId": "58f00078-eec5-4861-94a7-76e135b31b1a",
       "notionUrl": "https://app.notion.com/p/58f00078eec5486194a776e135b31b1a",
+      "lastEditedTime": "2026-11-28T20:59:00.000Z",
       "relativePath": "notion:58f00078-eec5-4861-94a7-76e135b31b1a"
     },
     {
@@ -310,6 +343,7 @@
       "icon": "🏁",
       "notionPageId": "0cac3fc3-468e-4404-935d-78fe67b6df14",
       "notionUrl": "https://app.notion.com/p/CAMF-x-BeamNG-0cac3fc3468e4404935d78fe67b6df14",
+      "lastEditedTime": "2026-11-28T22:32:00.000Z",
       "relativePath": "notion:0cac3fc3-468e-4404-935d-78fe67b6df14"
     },
     {
@@ -326,6 +360,7 @@
       "icon": "🏎️",
       "notionPageId": "9652af73-0990-4737-a5a4-5e446a0ddb9f",
       "notionUrl": "https://app.notion.com/p/TerrainTrek-9652af7309904737a5a45e446a0ddb9f",
+      "lastEditedTime": "2026-11-28T22:31:00.000Z",
       "relativePath": "notion:9652af73-0990-4737-a5a4-5e446a0ddb9f"
     },
     {
@@ -342,6 +377,7 @@
       "icon": "😩",
       "notionPageId": "5fc0473c-0b6c-48d3-8457-5f15d1dcf4a6",
       "notionUrl": "https://app.notion.com/p/5fc0473c0b6c48d384575f15d1dcf4a6",
+      "lastEditedTime": "2026-11-28T22:31:00.000Z",
       "relativePath": "notion:5fc0473c-0b6c-48d3-8457-5f15d1dcf4a6"
     },
     {
@@ -359,6 +395,7 @@
       "icon": "🏎️",
       "notionPageId": "c12aff70-276c-4ad5-ae34-09e98fad62dc",
       "notionUrl": "https://app.notion.com/p/c12aff70276c4ad5ae3409e98fad62dc",
+      "lastEditedTime": "2026-11-28T20:59:00.000Z",
       "relativePath": "notion:c12aff70-276c-4ad5-ae34-09e98fad62dc"
     },
     {
@@ -377,6 +414,7 @@
       "icon": "🌐",
       "notionPageId": "da11b127-0a11-4f6b-9323-c7356722128c",
       "notionUrl": "https://app.notion.com/p/da11b1270a114f6b9323c7356722128c",
+      "lastEditedTime": "2026-11-28T22:31:00.000Z",
       "relativePath": "notion:da11b127-0a11-4f6b-9323-c7356722128c"
     },
     {
@@ -396,6 +434,7 @@
       "icon": "🧿",
       "notionPageId": "ea6f2790-6a1f-4429-a442-23e9523cce9f",
       "notionUrl": "https://app.notion.com/p/Huge-Open-World-Generation-ea6f27906a1f4429a44223e9523cce9f",
+      "lastEditedTime": "2026-11-28T20:59:00.000Z",
       "relativePath": "notion:ea6f2790-6a1f-4429-a442-23e9523cce9f"
     },
     {
@@ -414,6 +453,7 @@
       "icon": "👁️‍🗨️",
       "notionPageId": "291e0e5b-0aef-451d-82c0-d32fb6f0281a",
       "notionUrl": "https://app.notion.com/p/291e0e5b0aef451d82c0d32fb6f0281a",
+      "lastEditedTime": "2026-11-28T20:59:00.000Z",
       "relativePath": "notion:291e0e5b-0aef-451d-82c0-d32fb6f0281a"
     }
   ]
