@@ -1,0 +1,1288 @@
+{
+  "meta": {
+    "slug": "Huge-Open-World-Generation",
+    "title": "Huge Open World Generation",
+    "date": "2022-06-16",
+    "updated": "2026-11-28",
+    "category": "计算机图形学",
+    "tags": [
+      "UE5",
+      "Shader",
+      "开发笔记"
+    ],
+    "summary": "World size About 1 million square meters realistic rendered flat world, 1000 * 1000 km. Work Scope Terrain and biome generation by voxel gra…",
+    "readingTime": 2,
+    "cover": "https://app.notion.com/images/page-cover/nasa_the_blue_marble.jpg",
+    "icon": "🧿",
+    "notionPageId": "ea6f2790-6a1f-4429-a442-23e9523cce9f",
+    "notionUrl": "https://app.notion.com/p/Huge-Open-World-Generation-ea6f27906a1f4429a44223e9523cce9f",
+    "relativePath": "notion:ea6f2790-6a1f-4429-a442-23e9523cce9f"
+  },
+  "blocks": [
+    {
+      "id": "ba10bea5-17d8-4ef5-bd33-c3621f34e1f6",
+      "type": "heading_1",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "World size",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "cf20b69e-7d2e-4540-94e2-9a1efcc557e3",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "About 1 million square meters realistic rendered flat world,  1000 * 1000 km.",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d71627eb-4562-4d5a-9c90-42c130e861e5",
+      "type": "heading_1",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Work Scope",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "af55ebdf-b09a-4e8a-b8e2-4cf33744ec30",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Terrain and biome generation by voxel graph",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "42ff19f8-1cc9-487b-bc43-b61b59708fe4",
+      "type": "image",
+      "caption": [],
+      "media": {
+        "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/1b530595-7830-4cf7-9677-b857f4743850/b39aa031-f932-4d55-b871-762f15c90d05/HaimaCloudWorldMap2022-06-19-05-45.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB466YT6KUMP7%2F20261128%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261128T210102Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjECsaCXVzLXdlc3QtMiJHMEUCIQDDpOA7ewRDuS6td8Pcsku5mbA6zxFKh%2F9khq12VFAxlwIgPhg1YY2yKVT9a7Y1fyEQZS6twXHselIs%2FIXznqMlYjsqiAQI8%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw2Mzc0MjMxODM4MDUiDFkEV1p71Va2%2BGIo1SrcA%2FYNX%2BgJW2xdY8eq%2B%2Bh64jrkDSeW8NK0os2lVz%2B%2BlzcJUcBNzJCGox82alPQbnQusmpBtyqJqg0Zk%2BcH3EVm%2Bg6lsuxXxKAeuJuUO7euRL4P%2F%2BYT%2Beb6vWNBKxSE%2FE1P3vdXMkE0IlJ8oo65GcMzVHSJAJC4yugirpm9fqZ%2Ff1iBOqymYoQUGeQby9z9o3iJ9VmmasXE3dmaiKqgOCGUNF%2B0ZRmL%2BdN3gO%2FBDIwNCOTbJREZvysgUMDFaK2vWpVrhn7fEAJMIeqE9EFfcT9CD4f1mz4IemI9ZBIN7Y8mYEDZpaXhPUesslIrhY2sm0Skm%2Fa8H%2BlxSak1R7wVHSa97GyoN7NYCdz1cjd3pRR9FcpFxYUWLsSb95vKXGjDUq8o97HhQiNN3P5oORhG83fr%2FWW8q0svsAtLijGWUaw3gP4pXpC648uZHRCGu9qC6fpVpAGcp4dMJfk1aE1RB4MjYCvkyhyVeZ2UnncobRyT2OOxXsAzmBEaVKkDTSvO3hjZ3lgcSRV1Dx94YUWMNlmnhuaKU4wpDG0S4rj65yNBp%2Fe6OufdgCv%2BaIac1Tmh%2FoNiNXXiWDuTdC5pNsuNhaR%2BNISB%2Fg9k3B0Xq8%2FLeAXew4ZUTfm50U1i2fZVmyHoMJTJrNgGOqUBYfDPc8SIoZY9rgqvFW2nYi2spa3px5UKTsrxgml%2F5NQ%2FZ9OPMJhf1p4PYqsfhXZmcf%2BhfKVjvJ90vqUwSpL0cxszDbozif7A8w5VcYYMF%2FU%2BFWzBZicW82cUI74ecMU2Eez6mv%2FGYctgooc0h9HP%2FPeJG8GoqfIilkoXZOb15zLHz9l%2FQzRLtig58j7a%2BDs85jk7cvn2yxABPA%2FTJdj6yUEVcT1f&X-Amz-Signature=72058ed87c9ae52bb4ea42068de7b25f6accdac7c4ed33edf5facc53392378ac&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+        "expiryTime": "2026-11-28T22:01:02.675Z",
+        "sourceType": "file",
+        "localPath": "/notion-assets/Huge-Open-World-Generation/42ff19f81cc9487bbc43b61b59708fe4.png"
+      }
+    },
+    {
+      "id": "bb4717c9-d9ac-458f-beb7-670f8d63beeb",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Auto landscape Material by multi-index collection",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "d00b4a72-e838-4433-b6ba-97f9dfdc325d",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "– Landscape auto-mapping based on the corner of the slope",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dc3da4cc-e812-4a44-831e-86f4cc2d2c13",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "– Triplanar (boxmapping) mapping, eliminating the texture stretching at vertical sides",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "2422f4c4-d78c-4b99-a079-d2b5b9a82cef",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "– An opportunity to set up materials and models easily",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "7eda741b-e531-4f2e-8f21-ba428c0f9312",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "– Handling of the painting process for different layers using a weight system",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0aca669f-229e-4dc3-aa3e-9028d6dd164c",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "– Height-mask blending",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "771b4e97-010f-4743-a78a-0cc8fc6e4a8f",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "– Tessellation and Displacement",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "1ccd1ab7-afb7-42bd-a9af-4e8be5417e91",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "– Material Layer Color-variations",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "caf05552-c8d8-4001-a1f8-ff61cfcd4cfb",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Foliage Spawner in voxel graph",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "1c48da48-7586-47a0-acb9-4e6f8a7917db",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Spawner by biomes, slope, height, curvature",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d2d38c68-b28f-404e-8624-ea17e9b3f930",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Ultra Dynamic Sky Intergrated",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "386aece9-4b10-40e7-8afe-b19ccd2161c2",
+      "type": "video",
+      "caption": [],
+      "media": {
+        "url": "https://www.youtube.com/watch?v=AztCOXk5--I",
+        "expiryTime": null,
+        "sourceType": "external"
+      }
+    },
+    {
+      "id": "715580b0-812f-4d43-960c-7a27830e2dd7",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Fluid Fuix Intergrated",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "8d9a53df-f2bc-45fa-b94d-538902d8470c",
+      "type": "video",
+      "caption": [],
+      "media": {
+        "url": "https://www.youtube.com/watch?v=vJLU2CLuyNg&t=17s",
+        "expiryTime": null,
+        "sourceType": "external"
+      }
+    },
+    {
+      "id": "d7e4b183-230c-4d83-9ec4-9d1ecd7f39b8",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Spline Tools ",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "a25bc860-8482-4c3c-b095-55f85824f780",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "For river, road and scatter",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "56f6c765-b371-492e-b5f4-5d1b7df20650",
+      "type": "heading_1",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Biomes and tourism spot",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "0ea20a32-65c4-4698-bbb0-3d24c4aa3fa5",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "25 turism spot in 12 Biomes zone",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "1e605241-7778-4c83-943c-05795418e9e8",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Biomes",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "72fd1dc4-7643-4ca0-ab66-d262940012ea",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Glacier",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "3ffda946-10b7-4e54-b1ec-f45b0598716a",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Taiga",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a7419329-00f0-48c1-886e-1486efd323aa",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Tundra",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a790f13a-d1df-4772-a250-ca04e9978d6c",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Temperate Deciduous forest",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c5efcacf-3a3f-4b24-9aa0-74a13fdb245d",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Temperate Rainforest",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "9655cf8b-2076-4917-b689-6e09980011da",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Savanna",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "261ed59c-7410-49ec-ab5d-2178742d8f77",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Wetland",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b2c36982-6ead-4468-a644-56101dbd468c",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Cold Desert",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "1711d2e9-9f9d-4e03-908b-e894c566c0d6",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Hot Desert",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "faaed5ef-8a14-45d7-a596-8ef293c1402f",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Tropical Seasonal Forest",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "293575ec-1d2d-48ec-aaba-1863ee95b6db",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Tropical Rainforest",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4df71271-6adf-44b4-83e4-86831d87d0c3",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Tourism Spot",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "6af143aa-d8a0-43bd-bcf2-287625a7a143",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "We wil provide HD heightmap for tourism spot, but we want a heightmap tools like what worldscape done for heightmap terrain edit. When we use voxel heightmap stamp, its not easy to edit a falloff edge to combine with voxel world. ",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cab929eb-7291-4967-b1a5-22eaee8e60c2",
+      "type": "video",
+      "caption": [],
+      "media": {
+        "url": "https://www.youtube.com/watch?v=_Z3frULvurU",
+        "expiryTime": null,
+        "sourceType": "external"
+      }
+    },
+    {
+      "id": "a446afef-7a54-4eb7-8335-1860871cbbe3",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "There’re some spot we have confirm as below:",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "abdbc29a-5758-448f-a36d-1c7bc61c46a5",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "01 Kangrinboqe Peak,  Tibet 31.068086410150073, 81.31181540122296",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "6851e8b5-276c-48db-b560-b2ccc3d8695c",
+      "type": "image",
+      "caption": [],
+      "media": {
+        "url": "https://i.pinimg.com/564x/e0/aa/e8/e0aae82f6db9e22df87a8a2435f4407d.jpg",
+        "expiryTime": null,
+        "sourceType": "external"
+      }
+    },
+    {
+      "id": "8dbd95ed-f8f1-459f-8e19-7b40407bbe9b",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "02 Grand Canyon National Park, Arizon 36.09442207792618, -112.12060955149535",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "33271a8e-70ea-4b3b-a9a1-306b7e5fd9e9",
+      "type": "image",
+      "caption": [],
+      "media": {
+        "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/1b530595-7830-4cf7-9677-b857f4743850/bb0b0242-aa6c-4fb6-b6ff-743a72a17f1a/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB466YT6KUMP7%2F20261128%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261128T210102Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjECsaCXVzLXdlc3QtMiJHMEUCIQDDpOA7ewRDuS6td8Pcsku5mbA6zxFKh%2F9khq12VFAxlwIgPhg1YY2yKVT9a7Y1fyEQZS6twXHselIs%2FIXznqMlYjsqiAQI8%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw2Mzc0MjMxODM4MDUiDFkEV1p71Va2%2BGIo1SrcA%2FYNX%2BgJW2xdY8eq%2B%2Bh64jrkDSeW8NK0os2lVz%2B%2BlzcJUcBNzJCGox82alPQbnQusmpBtyqJqg0Zk%2BcH3EVm%2Bg6lsuxXxKAeuJuUO7euRL4P%2F%2BYT%2Beb6vWNBKxSE%2FE1P3vdXMkE0IlJ8oo65GcMzVHSJAJC4yugirpm9fqZ%2Ff1iBOqymYoQUGeQby9z9o3iJ9VmmasXE3dmaiKqgOCGUNF%2B0ZRmL%2BdN3gO%2FBDIwNCOTbJREZvysgUMDFaK2vWpVrhn7fEAJMIeqE9EFfcT9CD4f1mz4IemI9ZBIN7Y8mYEDZpaXhPUesslIrhY2sm0Skm%2Fa8H%2BlxSak1R7wVHSa97GyoN7NYCdz1cjd3pRR9FcpFxYUWLsSb95vKXGjDUq8o97HhQiNN3P5oORhG83fr%2FWW8q0svsAtLijGWUaw3gP4pXpC648uZHRCGu9qC6fpVpAGcp4dMJfk1aE1RB4MjYCvkyhyVeZ2UnncobRyT2OOxXsAzmBEaVKkDTSvO3hjZ3lgcSRV1Dx94YUWMNlmnhuaKU4wpDG0S4rj65yNBp%2Fe6OufdgCv%2BaIac1Tmh%2FoNiNXXiWDuTdC5pNsuNhaR%2BNISB%2Fg9k3B0Xq8%2FLeAXew4ZUTfm50U1i2fZVmyHoMJTJrNgGOqUBYfDPc8SIoZY9rgqvFW2nYi2spa3px5UKTsrxgml%2F5NQ%2FZ9OPMJhf1p4PYqsfhXZmcf%2BhfKVjvJ90vqUwSpL0cxszDbozif7A8w5VcYYMF%2FU%2BFWzBZicW82cUI74ecMU2Eez6mv%2FGYctgooc0h9HP%2FPeJG8GoqfIilkoXZOb15zLHz9l%2FQzRLtig58j7a%2BDs85jk7cvn2yxABPA%2FTJdj6yUEVcT1f&X-Amz-Signature=32b8c581eb5a6ea3bd06843e5d9c7ae752976152b7c9e5edfbf2f7ca04222048&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+        "expiryTime": "2026-11-28T22:01:02.739Z",
+        "sourceType": "file",
+        "localPath": "/notion-assets/Huge-Open-World-Generation/33271a8e70ea4b3ba9a1306b7e5fd9e9.png"
+      }
+    },
+    {
+      "id": "3bcdcdd2-eb87-4146-8baf-a918f3d215d4",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "03 ",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "Lavender Field, province",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c9388b0b-8719-4f33-8cc8-2755a9c31d34",
+      "type": "image",
+      "caption": [],
+      "media": {
+        "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/1b530595-7830-4cf7-9677-b857f4743850/a7f52c9b-0736-4689-8571-cadd6d83de2f/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB466YT6KUMP7%2F20261128%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261128T210102Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjECsaCXVzLXdlc3QtMiJHMEUCIQDDpOA7ewRDuS6td8Pcsku5mbA6zxFKh%2F9khq12VFAxlwIgPhg1YY2yKVT9a7Y1fyEQZS6twXHselIs%2FIXznqMlYjsqiAQI8%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw2Mzc0MjMxODM4MDUiDFkEV1p71Va2%2BGIo1SrcA%2FYNX%2BgJW2xdY8eq%2B%2Bh64jrkDSeW8NK0os2lVz%2B%2BlzcJUcBNzJCGox82alPQbnQusmpBtyqJqg0Zk%2BcH3EVm%2Bg6lsuxXxKAeuJuUO7euRL4P%2F%2BYT%2Beb6vWNBKxSE%2FE1P3vdXMkE0IlJ8oo65GcMzVHSJAJC4yugirpm9fqZ%2Ff1iBOqymYoQUGeQby9z9o3iJ9VmmasXE3dmaiKqgOCGUNF%2B0ZRmL%2BdN3gO%2FBDIwNCOTbJREZvysgUMDFaK2vWpVrhn7fEAJMIeqE9EFfcT9CD4f1mz4IemI9ZBIN7Y8mYEDZpaXhPUesslIrhY2sm0Skm%2Fa8H%2BlxSak1R7wVHSa97GyoN7NYCdz1cjd3pRR9FcpFxYUWLsSb95vKXGjDUq8o97HhQiNN3P5oORhG83fr%2FWW8q0svsAtLijGWUaw3gP4pXpC648uZHRCGu9qC6fpVpAGcp4dMJfk1aE1RB4MjYCvkyhyVeZ2UnncobRyT2OOxXsAzmBEaVKkDTSvO3hjZ3lgcSRV1Dx94YUWMNlmnhuaKU4wpDG0S4rj65yNBp%2Fe6OufdgCv%2BaIac1Tmh%2FoNiNXXiWDuTdC5pNsuNhaR%2BNISB%2Fg9k3B0Xq8%2FLeAXew4ZUTfm50U1i2fZVmyHoMJTJrNgGOqUBYfDPc8SIoZY9rgqvFW2nYi2spa3px5UKTsrxgml%2F5NQ%2FZ9OPMJhf1p4PYqsfhXZmcf%2BhfKVjvJ90vqUwSpL0cxszDbozif7A8w5VcYYMF%2FU%2BFWzBZicW82cUI74ecMU2Eez6mv%2FGYctgooc0h9HP%2FPeJG8GoqfIilkoXZOb15zLHz9l%2FQzRLtig58j7a%2BDs85jk7cvn2yxABPA%2FTJdj6yUEVcT1f&X-Amz-Signature=67f6d5bcca45813810fa936ae4cc37c002ea7dc2920710c5c0daa96c6a26333c&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+        "expiryTime": "2026-11-28T22:01:02.740Z",
+        "sourceType": "file",
+        "localPath": "/notion-assets/Huge-Open-World-Generation/c9388b0b87194f338cc82755a9c31d34.png"
+      }
+    },
+    {
+      "id": "3ff5d695-c516-41e7-825a-14eb51c05319",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "04 Pulpit Rock, Preikestolen Norway 58.98679579216196, 6.188886564014399",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "aeb07c67-7b66-4ffe-be6c-999fe8071d27",
+      "type": "image",
+      "caption": [],
+      "media": {
+        "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/1b530595-7830-4cf7-9677-b857f4743850/315609e5-1158-4d0d-b4de-166c5568bc99/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB466YT6KUMP7%2F20261128%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261128T210102Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjECsaCXVzLXdlc3QtMiJHMEUCIQDDpOA7ewRDuS6td8Pcsku5mbA6zxFKh%2F9khq12VFAxlwIgPhg1YY2yKVT9a7Y1fyEQZS6twXHselIs%2FIXznqMlYjsqiAQI8%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw2Mzc0MjMxODM4MDUiDFkEV1p71Va2%2BGIo1SrcA%2FYNX%2BgJW2xdY8eq%2B%2Bh64jrkDSeW8NK0os2lVz%2B%2BlzcJUcBNzJCGox82alPQbnQusmpBtyqJqg0Zk%2BcH3EVm%2Bg6lsuxXxKAeuJuUO7euRL4P%2F%2BYT%2Beb6vWNBKxSE%2FE1P3vdXMkE0IlJ8oo65GcMzVHSJAJC4yugirpm9fqZ%2Ff1iBOqymYoQUGeQby9z9o3iJ9VmmasXE3dmaiKqgOCGUNF%2B0ZRmL%2BdN3gO%2FBDIwNCOTbJREZvysgUMDFaK2vWpVrhn7fEAJMIeqE9EFfcT9CD4f1mz4IemI9ZBIN7Y8mYEDZpaXhPUesslIrhY2sm0Skm%2Fa8H%2BlxSak1R7wVHSa97GyoN7NYCdz1cjd3pRR9FcpFxYUWLsSb95vKXGjDUq8o97HhQiNN3P5oORhG83fr%2FWW8q0svsAtLijGWUaw3gP4pXpC648uZHRCGu9qC6fpVpAGcp4dMJfk1aE1RB4MjYCvkyhyVeZ2UnncobRyT2OOxXsAzmBEaVKkDTSvO3hjZ3lgcSRV1Dx94YUWMNlmnhuaKU4wpDG0S4rj65yNBp%2Fe6OufdgCv%2BaIac1Tmh%2FoNiNXXiWDuTdC5pNsuNhaR%2BNISB%2Fg9k3B0Xq8%2FLeAXew4ZUTfm50U1i2fZVmyHoMJTJrNgGOqUBYfDPc8SIoZY9rgqvFW2nYi2spa3px5UKTsrxgml%2F5NQ%2FZ9OPMJhf1p4PYqsfhXZmcf%2BhfKVjvJ90vqUwSpL0cxszDbozif7A8w5VcYYMF%2FU%2BFWzBZicW82cUI74ecMU2Eez6mv%2FGYctgooc0h9HP%2FPeJG8GoqfIilkoXZOb15zLHz9l%2FQzRLtig58j7a%2BDs85jk7cvn2yxABPA%2FTJdj6yUEVcT1f&X-Amz-Signature=c7db7de620be3f62a97eef71dd6eac4717a68290fb6882ce55810a825980e1be&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+        "expiryTime": "2026-11-28T22:01:02.740Z",
+        "sourceType": "file",
+        "localPath": "/notion-assets/Huge-Open-World-Generation/aeb07c677b664ffebe6c999fe8071d27.png"
+      }
+    },
+    {
+      "id": "00d4640f-e729-4bf9-a564-5e8fe97a90da",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "05 ",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "Mount Roraima, Guyana 5.1307101855593436, -60.761957995022186",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "087a992f-23ed-438a-a040-a210519a5b47",
+      "type": "image",
+      "caption": [],
+      "media": {
+        "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/1b530595-7830-4cf7-9677-b857f4743850/39296f80-db72-4dcd-b9fe-42ac597af98d/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB466YT6KUMP7%2F20261128%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261128T210102Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjECsaCXVzLXdlc3QtMiJHMEUCIQDDpOA7ewRDuS6td8Pcsku5mbA6zxFKh%2F9khq12VFAxlwIgPhg1YY2yKVT9a7Y1fyEQZS6twXHselIs%2FIXznqMlYjsqiAQI8%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw2Mzc0MjMxODM4MDUiDFkEV1p71Va2%2BGIo1SrcA%2FYNX%2BgJW2xdY8eq%2B%2Bh64jrkDSeW8NK0os2lVz%2B%2BlzcJUcBNzJCGox82alPQbnQusmpBtyqJqg0Zk%2BcH3EVm%2Bg6lsuxXxKAeuJuUO7euRL4P%2F%2BYT%2Beb6vWNBKxSE%2FE1P3vdXMkE0IlJ8oo65GcMzVHSJAJC4yugirpm9fqZ%2Ff1iBOqymYoQUGeQby9z9o3iJ9VmmasXE3dmaiKqgOCGUNF%2B0ZRmL%2BdN3gO%2FBDIwNCOTbJREZvysgUMDFaK2vWpVrhn7fEAJMIeqE9EFfcT9CD4f1mz4IemI9ZBIN7Y8mYEDZpaXhPUesslIrhY2sm0Skm%2Fa8H%2BlxSak1R7wVHSa97GyoN7NYCdz1cjd3pRR9FcpFxYUWLsSb95vKXGjDUq8o97HhQiNN3P5oORhG83fr%2FWW8q0svsAtLijGWUaw3gP4pXpC648uZHRCGu9qC6fpVpAGcp4dMJfk1aE1RB4MjYCvkyhyVeZ2UnncobRyT2OOxXsAzmBEaVKkDTSvO3hjZ3lgcSRV1Dx94YUWMNlmnhuaKU4wpDG0S4rj65yNBp%2Fe6OufdgCv%2BaIac1Tmh%2FoNiNXXiWDuTdC5pNsuNhaR%2BNISB%2Fg9k3B0Xq8%2FLeAXew4ZUTfm50U1i2fZVmyHoMJTJrNgGOqUBYfDPc8SIoZY9rgqvFW2nYi2spa3px5UKTsrxgml%2F5NQ%2FZ9OPMJhf1p4PYqsfhXZmcf%2BhfKVjvJ90vqUwSpL0cxszDbozif7A8w5VcYYMF%2FU%2BFWzBZicW82cUI74ecMU2Eez6mv%2FGYctgooc0h9HP%2FPeJG8GoqfIilkoXZOb15zLHz9l%2FQzRLtig58j7a%2BDs85jk7cvn2yxABPA%2FTJdj6yUEVcT1f&X-Amz-Signature=832a96361dc483820f33787d5fd88367ab73bc823ff3ffd1cb6176aa15ea711a&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+        "expiryTime": "2026-11-28T22:01:02.740Z",
+        "sourceType": "file",
+        "localPath": "/notion-assets/Huge-Open-World-Generation/087a992f23ed438aa040a210519a5b47.png"
+      }
+    },
+    {
+      "id": "f52604e8-fe4b-4c6a-a739-97eebc0717cf",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "06 Niagara Waterfall, Buffalo 43.08606069194447, -79.0728476079539",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c131b12b-5118-49ff-8f3e-b7b07cd050fb",
+      "type": "image",
+      "caption": [],
+      "media": {
+        "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/1b530595-7830-4cf7-9677-b857f4743850/1770fdcc-3696-41c7-94d3-15bf6ece5b9b/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB466YT6KUMP7%2F20261128%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261128T210102Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjECsaCXVzLXdlc3QtMiJHMEUCIQDDpOA7ewRDuS6td8Pcsku5mbA6zxFKh%2F9khq12VFAxlwIgPhg1YY2yKVT9a7Y1fyEQZS6twXHselIs%2FIXznqMlYjsqiAQI8%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw2Mzc0MjMxODM4MDUiDFkEV1p71Va2%2BGIo1SrcA%2FYNX%2BgJW2xdY8eq%2B%2Bh64jrkDSeW8NK0os2lVz%2B%2BlzcJUcBNzJCGox82alPQbnQusmpBtyqJqg0Zk%2BcH3EVm%2Bg6lsuxXxKAeuJuUO7euRL4P%2F%2BYT%2Beb6vWNBKxSE%2FE1P3vdXMkE0IlJ8oo65GcMzVHSJAJC4yugirpm9fqZ%2Ff1iBOqymYoQUGeQby9z9o3iJ9VmmasXE3dmaiKqgOCGUNF%2B0ZRmL%2BdN3gO%2FBDIwNCOTbJREZvysgUMDFaK2vWpVrhn7fEAJMIeqE9EFfcT9CD4f1mz4IemI9ZBIN7Y8mYEDZpaXhPUesslIrhY2sm0Skm%2Fa8H%2BlxSak1R7wVHSa97GyoN7NYCdz1cjd3pRR9FcpFxYUWLsSb95vKXGjDUq8o97HhQiNN3P5oORhG83fr%2FWW8q0svsAtLijGWUaw3gP4pXpC648uZHRCGu9qC6fpVpAGcp4dMJfk1aE1RB4MjYCvkyhyVeZ2UnncobRyT2OOxXsAzmBEaVKkDTSvO3hjZ3lgcSRV1Dx94YUWMNlmnhuaKU4wpDG0S4rj65yNBp%2Fe6OufdgCv%2BaIac1Tmh%2FoNiNXXiWDuTdC5pNsuNhaR%2BNISB%2Fg9k3B0Xq8%2FLeAXew4ZUTfm50U1i2fZVmyHoMJTJrNgGOqUBYfDPc8SIoZY9rgqvFW2nYi2spa3px5UKTsrxgml%2F5NQ%2FZ9OPMJhf1p4PYqsfhXZmcf%2BhfKVjvJ90vqUwSpL0cxszDbozif7A8w5VcYYMF%2FU%2BFWzBZicW82cUI74ecMU2Eez6mv%2FGYctgooc0h9HP%2FPeJG8GoqfIilkoXZOb15zLHz9l%2FQzRLtig58j7a%2BDs85jk7cvn2yxABPA%2FTJdj6yUEVcT1f&X-Amz-Signature=01e84572ebb0ffbd3a92db1ac090d26353b6004fbd622f3742aa0b6cfc763cb5&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+        "expiryTime": "2026-11-28T22:01:02.814Z",
+        "sourceType": "file",
+        "localPath": "/notion-assets/Huge-Open-World-Generation/c131b12b511849ff8f3eb7b07cd050fb.png"
+      }
+    },
+    {
+      "id": "adafd8df-0a25-487d-8b84-232ebd6b021e",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "07 Ayers Hill，Australia  25.34643281743351, 131.03520046409633",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c35ce463-f829-4db8-870d-814f1adb180f",
+      "type": "image",
+      "caption": [],
+      "media": {
+        "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/1b530595-7830-4cf7-9677-b857f4743850/c2973aaa-a595-40df-837e-5ab174e2cc43/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB466YT6KUMP7%2F20261128%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261128T210102Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjECsaCXVzLXdlc3QtMiJHMEUCIQDDpOA7ewRDuS6td8Pcsku5mbA6zxFKh%2F9khq12VFAxlwIgPhg1YY2yKVT9a7Y1fyEQZS6twXHselIs%2FIXznqMlYjsqiAQI8%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw2Mzc0MjMxODM4MDUiDFkEV1p71Va2%2BGIo1SrcA%2FYNX%2BgJW2xdY8eq%2B%2Bh64jrkDSeW8NK0os2lVz%2B%2BlzcJUcBNzJCGox82alPQbnQusmpBtyqJqg0Zk%2BcH3EVm%2Bg6lsuxXxKAeuJuUO7euRL4P%2F%2BYT%2Beb6vWNBKxSE%2FE1P3vdXMkE0IlJ8oo65GcMzVHSJAJC4yugirpm9fqZ%2Ff1iBOqymYoQUGeQby9z9o3iJ9VmmasXE3dmaiKqgOCGUNF%2B0ZRmL%2BdN3gO%2FBDIwNCOTbJREZvysgUMDFaK2vWpVrhn7fEAJMIeqE9EFfcT9CD4f1mz4IemI9ZBIN7Y8mYEDZpaXhPUesslIrhY2sm0Skm%2Fa8H%2BlxSak1R7wVHSa97GyoN7NYCdz1cjd3pRR9FcpFxYUWLsSb95vKXGjDUq8o97HhQiNN3P5oORhG83fr%2FWW8q0svsAtLijGWUaw3gP4pXpC648uZHRCGu9qC6fpVpAGcp4dMJfk1aE1RB4MjYCvkyhyVeZ2UnncobRyT2OOxXsAzmBEaVKkDTSvO3hjZ3lgcSRV1Dx94YUWMNlmnhuaKU4wpDG0S4rj65yNBp%2Fe6OufdgCv%2BaIac1Tmh%2FoNiNXXiWDuTdC5pNsuNhaR%2BNISB%2Fg9k3B0Xq8%2FLeAXew4ZUTfm50U1i2fZVmyHoMJTJrNgGOqUBYfDPc8SIoZY9rgqvFW2nYi2spa3px5UKTsrxgml%2F5NQ%2FZ9OPMJhf1p4PYqsfhXZmcf%2BhfKVjvJ90vqUwSpL0cxszDbozif7A8w5VcYYMF%2FU%2BFWzBZicW82cUI74ecMU2Eez6mv%2FGYctgooc0h9HP%2FPeJG8GoqfIilkoXZOb15zLHz9l%2FQzRLtig58j7a%2BDs85jk7cvn2yxABPA%2FTJdj6yUEVcT1f&X-Amz-Signature=d698101d60d2e77f287bddb2b9f9f90c8d588752e88b3e84d7ca62e3ca4e5ff4&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+        "expiryTime": "2026-11-28T22:01:02.814Z",
+        "sourceType": "file",
+        "localPath": "/notion-assets/Huge-Open-World-Generation/c35ce463f8294db8870d814f1adb180f.png"
+      }
+    },
+    {
+      "id": "8e5aa626-2d74-4820-adc3-95d3e7f9c04a",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "08 Hector Lake， Calgary  51.583882387284724, -116.35616243982182",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dcfdbf8a-89f3-4105-b8ef-bfa361a30acb",
+      "type": "image",
+      "caption": [],
+      "media": {
+        "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/1b530595-7830-4cf7-9677-b857f4743850/9d399a2b-6288-4f93-a856-75ede6bd753e/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB466YT6KUMP7%2F20261128%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261128T210102Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjECsaCXVzLXdlc3QtMiJHMEUCIQDDpOA7ewRDuS6td8Pcsku5mbA6zxFKh%2F9khq12VFAxlwIgPhg1YY2yKVT9a7Y1fyEQZS6twXHselIs%2FIXznqMlYjsqiAQI8%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw2Mzc0MjMxODM4MDUiDFkEV1p71Va2%2BGIo1SrcA%2FYNX%2BgJW2xdY8eq%2B%2Bh64jrkDSeW8NK0os2lVz%2B%2BlzcJUcBNzJCGox82alPQbnQusmpBtyqJqg0Zk%2BcH3EVm%2Bg6lsuxXxKAeuJuUO7euRL4P%2F%2BYT%2Beb6vWNBKxSE%2FE1P3vdXMkE0IlJ8oo65GcMzVHSJAJC4yugirpm9fqZ%2Ff1iBOqymYoQUGeQby9z9o3iJ9VmmasXE3dmaiKqgOCGUNF%2B0ZRmL%2BdN3gO%2FBDIwNCOTbJREZvysgUMDFaK2vWpVrhn7fEAJMIeqE9EFfcT9CD4f1mz4IemI9ZBIN7Y8mYEDZpaXhPUesslIrhY2sm0Skm%2Fa8H%2BlxSak1R7wVHSa97GyoN7NYCdz1cjd3pRR9FcpFxYUWLsSb95vKXGjDUq8o97HhQiNN3P5oORhG83fr%2FWW8q0svsAtLijGWUaw3gP4pXpC648uZHRCGu9qC6fpVpAGcp4dMJfk1aE1RB4MjYCvkyhyVeZ2UnncobRyT2OOxXsAzmBEaVKkDTSvO3hjZ3lgcSRV1Dx94YUWMNlmnhuaKU4wpDG0S4rj65yNBp%2Fe6OufdgCv%2BaIac1Tmh%2FoNiNXXiWDuTdC5pNsuNhaR%2BNISB%2Fg9k3B0Xq8%2FLeAXew4ZUTfm50U1i2fZVmyHoMJTJrNgGOqUBYfDPc8SIoZY9rgqvFW2nYi2spa3px5UKTsrxgml%2F5NQ%2FZ9OPMJhf1p4PYqsfhXZmcf%2BhfKVjvJ90vqUwSpL0cxszDbozif7A8w5VcYYMF%2FU%2BFWzBZicW82cUI74ecMU2Eez6mv%2FGYctgooc0h9HP%2FPeJG8GoqfIilkoXZOb15zLHz9l%2FQzRLtig58j7a%2BDs85jk7cvn2yxABPA%2FTJdj6yUEVcT1f&X-Amz-Signature=0915ee8064b0460de51bf60ddb59a7c6ade56f29a5e90968ee7b209baa4f447f&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+        "expiryTime": "2026-11-28T22:01:02.815Z",
+        "sourceType": "file",
+        "localPath": "/notion-assets/Huge-Open-World-Generation/dcfdbf8a89f34105b8efbfa361a30acb.png"
+      }
+    },
+    {
+      "id": "db3d686a-01d0-426b-a9d3-12d8375a2de1",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "09 ",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "Valley",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": " ",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "Lauterbrunnen , Swiss 46.59585673232776, 7.907670454968955",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "716db774-189e-4a72-9e49-20cfae9d7361",
+      "type": "image",
+      "caption": [],
+      "media": {
+        "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/1b530595-7830-4cf7-9677-b857f4743850/9678fda8-c924-4956-8546-b4508afc9d29/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB466YT6KUMP7%2F20261128%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261128T210102Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjECsaCXVzLXdlc3QtMiJHMEUCIQDDpOA7ewRDuS6td8Pcsku5mbA6zxFKh%2F9khq12VFAxlwIgPhg1YY2yKVT9a7Y1fyEQZS6twXHselIs%2FIXznqMlYjsqiAQI8%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw2Mzc0MjMxODM4MDUiDFkEV1p71Va2%2BGIo1SrcA%2FYNX%2BgJW2xdY8eq%2B%2Bh64jrkDSeW8NK0os2lVz%2B%2BlzcJUcBNzJCGox82alPQbnQusmpBtyqJqg0Zk%2BcH3EVm%2Bg6lsuxXxKAeuJuUO7euRL4P%2F%2BYT%2Beb6vWNBKxSE%2FE1P3vdXMkE0IlJ8oo65GcMzVHSJAJC4yugirpm9fqZ%2Ff1iBOqymYoQUGeQby9z9o3iJ9VmmasXE3dmaiKqgOCGUNF%2B0ZRmL%2BdN3gO%2FBDIwNCOTbJREZvysgUMDFaK2vWpVrhn7fEAJMIeqE9EFfcT9CD4f1mz4IemI9ZBIN7Y8mYEDZpaXhPUesslIrhY2sm0Skm%2Fa8H%2BlxSak1R7wVHSa97GyoN7NYCdz1cjd3pRR9FcpFxYUWLsSb95vKXGjDUq8o97HhQiNN3P5oORhG83fr%2FWW8q0svsAtLijGWUaw3gP4pXpC648uZHRCGu9qC6fpVpAGcp4dMJfk1aE1RB4MjYCvkyhyVeZ2UnncobRyT2OOxXsAzmBEaVKkDTSvO3hjZ3lgcSRV1Dx94YUWMNlmnhuaKU4wpDG0S4rj65yNBp%2Fe6OufdgCv%2BaIac1Tmh%2FoNiNXXiWDuTdC5pNsuNhaR%2BNISB%2Fg9k3B0Xq8%2FLeAXew4ZUTfm50U1i2fZVmyHoMJTJrNgGOqUBYfDPc8SIoZY9rgqvFW2nYi2spa3px5UKTsrxgml%2F5NQ%2FZ9OPMJhf1p4PYqsfhXZmcf%2BhfKVjvJ90vqUwSpL0cxszDbozif7A8w5VcYYMF%2FU%2BFWzBZicW82cUI74ecMU2Eez6mv%2FGYctgooc0h9HP%2FPeJG8GoqfIilkoXZOb15zLHz9l%2FQzRLtig58j7a%2BDs85jk7cvn2yxABPA%2FTJdj6yUEVcT1f&X-Amz-Signature=be3c2f0f72bf1dd8629b6a02ef381eaa997409c7b67c896aba6de5998c2f20af&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+        "expiryTime": "2026-11-28T22:01:02.815Z",
+        "sourceType": "file",
+        "localPath": "/notion-assets/Huge-Open-World-Generation/716db774189e4a729e4920cfae9d7361.png"
+      }
+    },
+    {
+      "id": "fcba6b40-7064-45e4-9cc6-d7ec9bc8c43d",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "10 Punkaharjun, Finland 61.77088130809891, 29.349125006792235",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f1fac04b-68bc-4603-8500-4475cd336558",
+      "type": "image",
+      "caption": [],
+      "media": {
+        "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/1b530595-7830-4cf7-9677-b857f4743850/09c457f2-ed5b-4874-aa47-c6d879473903/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB466YT6KUMP7%2F20261128%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261128T210102Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjECsaCXVzLXdlc3QtMiJHMEUCIQDDpOA7ewRDuS6td8Pcsku5mbA6zxFKh%2F9khq12VFAxlwIgPhg1YY2yKVT9a7Y1fyEQZS6twXHselIs%2FIXznqMlYjsqiAQI8%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw2Mzc0MjMxODM4MDUiDFkEV1p71Va2%2BGIo1SrcA%2FYNX%2BgJW2xdY8eq%2B%2Bh64jrkDSeW8NK0os2lVz%2B%2BlzcJUcBNzJCGox82alPQbnQusmpBtyqJqg0Zk%2BcH3EVm%2Bg6lsuxXxKAeuJuUO7euRL4P%2F%2BYT%2Beb6vWNBKxSE%2FE1P3vdXMkE0IlJ8oo65GcMzVHSJAJC4yugirpm9fqZ%2Ff1iBOqymYoQUGeQby9z9o3iJ9VmmasXE3dmaiKqgOCGUNF%2B0ZRmL%2BdN3gO%2FBDIwNCOTbJREZvysgUMDFaK2vWpVrhn7fEAJMIeqE9EFfcT9CD4f1mz4IemI9ZBIN7Y8mYEDZpaXhPUesslIrhY2sm0Skm%2Fa8H%2BlxSak1R7wVHSa97GyoN7NYCdz1cjd3pRR9FcpFxYUWLsSb95vKXGjDUq8o97HhQiNN3P5oORhG83fr%2FWW8q0svsAtLijGWUaw3gP4pXpC648uZHRCGu9qC6fpVpAGcp4dMJfk1aE1RB4MjYCvkyhyVeZ2UnncobRyT2OOxXsAzmBEaVKkDTSvO3hjZ3lgcSRV1Dx94YUWMNlmnhuaKU4wpDG0S4rj65yNBp%2Fe6OufdgCv%2BaIac1Tmh%2FoNiNXXiWDuTdC5pNsuNhaR%2BNISB%2Fg9k3B0Xq8%2FLeAXew4ZUTfm50U1i2fZVmyHoMJTJrNgGOqUBYfDPc8SIoZY9rgqvFW2nYi2spa3px5UKTsrxgml%2F5NQ%2FZ9OPMJhf1p4PYqsfhXZmcf%2BhfKVjvJ90vqUwSpL0cxszDbozif7A8w5VcYYMF%2FU%2BFWzBZicW82cUI74ecMU2Eez6mv%2FGYctgooc0h9HP%2FPeJG8GoqfIilkoXZOb15zLHz9l%2FQzRLtig58j7a%2BDs85jk7cvn2yxABPA%2FTJdj6yUEVcT1f&X-Amz-Signature=e95141a9a55850da6570bfe63c5d0219c4d1735e681ea36d4ef8a0094ba0ef48&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+        "expiryTime": "2026-11-28T22:01:02.815Z",
+        "sourceType": "file",
+        "localPath": "/notion-assets/Huge-Open-World-Generation/f1fac04b68bc460385004475cd336558.png"
+      }
+    },
+    {
+      "id": "b4afb564-e785-4e61-9dfc-a264ce002c68",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "11 Stone Forrest, China 27.71115473808518, 107.96523454729588",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "3580c4ed-a581-43b8-ba7d-3538f1274951",
+      "type": "image",
+      "caption": [],
+      "media": {
+        "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/1b530595-7830-4cf7-9677-b857f4743850/6621c3ce-2f0f-432a-bd99-10f1f1ff41b1/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB466YT6KUMP7%2F20261128%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261128T210102Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjECsaCXVzLXdlc3QtMiJHMEUCIQDDpOA7ewRDuS6td8Pcsku5mbA6zxFKh%2F9khq12VFAxlwIgPhg1YY2yKVT9a7Y1fyEQZS6twXHselIs%2FIXznqMlYjsqiAQI8%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw2Mzc0MjMxODM4MDUiDFkEV1p71Va2%2BGIo1SrcA%2FYNX%2BgJW2xdY8eq%2B%2Bh64jrkDSeW8NK0os2lVz%2B%2BlzcJUcBNzJCGox82alPQbnQusmpBtyqJqg0Zk%2BcH3EVm%2Bg6lsuxXxKAeuJuUO7euRL4P%2F%2BYT%2Beb6vWNBKxSE%2FE1P3vdXMkE0IlJ8oo65GcMzVHSJAJC4yugirpm9fqZ%2Ff1iBOqymYoQUGeQby9z9o3iJ9VmmasXE3dmaiKqgOCGUNF%2B0ZRmL%2BdN3gO%2FBDIwNCOTbJREZvysgUMDFaK2vWpVrhn7fEAJMIeqE9EFfcT9CD4f1mz4IemI9ZBIN7Y8mYEDZpaXhPUesslIrhY2sm0Skm%2Fa8H%2BlxSak1R7wVHSa97GyoN7NYCdz1cjd3pRR9FcpFxYUWLsSb95vKXGjDUq8o97HhQiNN3P5oORhG83fr%2FWW8q0svsAtLijGWUaw3gP4pXpC648uZHRCGu9qC6fpVpAGcp4dMJfk1aE1RB4MjYCvkyhyVeZ2UnncobRyT2OOxXsAzmBEaVKkDTSvO3hjZ3lgcSRV1Dx94YUWMNlmnhuaKU4wpDG0S4rj65yNBp%2Fe6OufdgCv%2BaIac1Tmh%2FoNiNXXiWDuTdC5pNsuNhaR%2BNISB%2Fg9k3B0Xq8%2FLeAXew4ZUTfm50U1i2fZVmyHoMJTJrNgGOqUBYfDPc8SIoZY9rgqvFW2nYi2spa3px5UKTsrxgml%2F5NQ%2FZ9OPMJhf1p4PYqsfhXZmcf%2BhfKVjvJ90vqUwSpL0cxszDbozif7A8w5VcYYMF%2FU%2BFWzBZicW82cUI74ecMU2Eez6mv%2FGYctgooc0h9HP%2FPeJG8GoqfIilkoXZOb15zLHz9l%2FQzRLtig58j7a%2BDs85jk7cvn2yxABPA%2FTJdj6yUEVcT1f&X-Amz-Signature=f7449fe831e47e4346d67cf8d3535271deeed1b660f9efc9310190be9f036f53&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+        "expiryTime": "2026-11-28T22:01:02.815Z",
+        "sourceType": "file",
+        "localPath": "/notion-assets/Huge-Open-World-Generation/3580c4eda58143b8ba7d3538f1274951.png"
+      }
+    },
+    {
+      "id": "09b5130c-978f-4906-9167-a36ee9ba4df1",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "12 Guilin Landscape, China 25.26991268528406, 110.36136606646292",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "8230a4ab-a68d-4502-bea1-6a46e07bf86e",
+      "type": "image",
+      "caption": [],
+      "media": {
+        "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/1b530595-7830-4cf7-9677-b857f4743850/c81b7271-5901-4f56-8500-ec0f70bd2bb3/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB466YT6KUMP7%2F20261128%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261128T210102Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjECsaCXVzLXdlc3QtMiJHMEUCIQDDpOA7ewRDuS6td8Pcsku5mbA6zxFKh%2F9khq12VFAxlwIgPhg1YY2yKVT9a7Y1fyEQZS6twXHselIs%2FIXznqMlYjsqiAQI8%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw2Mzc0MjMxODM4MDUiDFkEV1p71Va2%2BGIo1SrcA%2FYNX%2BgJW2xdY8eq%2B%2Bh64jrkDSeW8NK0os2lVz%2B%2BlzcJUcBNzJCGox82alPQbnQusmpBtyqJqg0Zk%2BcH3EVm%2Bg6lsuxXxKAeuJuUO7euRL4P%2F%2BYT%2Beb6vWNBKxSE%2FE1P3vdXMkE0IlJ8oo65GcMzVHSJAJC4yugirpm9fqZ%2Ff1iBOqymYoQUGeQby9z9o3iJ9VmmasXE3dmaiKqgOCGUNF%2B0ZRmL%2BdN3gO%2FBDIwNCOTbJREZvysgUMDFaK2vWpVrhn7fEAJMIeqE9EFfcT9CD4f1mz4IemI9ZBIN7Y8mYEDZpaXhPUesslIrhY2sm0Skm%2Fa8H%2BlxSak1R7wVHSa97GyoN7NYCdz1cjd3pRR9FcpFxYUWLsSb95vKXGjDUq8o97HhQiNN3P5oORhG83fr%2FWW8q0svsAtLijGWUaw3gP4pXpC648uZHRCGu9qC6fpVpAGcp4dMJfk1aE1RB4MjYCvkyhyVeZ2UnncobRyT2OOxXsAzmBEaVKkDTSvO3hjZ3lgcSRV1Dx94YUWMNlmnhuaKU4wpDG0S4rj65yNBp%2Fe6OufdgCv%2BaIac1Tmh%2FoNiNXXiWDuTdC5pNsuNhaR%2BNISB%2Fg9k3B0Xq8%2FLeAXew4ZUTfm50U1i2fZVmyHoMJTJrNgGOqUBYfDPc8SIoZY9rgqvFW2nYi2spa3px5UKTsrxgml%2F5NQ%2FZ9OPMJhf1p4PYqsfhXZmcf%2BhfKVjvJ90vqUwSpL0cxszDbozif7A8w5VcYYMF%2FU%2BFWzBZicW82cUI74ecMU2Eez6mv%2FGYctgooc0h9HP%2FPeJG8GoqfIilkoXZOb15zLHz9l%2FQzRLtig58j7a%2BDs85jk7cvn2yxABPA%2FTJdj6yUEVcT1f&X-Amz-Signature=5b002d16f30b91403b1b7403f6921e9e7eb7afe0e55eebd8f521344a4020c5ec&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+        "expiryTime": "2026-11-28T22:01:02.815Z",
+        "sourceType": "file",
+        "localPath": "/notion-assets/Huge-Open-World-Generation/8230a4aba68d4502bea16a46e07bf86e.png"
+      }
+    },
+    {
+      "id": "c04cb22b-133f-475e-817a-8669a92f93e1",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "13 ",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "Hulunbuir Prairie, China",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": " 48.10211062583345, 123.19373838128193",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "6c18e8bb-5d45-4375-9838-62ea2b415970",
+      "type": "image",
+      "caption": [],
+      "media": {
+        "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/1b530595-7830-4cf7-9677-b857f4743850/0e49e107-3097-4df2-9c61-4d0101c5511e/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB466YT6KUMP7%2F20261128%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261128T210102Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjECsaCXVzLXdlc3QtMiJHMEUCIQDDpOA7ewRDuS6td8Pcsku5mbA6zxFKh%2F9khq12VFAxlwIgPhg1YY2yKVT9a7Y1fyEQZS6twXHselIs%2FIXznqMlYjsqiAQI8%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw2Mzc0MjMxODM4MDUiDFkEV1p71Va2%2BGIo1SrcA%2FYNX%2BgJW2xdY8eq%2B%2Bh64jrkDSeW8NK0os2lVz%2B%2BlzcJUcBNzJCGox82alPQbnQusmpBtyqJqg0Zk%2BcH3EVm%2Bg6lsuxXxKAeuJuUO7euRL4P%2F%2BYT%2Beb6vWNBKxSE%2FE1P3vdXMkE0IlJ8oo65GcMzVHSJAJC4yugirpm9fqZ%2Ff1iBOqymYoQUGeQby9z9o3iJ9VmmasXE3dmaiKqgOCGUNF%2B0ZRmL%2BdN3gO%2FBDIwNCOTbJREZvysgUMDFaK2vWpVrhn7fEAJMIeqE9EFfcT9CD4f1mz4IemI9ZBIN7Y8mYEDZpaXhPUesslIrhY2sm0Skm%2Fa8H%2BlxSak1R7wVHSa97GyoN7NYCdz1cjd3pRR9FcpFxYUWLsSb95vKXGjDUq8o97HhQiNN3P5oORhG83fr%2FWW8q0svsAtLijGWUaw3gP4pXpC648uZHRCGu9qC6fpVpAGcp4dMJfk1aE1RB4MjYCvkyhyVeZ2UnncobRyT2OOxXsAzmBEaVKkDTSvO3hjZ3lgcSRV1Dx94YUWMNlmnhuaKU4wpDG0S4rj65yNBp%2Fe6OufdgCv%2BaIac1Tmh%2FoNiNXXiWDuTdC5pNsuNhaR%2BNISB%2Fg9k3B0Xq8%2FLeAXew4ZUTfm50U1i2fZVmyHoMJTJrNgGOqUBYfDPc8SIoZY9rgqvFW2nYi2spa3px5UKTsrxgml%2F5NQ%2FZ9OPMJhf1p4PYqsfhXZmcf%2BhfKVjvJ90vqUwSpL0cxszDbozif7A8w5VcYYMF%2FU%2BFWzBZicW82cUI74ecMU2Eez6mv%2FGYctgooc0h9HP%2FPeJG8GoqfIilkoXZOb15zLHz9l%2FQzRLtig58j7a%2BDs85jk7cvn2yxABPA%2FTJdj6yUEVcT1f&X-Amz-Signature=93691f14968643cbedc50110a7a190d483e9e6c8e2fbb3ac87c0eaf96f4db5c5&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+        "expiryTime": "2026-11-28T22:01:02.815Z",
+        "sourceType": "file",
+        "localPath": "/notion-assets/Huge-Open-World-Generation/6c18e8bb5d454375983862ea2b415970.png"
+      }
+    },
+    {
+      "id": "1cb53735-25ea-4f58-94d5-67554ab85087",
+      "type": "paragraph",
+      "color": "default",
+      "richText": []
+    },
+    {
+      "id": "18d990e6-75b3-4c70-bca6-505c80d9d1d1",
+      "type": "heading_1",
+      "color": "default",
+      "richText": [],
+      "isToggleable": false
+    },
+    {
+      "id": "164fdac7-e57c-4d63-84f8-99a1420d750b",
+      "type": "paragraph",
+      "color": "default",
+      "richText": []
+    }
+  ],
+  "outboundPageIds": []
+}

@@ -1,0 +1,2391 @@
+{
+  "meta": {
+    "slug": "游戏设计文档-(GDD)-AI宝宝佛养成游戏",
+    "title": "游戏设计文档 (GDD) - AI宝宝佛养成游戏",
+    "date": "2024-04-30",
+    "updated": "2026-11-28",
+    "category": "游戏策划",
+    "tags": [
+      "机制设计",
+      "AI交互"
+    ],
+    "summary": "1. 游戏概念 游戏概况： 游戏名称：《佛系宝宝》 游戏类型：使用AI全息设备的修行养成游戏 发行渠道: 佛寺法务流通处/佛具销售 核心理念： 在《佛系宝宝》的世界里，每一位玩家都化身为一位虔诚的供养者，肩负着神圣的使命——培养一个拥有纯净佛性的宝宝。这不仅是一场游戏，更是一次心…",
+    "readingTime": 9,
+    "notionPageId": "dfc59bf0-700c-4c4d-a010-b3e6c326c126",
+    "notionUrl": "https://app.notion.com/p/GDD-AI-dfc59bf0700c4c4da010b3e6c326c126",
+    "relativePath": "notion:dfc59bf0-700c-4c4d-a010-b3e6c326c126"
+  },
+  "blocks": [
+    {
+      "id": "8559bcb1-3832-4beb-ad7c-16e20cbdd30e",
+      "type": "heading_1",
+      "color": "default",
+      "richText": [],
+      "isToggleable": false
+    },
+    {
+      "id": "239a662a-0cc2-4e83-9339-8e5dc03f472b",
+      "type": "heading_1",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "1. 游戏概念",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "835b7bdf-f32d-42db-94b4-ac3ae5c2953f",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "游戏概况：",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "fbc8b310-774b-42ab-9c07-421ed4add9a4",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "游戏名称",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：《佛系宝宝》",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a4298d76-8928-43a9-a6b0-c006fe0d3064",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "游戏类型",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：使用AI全息设备的修行养成游戏",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b66379f9-2a54-40d5-993f-817a442ee065",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "发行渠道: 佛寺法务流通处/佛具销售",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "21338ff6-506b-43e9-aea8-fe95c699685b",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "核心理念",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "31f93061-f553-4bfc-9dfb-be1c999a1289",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "在《佛系宝宝》的世界里，每一位玩家都化身为一位虔诚的供养者，肩负着神圣的使命——培养一个拥有纯净佛性的宝宝。这不仅是一场游戏，更是一次心灵的觉醒之旅。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "75cfd3c2-e9e1-424c-8f1c-810e8de4391d",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "\n玩家将引领宝宝佛穿越生活的风风雨雨，面对精神上的层层挑战。在这条修行之路上，每一次选择都深刻影响着宝宝佛的成长轨迹，每一次互动都是对玩家内心佛性的滋养。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "634c39de-c839-46cf-ad08-02581d96bc4a",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "\n随着宝宝佛从蹒跚学步到禅坐静思，从天真烂漫到智慧慈悲，玩家将见证一个生命由内而外的转变。在这个过程中，玩家不仅仅是在供养一个虚拟的生命，更是在无声中灌溉着自己心中的佛性之花。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0623cd8b-ff57-4e13-8836-35bfdfca6d69",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "《佛性宝宝》邀请您踏上这段旅程，体验从平凡到觉悟的蜕变，感受从迷茫到智慧的启迪。在这里，每一次呼吸都充满了正念，每一个微笑都散发着慈悲。让我们一起，以供养者之名，培育佛性，成就智慧，让心灵之光照亮前行的道路。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cf019223-d3db-4a6e-a815-f5120f3db0e4",
+      "type": "paragraph",
+      "color": "default",
+      "richText": []
+    },
+    {
+      "id": "89e5dc11-6054-4bb9-8ec4-7a44971fffdd",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "核心玩法：",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "72603b4f-7519-4bf2-902b-00980d54fae1",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "供养者角色",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "8d384700-ac71-4603-b402-9720d33d0e2b",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "玩家在游戏中扮演的角色不仅是一个引导者，更是一个供养者。供养者在佛教中是指那些为僧团提供物质和精神支持的人。在游戏中，这可以体现为：",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "63586b9c-fa4b-44af-84d3-3fdc09e557c4",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "物质供养",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：玩家需要为宝宝佛提供必要的物质条件，如食物、衣物和学习材料，以确保其基本的生活需求得到满足。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "34cfbc3f-5509-4c78-a572-d7857532827f",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "精神供养",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：玩家通过参与和引导宝宝佛的修行活动，如冥想、学习佛法、进行善行等，为其提供精神上的支持。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "50ea4a75-a3bd-428e-a7cd-ad140a6fc07c",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "宝宝佛形象设计",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "4b167a4a-5656-4065-ba3d-49dda5cf0f96",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "宝宝佛的形象将模仿刚出生的释迦摩尼，这不仅是对其历史形象的致敬，也象征着每个玩家内心的佛性。形象设计可以包括：",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "86b6935e-bfb3-467f-b64a-98cbaf0eee13",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "基本形象",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：宝宝佛的外观设计应体现出纯真和圣洁，如穿着简单的袈裟，面容宁静。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "3be54227-ed01-4152-b14a-cafe1cc53d95",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "成长变化",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：随着游戏的进行，宝宝佛的外观会根据其修行的进展和玩家的选择发生变化，如袈裟的颜色和样式的变化，或是周围环境的变化。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "14628c99-56e5-4dfd-93f8-9acb583c9798",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "内心佛性的体现",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "77cf54d8-225d-4df3-9f17-c93a2a8d9087",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "游戏将通过一系列的机制和活动来体现玩家内心的佛性：",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "3e17bfb0-6e58-4558-a8a3-eb1e1b91d1c9",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "修行系统",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：玩家通过完成特定的修行任务，如禅修、诵经、行善等，来培养和体现内心的佛性。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bdb00ecd-978e-47e1-a178-076cfb68388c",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "决策影响",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：游戏中的每一个决策都将反映玩家的佛性状态，如选择帮助他人或是追求个人利益。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "1b856727-259c-4006-bc00-425250dc68b4",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "情感体验",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：玩家在游戏过程中的情感体验，如喜悦、平和、满足感等，都是内心佛性的体现。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "9bc5b8d9-6205-4ae9-967e-e3d0fdb0eb0d",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "游戏进程与佛性发展",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "d594638f-a7dc-46a3-952c-5206bcdb9aba",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "游戏的进程将与宝宝佛的佛性发展紧密相连：",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "18539399-d549-4ed8-a8d8-bbe0d2a114c9",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "禅修实践",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：玩家需要引导宝宝佛进行日常的禅修实践，如静坐冥想、行禅等，以培养其佛性。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dce4917b-40f8-4a88-bede-752a26f484c5",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "正念生活",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：游戏中的日常生活活动，如饮食、睡眠、劳作等，都将融入正念的理念，鼓励玩家在日常生活中保持觉知和专注。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "02d002e3-92f3-4e79-bf44-f4296ba48eea",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "道德选择",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：玩家在游戏过程中将面临各种道德选择，如是否帮助他人、如何应对冲突等。这些选择将影响宝宝佛的佛性发展。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "78775282-9ed1-4ca9-bfa9-0a7cd6fc6f38",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "佛法学习",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：玩家可以通过阅读佛经、听法、与僧侣交流等方式，引导宝宝佛学习佛法，深化其对佛教教义的理解。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c4fcb7aa-545a-40cf-9b24-7c71e2b3c6ca",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "社区互动",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：玩家将与圣园中的其他居民互动，如僧侣、信徒等。这些互动可以提供修行的机会，也可以增进玩家对佛教社区的了解。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "25a5ad41-a131-48c5-b53e-2137e7c0a7e1",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "环境影响",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：圣园的环境将随着宝宝佛的佛性发展而变化，如花开得更艳、鸟鸣得更悦耳等，为玩家提供直观的反馈。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "26ca3a6b-33cf-450e-8605-9572e3facfa4",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "结局多样性",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：游戏的结局将根据宝宝佛的佛性发展程度、玩家的道德选择以及佛法学习进度而有所不同，提供丰富的游戏体验。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "e2f867cd-3fec-43f2-ab78-1ca94161f6ac",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "教育意义",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "6a48a8b2-60d9-42d4-9451-7a1e754ea2f2",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "游戏不仅仅是娱乐，还具有教育意义：",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "7b6d0454-5924-4e1f-b228-680dbd7e50fc",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "佛教文化体验",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：通过游戏，玩家可以体验到佛教文化的魅力，增进对佛教历史和教义的了解。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "adae9f76-5648-44d6-8004-628929d3e1c4",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "禅修实践指导",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：游戏可以作为现代禅修实践的入门指南，引导玩家学习基本的禅修方法，并将其应用到日常生活中。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dcd275fa-4242-4a51-b624-11cda8f86ce9",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "道德和伦理思考",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：游戏中的道德选择和挑战将鼓励玩家思考道德和伦理问题，培养良好的道德观念。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "673b0fcf-6193-44fe-bee5-f2c1a99453ff",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "自我觉察和成长",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：通过引导宝宝佛的修行，玩家也将经历自我觉察和成长的过程，学习如何在现实生活中体现和培养自己的佛性。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "60fa0adf-453a-4dae-8745-41465cc4d439",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "通过这些细化的故事背景和玩法设计，《佛系宝宝》游戏将为玩家提供一个沉浸式的佛教文化体验，同时传达现代禅修的理念，鼓励玩家在现实生活中实践佛教的教义和修行方法。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ed07434a-606b-4d23-b9cf-0b51db69036f",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "2. 游戏背景 - 世界观及故事 ",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "b1c5d00f-4d89-4f09-a8d9-59d7c67230e8",
+      "type": "paragraph",
+      "color": "default",
+      "richText": []
+    },
+    {
+      "id": "848fae87-b0fc-45ff-a22f-19ac790c9bd2",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "在遥远的喜马拉雅山脚下，有一个被翠绿森林和宁静河水环绕的圣地——蓝毗尼园。这里是佛教创始人，释迦牟尼佛的诞生之地，一个充满祥和与灵性的所在。岁月流转，蓝毗尼园依旧保持着它的神圣与宁静，吸引着世界各地的朝圣者和修行者。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b3a5d707-4a8c-407f-8e4f-a8f41926f4dc",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "\n今天，你将踏入这片被古老传说和现代修行理念共同庇护的土地，成为一名供养者。在这里，你将迎接一个特殊的生命——宝宝佛的诞生。他的到来预示着一个新的灵性时代的开启，而你，将肩负起引导和保护他的重任。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c5c5d37b-fd02-4cdc-8e31-08ef320c00f5",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "\n随着第一缕晨光穿透薄雾，宝宝佛在无忧树下安详地诞生了。他的到来伴随着天空中的彩虹和林间的和风，万物似乎都在庆祝这一刻的到来。你，作为他的供养者，将陪伴他走过成长的每一步，从牙牙学语到禅坐冥想，从探索世界到领悟佛法。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c14e3e6d-3ac2-4f4b-9f1c-10dc675215e7",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "\n在《佛性宝宝》的游戏中，你将体验到一种全新的生活——一个以正念、慈悲和智慧为核心的生活。每一次选择，每一次互动，都将反映在你的修行之路上，影响着宝宝佛的佛性发展。你将与圣园中的僧侣、信徒、以及来自世界各地的旅人交流，共同学习和成长。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dd938e83-dbd7-47b9-be70-d9495d3d1c9f",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "\n准备好了吗，供养者？让我们一起走进蓝毗尼园，开始这段启迪心灵的旅程，探索内在的佛性，体验真正的宁静与和谐。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "09588d44-4d93-41bc-a498-fd196caaa8d2",
+      "type": "divider"
+    },
+    {
+      "id": "25de74b2-fdf5-46af-ac82-3c6cba48b31c",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "这段文案旨在唤起玩家的好奇心和参与感，同时传达游戏的核心价值和玩法。通过这样的开篇介绍，玩家将被引领进入一个充满神秘和灵性的游戏世界，开始他们的修行之旅。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "5a0faba1-7706-4b6f-8a16-37be678b7f4e",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "世界观特色",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "242e6259-fa7f-4725-8358-e0626c157e40",
+      "type": "numbered_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "蓝毗尼圣园",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：游戏的故事发生在一个受蓝毗尼启发的虚构圣园中，这里是宝宝佛的出生地，也是玩家作为供养者进行修行的场所。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "33b57086-cb4f-43f0-a7ea-238d25e043d5",
+      "type": "numbered_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "神圣的起源",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：宝宝佛的出生伴随着祥瑞之兆，象征着其非凡的佛性。玩家作为供养者，见证了这一神圣的时刻，并承担起培养和保护宝宝佛的责任。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ce2ea1a4-4380-49bb-9413-a18c7319fc9c",
+      "type": "numbered_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "现代禅修理念",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：游戏将融合现代禅修的理念，如正念、冥想、自我觉察等，使玩家在游戏过程中体验到内心的平静和清晰。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "1f30474f-3ed0-4780-aa34-5788255d0411",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "3. 游戏玩法",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "8516b582-2701-4863-a76b-740d17122cec",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "3.1 角色养成",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "c9e3b42d-1fb8-4434-aa9d-30be28eb6627",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "角色定制",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：玩家可以在游戏开始时定制宝宝的外观和基本属性。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "e12b7cd8-b912-44b9-ab99-71cd6ffc6e01",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "成长系统",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：宝宝会随着时间成长，玩家的选择将影响宝宝的性格、智慧和慈悲。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ec8a579a-18a3-44eb-a7ae-80a98decdce2",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "3.2 任务与挑战",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "238ae10e-5c06-4801-a00a-d7ea18097ee3",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "日常任务",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：完成日常任务，如学习、锻炼、冥想等，以提升宝宝的各种技能。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4ea6e467-8332-4262-9037-d2f1bd66b7fa",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "精神挑战",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：面对道德困境和选择，玩家的决策将影响宝宝的佛性发展。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "80e8121f-650d-439b-a465-94f2404e4303",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "3.3 社交互动",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "44e6885d-99cf-43db-a051-6376e893005e",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "与其他NPC互动",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：宝宝将与家人、朋友和导师等角色互动，这些互动将提供成长的机会。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "14dbd66a-68c6-431f-a2de-0d0656a10297",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "社区贡献",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：宝宝可以通过帮助他人和参与社区活动来培养慈悲心。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "303769df-ea14-4996-bdf6-b270ddfd36c1",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "3.4 经济系统",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "495c8920-f335-4d3a-94f8-3e41c8c6da1e",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "资源管理",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：玩家需要管理宝宝的生活资源，如食物、衣物和学习材料。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "9ded386c-b9f9-4ebf-95cc-b22df1c1a367",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "经济决策",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：玩家的经济管理能力将影响宝宝的生活质量和成长环境。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "826b5fb5-217c-4f47-9676-4b0ed50a2e36",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "4. 游戏特色",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "6435c02b-f845-4e9f-a480-e91cb20cbdc3",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "佛性系统",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：一个独特的系统，反映宝宝佛性的强弱，影响游戏进程和结局。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "efe1796a-9fbd-4402-9387-c8f1597bd2e5",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "多样的结局",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：根据玩家的选择，宝宝将有不同的成长路径和游戏结局。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4c27ddd2-57f3-4fae-8040-2eb9ff70d994",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "文化元素",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：游戏中融入丰富的佛教文化元素，如禅宗公案、佛教故事等。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "21cdb583-6a19-44ed-8abd-80edbcedac80",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "5. 技术要求",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "d26c8a4d-53ae-434d-9096-ecf2a307100b",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "平台",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：PC/Mac, 移动设备(iOS, Android)。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "308d9805-dd44-4c2b-a9bb-c97ec6d62ce7",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "图形",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：2D或3D图形，具有东方美学特色的艺术风格。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "7436c785-cfc4-4016-93f3-6da3028d46a0",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "音效",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：宁静的背景音乐和音效，营造平和的游戏氛围。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "248dfdf5-8466-4aac-aaee-307473fee466",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "6. 市场定位",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "0e40da52-f6c0-4a23-b9f4-1bf29d48dd96",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "目标受众",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：对养成游戏和佛教文化感兴趣的玩家。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "77257773-f48f-4e2f-9e7b-830beb1c06ee",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "市场策略",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：通过社交媒体、游戏论坛和佛教文化社区进行宣传。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f7162a2c-1ea3-466d-b1f3-1363fbbc429a",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "7. 预算和时间线",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "20c2d28d-a39c-4d27-b48a-62b3dd8a6fa1",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "开发周期",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：预计3个月。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "959590f2-a80d-43a6-b3a7-3fc5501ab349",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "预算范围",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：根据团队规模和游戏复杂度，预算将在50万至200万元之间。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f32dcc24-0fa8-449b-b7b7-25de7b06744d",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "8. 风险评估",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "2c8e7d00-02db-4791-b18c-8f9a96d0b6b0",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "文化敏感性",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：确保游戏中的文化元素尊重并准确反映佛教文化。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "44014587-6bf8-49c1-90cc-29d30f82c9ab",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "市场接受度",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：由于游戏主题的特殊性，需要进行充分的市场调研和测试。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "6324c134-bbaa-4680-9d59-91ca839b187a",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "9. 后续开发计划",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "3e2d5f7f-11d7-4d0a-abaf-7f4c4918ecc8",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "DLC和扩展包",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：根据玩家反馈，开发新的挑战和故事线。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "672d738c-e7ab-41c7-bdab-96de36333a3d",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "社区支持",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：建立玩家社区，鼓励玩家分享经验和建议。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "50774d23-0a15-41d5-8038-5118f1a05940",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "10. 结语",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "964a1c71-d585-4077-bf6c-ebfc8c5956dc",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "《佛性宝宝》旨在通过一个富有教育意义和文化深度的养成游戏，让玩家体验到培养和启发佛性的过程，同时提供一个宁静和反思的空间。通过精心的设计和深入的文化研究，我们相信这款游戏能够触动玩家的心灵，并在市场上取得成功。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "9272b704-449c-4412-b100-574ddd04b6bb",
+      "type": "paragraph",
+      "color": "default",
+      "richText": []
+    }
+  ],
+  "outboundPageIds": []
+}

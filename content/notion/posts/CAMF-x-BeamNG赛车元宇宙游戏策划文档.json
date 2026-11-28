@@ -1,0 +1,743 @@
+{
+  "meta": {
+    "slug": "CAMF-x-BeamNG赛车元宇宙游戏策划文档",
+    "title": "CAMF x BeamNG赛车元宇宙游戏策划文档",
+    "date": "2023-06-14",
+    "updated": "2026-11-28",
+    "category": "游戏策划",
+    "tags": [
+      "机制设计",
+      "物理引擎"
+    ],
+    "summary": "游戏概述 BeamNG国民飞车是一款沉浸式赛车元宇宙游戏，玩家可以在惊险刺激的虚拟世界中参加比赛。它将高速赛车的刺激与元宇宙的无限可能性相结合，为玩家提供独特而动态的赛车体验。玩家可以自由地定制他们的车辆、探索各种环境、参加竞争比赛，并在充满活力的在线社区中与其他玩家互动。 游戏…",
+    "readingTime": 4,
+    "notionPageId": "0cac3fc3-468e-4404-935d-78fe67b6df14",
+    "notionUrl": "https://app.notion.com/p/CAMF-x-BeamNG-0cac3fc3468e4404935d78fe67b6df14",
+    "relativePath": "notion:0cac3fc3-468e-4404-935d-78fe67b6df14"
+  },
+  "blocks": [
+    {
+      "id": "6d7d52fd-3058-48ff-92af-8a8754849664",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "游戏概述",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "17459cde-383a-4517-8e0a-e71abf9a53bc",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "BeamNG国民飞车是一款沉浸式赛车元宇宙游戏，玩家可以在惊险刺激的虚拟世界中参加比赛。它将高速赛车的刺激与元宇宙的无限可能性相结合，为玩家提供独特而动态的赛车体验。玩家可以自由地定制他们的车辆、探索各种环境、参加竞争比赛，并在充满活力的在线社区中与其他玩家互动。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "1e25eb3e-d909-4fe3-9ed4-48ea1c852d5b",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "游戏机制",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "507097fb-3c50-4430-990c-863016328c93",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "赛车",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "4db05384-be8f-4acb-abd8-3ef4883de655",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "玩家将参加各种赛车活动，包括环形赛、计时赛和多人赛。他们将在具有挑战性的赛道上驾驶汽车，利用驾驶技巧、强化物品和策略来超越对手，到达终点线。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "deaa450d-e828-4b1d-bfd1-5174211138f1",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "车辆定制",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "4c19e632-7831-4ae1-9687-eb10501348bf",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "玩家可以通过选择不同的底盘、发动机、轮子和油漆工作来个性化他们的车辆。每个零部件的选择都会影响车辆性能、操控和美观度。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "e707a735-f293-42bb-9241-fa34199d61c9",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "升级和修改",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "287a4cd4-c9cb-44bf-bd8d-96b2029826e2",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "玩家将通过比赛和成就获得游戏货币，可以用于升级他们的车辆，提高发动机性能、改善操控和增加高级强化物品。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "2481f226-d2bc-4c55-abc2-bb1c5d00b5d3",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "强化物品",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "c5915fbb-5828-44f2-a169-0738bc2f757a",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "赛道上会散落着可收集的强化物品，提供临时的加速、防御护盾、速度突增或其他战术优势，以在比赛中获得优势。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "74384716-259a-4470-b2e0-752c55510fc3",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "社交互动",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "fff53ff7-6e23-47d8-9001-e25eebf4e2d0",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "玩家可以组建赛车队、加入联赛，并与朋友或其他全球玩家参加多人赛。他们还可以聊天、交易定制内容和观看比赛，培养元宇宙内的活跃社区。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b6c859a7-7ac2-4c66-b27f-3712e6571122",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "虚拟世界",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "6f79b347-e04f-4eba-bf36-32aae72d3630",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "VelocityRacers将呈现各种虚拟世界，每个世界都有独特的主题、美学和挑战。例如：",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "007119b4-316c-4693-b1ca-9083a291722b",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "未来城市：一个繁华的大都市，拥有摩天大楼、霓虹灯和高科技赛道悬浮在空中。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "1bd21b78-0c75-4e75-8d08-6527ad55037d",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "沙漠拉力赛：一个广阔的沙漠地形，有着险恶的沙丘、峡谷和具有挑战性的越野赛道。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4d8c8853-2cdc-46e0-8919-28eee414d12e",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "热带天堂：一个郁郁葱葱的热带岛屿，有着茂密的雨林、海滩和令人兴奋的海岸赛道。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f5a8e145-d0df-4243-b621-28e137868d9e",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "北极冰川：一个冰雪奇观，有着冰冻的湖泊、滑溜的斜坡和危险的暴风雪。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "829d56f0-9c5d-4a5c-9ccb-b717519e2b9e",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "古代废墟：一个神秘的世界，充满了古老的寺庙、隐藏的通道和复杂的迷宫。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "6fcec7ea-f13e-4ab0-8dcf-c69e24e49c07",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "进度和奖励",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "0537743d-9e38-4e23-a781-ebc19b84a6ea",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "经验和等级",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "de2db3d0-9739-4562-aa9d-981750164fa8",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "玩家将通过参加比赛、完成挑战和获得领奖台名次来获得经验值。随着等级的提高，他们将解锁新的车辆、定制选项和高级赛事的访问权限。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "11781509-e161-4a35-9842-2a3700d25deb",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "成就和挑战",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "7dd7f737-47c7-4b7e-82fd-f1e515847024",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "各种游戏内挑战和成就将奖励玩家独家的定制物品、货币和认可。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "8b9e5f74-2698-4f8a-ad7d-3c00c7e5d31a",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "排行榜",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "a78cb70f-9378-4012-a0d6-38dc105a73e4",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "有竞争心的玩家可以努力攀登全球和朋友排行榜，展示他们的赛车技能，并在元宇宙社区中确立自己作为最快的车手的地位。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "27afc21b-a079-4dd5-a657-4179182dea55",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "季节性活动",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "03f0a62a-3ffe-41c7-b391-6de79625df3a",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "定期安排季节性活动，引入新的赛道、车辆和限时奖励，使游戏体验新鲜有趣。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "8411699d-5eee-4ee6-b3d8-aacecb7484b6",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "货币化模式",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "fb30fd3c-9512-4818-9466-0e6388d484d5",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "VelocityRacers将采用混合货币化模式，包括一次性购买和可选的游戏内购买。初始购买将授予基本游戏访问权限，包括一些起始车辆和定制选项。额外的收入将通过销售高级车辆、独家定制物品和美容增强来产生。但是，核心游戏体验将保持对所有玩家开放，不会有付费获胜机制。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "424845b6-3670-4b52-bebc-728e1d279f43",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "平台和技术",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "06bf5e9f-b323-4709-92e9-8d4e37484813",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "VelocityRacers将为多个平台开发，包括PC、控制台和虚拟现实（VR）平台。它将利用先进的图形引擎、实时物理模拟和无缝在线多人功能，在所有支持的平台上提供沉浸和视觉上令人惊叹的赛车体验。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "3a698324-0733-4e43-8563-66a6b084d539",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "目标受众",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "36efdd41-b7e5-442c-8f9d-657b96a9414e",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "VelocityRacers旨在吸引广泛的玩家，他们喜欢赛车游戏和元宇宙的社交方面。该游戏将迎合寻求刺激比赛的休闲玩家，以及寻求展示自己技能并在元宇宙社区内获得高排名的竞争玩家。目标受众包括赛车爱好者、对虚拟现实体验感兴趣的游戏玩家以及喜欢探索和定制虚拟世界的玩家。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cfc7b11d-3dcb-43bf-9d85-98596ad0c30f",
+      "type": "paragraph",
+      "color": "default",
+      "richText": []
+    }
+  ],
+  "outboundPageIds": []
+}

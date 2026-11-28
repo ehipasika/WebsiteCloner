@@ -1,0 +1,350 @@
+{
+  "version": 1,
+  "syncedAt": "2026-11-28T21:01:10.435Z",
+  "sourceKind": "database",
+  "sourceId": "426d82e7-4ed2-80aa-9a41-fc45621e7875",
+  "categories": [
+    {
+      "name": "佛学相关",
+      "count": 3
+    },
+    {
+      "name": "游戏策划",
+      "count": 5
+    },
+    {
+      "name": "概念艺术",
+      "count": 4
+    },
+    {
+      "name": "计算机图形学",
+      "count": 3
+    },
+    {
+      "name": "物理模拟仿真",
+      "count": 3
+    },
+    {
+      "name": "技术策划",
+      "count": 2
+    }
+  ],
+  "posts": [
+    {
+      "slug": "回响体-·-同频者-Echoform·In-Phase",
+      "title": "回响体 · 同频者 Echoform·In-Phase",
+      "date": "2026-01-10",
+      "updated": "2026-11-28",
+      "category": "概念艺术",
+      "tags": [
+        "世界观"
+      ],
+      "summary": "Slogan 「不是拯救世界，而是阻止世界被拆分。」 「真正的战争，不在战场，在思想被允许存在之前。」 「当思想拥有机甲，极权只能躲在阴影里。」 项目类型 科幻 / 特工 / 机甲 / 思想对抗 关键词： 未来文明 · 意识战争 · 特工行动 · 巨型机甲 · 人类命运共同体（非…",
+      "readingTime": 1,
+      "notionPageId": "2e4d82e7-4ed2-80ef-a396-fa0094d03db2",
+      "notionUrl": "https://app.notion.com/p/Echoform-In-Phase-2e4d82e74ed280efa396fa0094d03db2",
+      "relativePath": "notion:2e4d82e7-4ed2-80ef-a396-fa0094d03db2"
+    },
+    {
+      "slug": "祝融圣帝-AI-祈福交互流程",
+      "title": "祝融圣帝 AI 祈福交互流程",
+      "date": "2025-08-14",
+      "updated": "2026-11-28",
+      "category": "技术策划",
+      "tags": [
+        "AI交互",
+        "机制设计"
+      ],
+      "summary": "微信小程序端交互流程（基于销售信逻辑布局） 设备端（大屏+AI）交互流程（与小程序衔接） 符合“拜祝融接九紫离火大运”的玄学氛围，又方便游客操作，避免拥挤。 一、微信小程序端交互流程（销售信逻辑） 销售信逻辑核心是：造势 → 引发渴望 → 消除顾虑 → 行动转化 页面顺序建议：…",
+      "readingTime": 3,
+      "notionPageId": "24fd82e7-4ed2-8094-94b6-e9a473c2b3f0",
+      "notionUrl": "https://app.notion.com/p/AI-24fd82e74ed2809494b6e9a473c2b3f0",
+      "relativePath": "notion:24fd82e7-4ed2-8094-94b6-e9a473c2b3f0"
+    },
+    {
+      "slug": "南岳圣帝祝融形象设计",
+      "title": "南岳圣帝祝融形象设计",
+      "date": "2025-08-08",
+      "updated": "2026-11-28",
+      "category": "概念艺术",
+      "tags": [
+        "角色设定"
+      ],
+      "summary": "古神祝融 一、历史典籍中的祝融形象考据： 📖 出处汇总： 典籍 描述 《山海经·大荒北经》 “祝融司南方之火。” 《淮南子·天文训》 “祝融为火正，御南方之火。” 《左传》 有“祝融氏之子吴回，为高辛氏火正”的记载。 《礼记·月令》 夏季主神为“祝融”，掌管火与南方。 祝融常被…",
+      "readingTime": 5,
+      "notionPageId": "249d82e7-4ed2-804a-a933-c895b9f3204a",
+      "notionUrl": "https://app.notion.com/p/249d82e74ed2804aa933c895b9f3204a",
+      "relativePath": "notion:249d82e7-4ed2-804a-a933-c895b9f3204a"
+    },
+    {
+      "slug": "《神谕重负》（Oracle‘s-Burden）游戏设计文档（GDD）",
+      "title": "《神谕重负》（Oracle‘s Burden）游戏设计文档（GDD）",
+      "date": "2025-07-28",
+      "updated": "2026-11-28",
+      "category": "游戏策划",
+      "tags": [
+        "机制设计",
+        "世界观"
+      ],
+      "summary": "一、游戏概述 游戏名称：神谕重负 / Oracle’s Burden 游戏类型：科幻题材 · 卡牌驱动 · 生存叙事策略游戏（Roguelite 叙事策略 RPG） 目标平台：PC / Steam 核心玩法一句话：你被迫执行“神明”的荒唐指令——每 7 天折一张神谕卡，否则迎来真…",
+      "readingTime": 16,
+      "cover": "https://app.notion.com/images/page-cover/nationalMuseumOfAsianArt_sparrowsFeedingTheirYoung.jpg",
+      "notionPageId": "23ed82e7-4ed2-80b5-a077-d792b66458a9",
+      "notionUrl": "https://app.notion.com/p/Oracle-s-Burden-GDD-23ed82e74ed280b5a077d792b66458a9",
+      "relativePath": "notion:23ed82e7-4ed2-80b5-a077-d792b66458a9"
+    },
+    {
+      "slug": "一个既保留传统元素又充满现代趣味的“关帝庙F4”天团！",
+      "title": "一个既保留传统元素又充满现代趣味的“关帝庙F4”天团！",
+      "date": "2025-07-16",
+      "updated": "2026-11-28",
+      "category": "概念艺术",
+      "tags": [
+        "角色设定"
+      ],
+      "summary": "## **核心关系梳理与对称结构：** 护卫组 vs. 器物组： 人形护卫： 周仓 (扛刀侍卫) vs. 关平 (随军参谋/义子) 神物化身： 青龙偃月刀 (武器) vs. 赤兔马 (坐骑) 内外/动静组： 外在/行动派： 周仓 (扛刀显于外) & 赤兔马 (奔跑显于外) 内在/…",
+      "readingTime": 8,
+      "notionPageId": "232d82e7-4ed2-8040-ad32-cbb328edbef1",
+      "notionUrl": "https://app.notion.com/p/F4-232d82e74ed28040ad32cbb328edbef1",
+      "relativePath": "notion:232d82e7-4ed2-8040-ad32-cbb328edbef1"
+    },
+    {
+      "slug": "跨越时空的慈悲与愿行：普贤菩萨形象的历史演变探析",
+      "title": "跨越时空的慈悲与愿行：普贤菩萨形象的历史演变探析",
+      "date": "2025-07-04",
+      "updated": "2026-11-28",
+      "category": "佛学相关",
+      "tags": [
+        "华严宗"
+      ],
+      "summary": "摘要 普贤菩萨作为大乘佛教中“行愿”的象征，是与代表“智慧”的文殊菩萨并列的重要菩萨。其形象并非一成不变，而是在漫长的历史长河中，随着佛教教义的演进、地域文化的融合以及信众精神需求的变迁，经历了一个从抽象概念到具体化、从简约到繁复、从普世到本土化的动态演变过程。本文旨在梳理普贤菩…",
+      "readingTime": 15,
+      "notionPageId": "226d82e7-4ed2-808d-b16c-c99fcae63a5b",
+      "notionUrl": "https://app.notion.com/p/226d82e74ed2808db16cc99fcae63a5b",
+      "relativePath": "notion:226d82e7-4ed2-808d-b16c-c99fcae63a5b"
+    },
+    {
+      "slug": "玉泉山玉泉寺伽蓝圣众护法关圣帝君本愿经",
+      "title": "玉泉山玉泉寺伽蓝圣众护法关圣帝君本愿经",
+      "date": "2025-05-14",
+      "updated": "2026-11-28",
+      "category": "佛学相关",
+      "tags": [],
+      "summary": "序品第一·法会因缘 如是我闻：一时，释迦牟尼佛于灵鹫山法华会上，现无量光明，照十方刹土。诸菩萨摩诃萨、声闻罗汉、天龙八部、护法神王，乃至一切众生心性中本具之佛性，皆悉云集。尔时，世尊入甚深三昧，现“一佛乘”实相，演说《妙法莲华经》。忽有光明从东方来，遍照娑婆，其光中现一神将，身披…",
+      "readingTime": 6,
+      "notionPageId": "1f3d82e7-4ed2-8004-bfe0-ea253e8ee36b",
+      "notionUrl": "https://app.notion.com/p/1f3d82e74ed28004bfe0ea253e8ee36b",
+      "relativePath": "notion:1f3d82e7-4ed2-8004-bfe0-ea253e8ee36b"
+    },
+    {
+      "slug": "一心三观破二元对立论",
+      "title": "一心三观破二元对立论",
+      "date": "2025-03-30",
+      "updated": "2026-11-28",
+      "category": "佛学相关",
+      "tags": [
+        "华严宗"
+      ],
+      "summary": "序论 盖闻天地之道，一阴一阳；人心之惑，二执二边。自无始以来，众生耽于有无、善恶、敌我之辨，遂为权谋所役，争斗不息。今观寰宇，美利坚红蓝党争，若水火不容；黑客幻境红蓝药丸，似生死抉择；美帝构「中国威胁」之论，中美抗礼，如龙虎相搏。此皆二元对立之剧，惑乱人心，遮蔽真性。天台智者大师…",
+      "readingTime": 6,
+      "notionPageId": "1c6d82e7-4ed2-8041-a153-df4846ed3769",
+      "notionUrl": "https://app.notion.com/p/1c6d82e74ed28041a153df4846ed3769",
+      "relativePath": "notion:1c6d82e7-4ed2-8041-a153-df4846ed3769"
+    },
+    {
+      "slug": "月陨创生-游戏设定",
+      "title": "月陨创生-游戏设定",
+      "date": "2024-09-18",
+      "updated": "2026-11-28",
+      "category": "游戏策划",
+      "subCategory": "月陨创生",
+      "tags": [
+        "世界观"
+      ],
+      "summary": "终结的开始 一只苍蝇 一只苍蝇。他咕哝了一声，用有力的手挥动着把它赶走，迷迷糊糊地坐了起来。傍晚的光线透过封住窗户的木板缝隙照进来，他望着昏暗的房间，尘埃在空气中飞舞。苍蝇嗡嗡地叫着。男人摸索着床头柜上的东西，摸到了塑料材质，一把抓住。那是苍蝇拍。他咧嘴一笑，踉跄着走向窗户，经过…",
+      "readingTime": 70,
+      "notionPageId": "57f89b34-635b-452e-b9f6-51a551eb48fe",
+      "notionUrl": "https://app.notion.com/p/57f89b34635b452eb9f651a551eb48fe",
+      "relativePath": "notion:57f89b34-635b-452e-b9f6-51a551eb48fe"
+    },
+    {
+      "slug": "AI佛像艺术互动装置设计脚本",
+      "title": "AI佛像艺术互动装置设计脚本",
+      "date": "2024-08-14",
+      "updated": "2026-11-28",
+      "category": "概念艺术",
+      "tags": [
+        "AI交互"
+      ],
+      "summary": "扫描互动流程 1. 扫码登录页面设计 页面布局：简洁的页面设计，仅包括必要的元素。 核心功能： 二维码：位于页面中央，方便信众扫描。 提示文字：简短的文字介绍，例如“请扫描二维码进入祈愿平台”。 背景图案：可以选择与佛教相关的图案作为背景，增加氛围感。 2. 祈愿提交表单设计 表…",
+      "readingTime": 20,
+      "notionPageId": "2190fd33-3ca3-4200-8c92-057a26802852",
+      "notionUrl": "https://app.notion.com/p/AI-2190fd333ca342008c92057a26802852",
+      "relativePath": "notion:2190fd33-3ca3-4200-8c92-057a26802852"
+    },
+    {
+      "slug": "游戏设计文档-(GDD)-AI宝宝佛养成游戏",
+      "title": "游戏设计文档 (GDD) - AI宝宝佛养成游戏",
+      "date": "2024-04-30",
+      "updated": "2026-11-28",
+      "category": "游戏策划",
+      "tags": [
+        "机制设计",
+        "AI交互"
+      ],
+      "summary": "1. 游戏概念 游戏概况： 游戏名称：《佛系宝宝》 游戏类型：使用AI全息设备的修行养成游戏 发行渠道: 佛寺法务流通处/佛具销售 核心理念： 在《佛系宝宝》的世界里，每一位玩家都化身为一位虔诚的供养者，肩负着神圣的使命——培养一个拥有纯净佛性的宝宝。这不仅是一场游戏，更是一次心…",
+      "readingTime": 9,
+      "notionPageId": "dfc59bf0-700c-4c4d-a010-b3e6c326c126",
+      "notionUrl": "https://app.notion.com/p/GDD-AI-dfc59bf0700c4c4da010b3e6c326c126",
+      "relativePath": "notion:dfc59bf0-700c-4c4d-a010-b3e6c326c126"
+    },
+    {
+      "slug": "CG-Movie-Production-Pipeline",
+      "title": "CG Movie Production Pipeline",
+      "date": "2023-10-23",
+      "updated": "2026-11-28",
+      "category": "计算机图形学",
+      "tags": [
+        "开发笔记"
+      ],
+      "summary": "CG电影流程 Story Board/Animating 故事板 Intern team to finish Concept Design 概念设计 Character Concept Out Sourcing 角色概念合作艺术家/团队 https://www.artstatio…",
+      "readingTime": 2,
+      "notionPageId": "c427d7f4-bc04-4f6c-bee9-6928b56eab1d",
+      "notionUrl": "https://app.notion.com/p/CG-Movie-Production-Pipeline-c427d7f4bc044f6cbee96928b56eab1d",
+      "relativePath": "notion:c427d7f4-bc04-4f6c-bee9-6928b56eab1d"
+    },
+    {
+      "slug": "虚拟仿真越野自动驾驶研发平台",
+      "title": "虚拟仿真越野自动驾驶研发平台",
+      "date": "2023-06-26",
+      "updated": "2026-11-28",
+      "category": "物理模拟仿真",
+      "tags": [
+        "物理引擎",
+        "UE5"
+      ],
+      "summary": "公司使命宣言：推动未来交通的安全和可持续发展 我们致力于成为推动未来交通领域安全和可持续发展的领军企业。我们坚信自动驾驶技术将对交通系统产生深远影响，为社会带来巨大的改变和机遇。 我们的使命是通过创新、卓越的技术和合作伙伴关系，在虚拟仿真自动驾驶领域为客户提供最优质的解决方案。我…",
+      "readingTime": 19,
+      "notionPageId": "58f00078-eec5-4861-94a7-76e135b31b1a",
+      "notionUrl": "https://app.notion.com/p/58f00078eec5486194a776e135b31b1a",
+      "relativePath": "notion:58f00078-eec5-4861-94a7-76e135b31b1a"
+    },
+    {
+      "slug": "CAMF-x-BeamNG赛车元宇宙游戏策划文档",
+      "title": "CAMF x BeamNG赛车元宇宙游戏策划文档",
+      "date": "2023-06-14",
+      "updated": "2026-11-28",
+      "category": "游戏策划",
+      "tags": [
+        "机制设计",
+        "物理引擎"
+      ],
+      "summary": "游戏概述 BeamNG国民飞车是一款沉浸式赛车元宇宙游戏，玩家可以在惊险刺激的虚拟世界中参加比赛。它将高速赛车的刺激与元宇宙的无限可能性相结合，为玩家提供独特而动态的赛车体验。玩家可以自由地定制他们的车辆、探索各种环境、参加竞争比赛，并在充满活力的在线社区中与其他玩家互动。 游戏…",
+      "readingTime": 4,
+      "notionPageId": "0cac3fc3-468e-4404-935d-78fe67b6df14",
+      "notionUrl": "https://app.notion.com/p/CAMF-x-BeamNG-0cac3fc3468e4404935d78fe67b6df14",
+      "relativePath": "notion:0cac3fc3-468e-4404-935d-78fe67b6df14"
+    },
+    {
+      "slug": "TerrainTrek越野自动驾驶研发平台计划书",
+      "title": "TerrainTrek越野自动驾驶研发平台计划书",
+      "date": "2023-04-22",
+      "updated": "2026-11-28",
+      "category": "物理模拟仿真",
+      "tags": [
+        "物理引擎"
+      ],
+      "summary": "“智控野性，越野尽兴” 项目投资亮点 巨大的市场潜力：越野自动驾驶市场正迅速发展，越野车辆的普及和冒险旅游的增加都推动了这一市场的增长。越野自动驾驶在自驾游、矿业、农业、林业、野外探险、军事训练等领域有着明确且迫切的商业需求。投资于越野自动驾驶项目可以抓住这个蓬勃发展的市场，获得…",
+      "readingTime": 24,
+      "notionPageId": "9652af73-0990-4737-a5a4-5e446a0ddb9f",
+      "notionUrl": "https://app.notion.com/p/TerrainTrek-9652af7309904737a5a45e446a0ddb9f",
+      "relativePath": "notion:9652af73-0990-4737-a5a4-5e446a0ddb9f"
+    },
+    {
+      "slug": "饥饿餐台游戏策划文档",
+      "title": "饥饿餐台游戏策划文档",
+      "date": "2022-09-13",
+      "updated": "2026-11-28",
+      "category": "游戏策划",
+      "tags": [
+        "机制设计"
+      ],
+      "summary": "1. 游戏概述 1．1．游戏名称和运行环境 佛缘之路.饥饿餐台 前端是运行于微信及抖音的小游戏的网游，后端服务器为腾讯云。 1．2．游戏世界观及故事情节 一群追求佛学的可爱猫咪，踏上了佛缘之路，接受各种游戏性考验，只为证悟佛道。 本版本为信仰元宇宙demo核心玩法第一版，让猫咪接…",
+      "readingTime": 13,
+      "notionPageId": "5fc0473c-0b6c-48d3-8457-5f15d1dcf4a6",
+      "notionUrl": "https://app.notion.com/p/5fc0473c0b6c48d384575f15d1dcf4a6",
+      "relativePath": "notion:5fc0473c-0b6c-48d3-8457-5f15d1dcf4a6"
+    },
+    {
+      "slug": "大众模拟仿真驾驶系统建议书",
+      "title": "大众模拟仿真驾驶系统建议书",
+      "date": "2022-07-06",
+      "updated": "2026-11-28",
+      "category": "物理模拟仿真",
+      "tags": [
+        "UE5",
+        "物理引擎"
+      ],
+      "summary": "系统开发目标 超写实逼真画面 利用UE5引擎的Lumen和Nanite技术实时渲染超写实3d画面，包含逼真的汽车外观与内饰材质，灯光，与天气系统。可以利用本地环形巨屏实现沉浸式体验以及云端渲染实现多种设备线上体验。 一比一还原产品驾驶特性 利用CARSIM建立汽车运动力学模型和C…",
+      "readingTime": 3,
+      "icon": "🏎️",
+      "notionPageId": "c12aff70-276c-4ad5-ae34-09e98fad62dc",
+      "notionUrl": "https://app.notion.com/p/c12aff70276c4ad5ae3409e98fad62dc",
+      "relativePath": "notion:c12aff70-276c-4ad5-ae34-09e98fad62dc"
+    },
+    {
+      "slug": "体素大世界场景地图",
+      "title": "体素大世界场景地图",
+      "date": "2022-07-03",
+      "updated": "2026-11-28",
+      "category": "计算机图形学",
+      "tags": [
+        "UE5",
+        "Shader",
+        "开发笔记"
+      ],
+      "summary": "在游戏里建造无穷大又逼真的元宇宙场景是对技术极大挑战，也是我一直思考的课题。 现时技术最适合的解决方案是运行时算法生成体素地形+高清卫星高程图。其制作过程主要分为三个阶段。 高清卫星高程图 World Creator 2022+ Maptiler + topaz up-scale…",
+      "readingTime": 3,
+      "notionPageId": "da11b127-0a11-4f6b-9323-c7356722128c",
+      "notionUrl": "https://app.notion.com/p/da11b1270a114f6b9323c7356722128c",
+      "relativePath": "notion:da11b127-0a11-4f6b-9323-c7356722128c"
+    },
+    {
+      "slug": "Huge-Open-World-Generation",
+      "title": "Huge Open World Generation",
+      "date": "2022-06-16",
+      "updated": "2026-11-28",
+      "category": "计算机图形学",
+      "tags": [
+        "UE5",
+        "Shader",
+        "开发笔记"
+      ],
+      "summary": "World size About 1 million square meters realistic rendered flat world, 1000 * 1000 km. Work Scope Terrain and biome generation by voxel gra…",
+      "readingTime": 2,
+      "cover": "https://app.notion.com/images/page-cover/nasa_the_blue_marble.jpg",
+      "icon": "🧿",
+      "notionPageId": "ea6f2790-6a1f-4429-a442-23e9523cce9f",
+      "notionUrl": "https://app.notion.com/p/Huge-Open-World-Generation-ea6f27906a1f4429a44223e9523cce9f",
+      "relativePath": "notion:ea6f2790-6a1f-4429-a442-23e9523cce9f"
+    },
+    {
+      "slug": "游戏地图生成及世界观",
+      "title": "游戏地图生成及世界观",
+      "date": "2022-05-23",
+      "updated": "2026-11-28",
+      "category": "技术策划",
+      "tags": [
+        "UE5",
+        "世界观"
+      ],
+      "summary": "阿兹加尔/幻想地图生成器 https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Run-FMG-locally Inkarnate https://inkarnate.com/maps/ 5 Free Map Tools for…",
+      "readingTime": 1,
+      "cover": "https://app.notion.com/images/page-cover/woodcuts_9.jpg",
+      "icon": "👁️‍🗨️",
+      "notionPageId": "291e0e5b-0aef-451d-82c0-d32fb6f0281a",
+      "notionUrl": "https://app.notion.com/p/291e0e5b0aef451d82c0d32fb6f0281a",
+      "relativePath": "notion:291e0e5b-0aef-451d-82c0-d32fb6f0281a"
+    }
+  ]
+}

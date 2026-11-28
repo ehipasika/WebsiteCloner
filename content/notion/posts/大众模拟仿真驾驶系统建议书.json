@@ -1,0 +1,638 @@
+{
+  "meta": {
+    "slug": "大众模拟仿真驾驶系统建议书",
+    "title": "大众模拟仿真驾驶系统建议书",
+    "date": "2022-07-06",
+    "updated": "2026-11-28",
+    "category": "物理模拟仿真",
+    "tags": [
+      "UE5",
+      "物理引擎"
+    ],
+    "summary": "系统开发目标 超写实逼真画面 利用UE5引擎的Lumen和Nanite技术实时渲染超写实3d画面，包含逼真的汽车外观与内饰材质，灯光，与天气系统。可以利用本地环形巨屏实现沉浸式体验以及云端渲染实现多种设备线上体验。 一比一还原产品驾驶特性 利用CARSIM建立汽车运动力学模型和C…",
+    "readingTime": 3,
+    "icon": "🏎️",
+    "notionPageId": "c12aff70-276c-4ad5-ae34-09e98fad62dc",
+    "notionUrl": "https://app.notion.com/p/c12aff70276c4ad5ae3409e98fad62dc",
+    "relativePath": "notion:c12aff70-276c-4ad5-ae34-09e98fad62dc"
+  },
+  "blocks": [
+    {
+      "id": "bea4ccd9-c04a-410f-a03f-9aea74a772a5",
+      "type": "heading_1",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "系统开发目标",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "4bd8cb01-cca9-4354-9d54-7ca52447095e",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "超写实逼真画面",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "fbbc8c15-e4f3-4d48-97e1-895d33dde2af",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "利用UE5引擎的Lumen和Nanite技术实时渲染超写实3d画面，包含逼真的汽车外观与内饰材质，灯光，与天气系统。可以利用本地环形巨屏实现沉浸式体验以及云端渲染实现多种设备线上体验。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "3388576b-1527-4906-976f-ce93acbd22c5",
+      "type": "image",
+      "caption": [],
+      "media": {
+        "url": "https://ftw.usatoday.com/wp-content/uploads/sites/90/2021/12/matrix-awakens-unreal-engine-5-demo-9-14.png?w=1000&h=600&crop=1",
+        "expiryTime": null,
+        "sourceType": "external"
+      }
+    },
+    {
+      "id": "42f9ac17-5777-4236-9306-1faaf5d9b92e",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "一比一还原产品驾驶特性",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "ff52f2c9-7d2f-4e95-a7f1-38433513ecab",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "利用CARSIM建立汽车运动力学模型和Chaos Vechicle物理模拟引擎真实还原大众汽车产品的驾驶特性，让用户深刻理解大众汽车的优越性能",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "67b30d0b-7b40-4a38-8617-b687ba4d9eb6",
+      "type": "bookmark",
+      "caption": [],
+      "url": "https://docs.unrealengine.com/4.27/en-US/InteractiveExperiences/Physics/ChaosPhysics/ChaosVehicles/HowToSetupChaosVehicles/"
+    },
+    {
+      "id": "fbcbf68b-7a9a-4e69-a5f6-deb95834daae",
+      "type": "image",
+      "caption": [],
+      "media": {
+        "url": "https://docs.unrealengine.com/4.27/Images/InteractiveExperiences/Physics/ChaosPhysics/ChaosVehicles/HowToSetupChaosVehicles/PhysicsTabEditor1.webp",
+        "expiryTime": null,
+        "sourceType": "external"
+      }
+    },
+    {
+      "id": "a1e2661e-a9b0-4224-af53-8b17849e230b",
+      "type": "paragraph",
+      "color": "default",
+      "richText": []
+    },
+    {
+      "id": "1fe7f3ba-f170-422e-a4be-258e808938a4",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "道路/赛道驾驶虚拟课程",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "4ee6eeea-9d03-49c9-8c04-6cdc2e0ba481",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "课程包含真实道路安全驾驶知识，以及国际汽联标准的赛道驾照课程，让用户学习专业及实用的驾驶知识。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "81e94b87-1450-44bf-a2bb-01d46e9be986",
+      "type": "paragraph",
+      "color": "default",
+      "richText": []
+    },
+    {
+      "id": "69269431-11c2-4081-909c-7df94065fb31",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "天空光",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "4c1d11a9-911b-486d-8269-f5ccc0af6bd6",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Ultra Dynamic Sky is a sky system designed to be more dynamic and natural than most sky solutions, offer a great degree of flexibility and customization options, with an interface designed for speed and simplicity.",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "99b0ea72-067f-42b0-9465-942b148859cf",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Features",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "8a733a07-7ec7-4775-b9a9-18af03538812",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "• Set a single Time of Day variable and have every aspect of the sky update along with it, making changing the time your scene takes place a one step process.",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "e043220c-9805-48ac-90ee-bf45252f60c8",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "• Fully dynamic, with customizable clouds, moon and stars.",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "45be653e-dd73-42b3-8116-cbda4ca02ee7",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "• A built in lighting solution with sun, moon and sky lighting all synced with the sky.",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f45048f3-9579-4df9-9edb-13b403841f16",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "• Adjust cloud coverage from a clear sky to overcast.",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "250e0188-0ddd-4bad-bd71-298290ffad8a",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "• Animate a day/night cycle with a single click.",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b43a55b8-cf99-4df7-bc7c-cc611ad22fde",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "• Dynamic aurora effects",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "7eae7b4b-1894-400d-bbd6-1aee954166e3",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "• Multiplayer ready",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4e3828d4-5b8d-43e3-a52d-50cdc2ea9327",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "• Choose from volumetric 3D clouds, 2D dynamic clouds, static clouds, and even volumetric auroras.",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "532d61f3-92ec-4a69-9928-57300a35bf00",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "• A full weather system is included, Ultra Dynamic Weather, which adds rain, snow, lightning, and more to your scene in seconds.",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "593ad982-cb62-43d2-b51f-04ffc7c5fd5e",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "• Enable Simulation features, which calculate the real world position of the Sun, Moon and Stars, using latitude, longitude, date and time.",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fa984998-0b2c-4f60-8029-58e2c00b06e0",
+      "type": "image",
+      "caption": [],
+      "media": {
+        "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/1b530595-7830-4cf7-9677-b857f4743850/8a619230-568a-40f6-8fce-1d23ca575a40/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB4665LLHL2AM%2F20261128%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261128T210059Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjECsaCXVzLXdlc3QtMiJHMEUCIE7PqxNSH2%2B9jBa1It7Ms5e9kMRwqqNXjHX2gTz%2BQ6LEAiEA0hzNIv7wc5mr5QQ%2F8OVCTay3dtbFJoiQp8fOsMjFgrEqiAQI9P%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw2Mzc0MjMxODM4MDUiDKPTFzdQh8LG%2B3MvlCrcA%2FxMwKoWFcx0wkTGOWRwz0OXXNT6Rza4%2FWUO2nUckUJQpmyhSdO1hfeMEqBkBuytAq5Lx%2F0rMKolQa9p5b5WlOUvfEnSbiiUvXGwDADpfvOLk2llL%2BbftSKgQsMsvmBiCXQqOnfurV8ZrlAlu2WtjOjcW1Sh1KpIxWJwUOQ9Uj2Rk1iC2iADomZ7zE4logJc%2F8U8sXy9sFriOYtgdDj6pWE6dc%2FYCyY1sU04Z2YSpZZYUZRma1S8wS9vOYnyMTrS%2BC9DNzJnKccyGNZ2GHVjVE7AeHQXw9x%2BbGSZiSiA%2BdGa7r%2FbTvYsCJr7ekeK383AiIibAMQ5Hcd%2B3P6e%2F2CK5wKyZ8Sbp0a6j51MlMCURYobt4Q5Sol%2FRNSM2nI1OvxbFmJtKT33evhWcuY75Fr%2FjsXtAfzlWM3aVxagTqPH3DAOmh7Ux68sRXcRRuCrsuBGmfeK8BTqoFC4s5eSZAEazJeyETxIymB0BlbrXXr1G0WQ1ATTXzn16mWRvSV99cFSO1AaLSpePuE%2FQmeF5XIzU8J11CMBwr6VAzrZUlbtvXkdX2riG1qXWruiDkyzZ6NaNUSY8KJuwz9wkgE5eA4CC7F6gjiY%2FZFAnqxaLhgh9nb0Fgwemgqz3rcjSMsmMJrIrNgGOqUBsm73Ph%2FiHse%2FIL%2F%2Bhb2ClivNimU0QfM5BDocJN4CHm5MupJtfPnzs%2B6x9D3x927p7pU553vwLd231%2FCz7v2UkSmoDMnI02mb81Z6SNdwGzQN6E7g4Aqq8Fdw4e7aWZMcv9%2FQnSmPWd6apRsDaaWGL9HyD9NmX6nA5Ai9ScMra0WW%2BYe8YSl%2FTEURGsqY5wgTfKY%2Fx7wyS6IDJ%2FpwELk9689Qw%2B75&X-Amz-Signature=7a2f30e65c742eefc9e8330b3a8eca6da996472b34379bea60d1640225166e23&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+        "expiryTime": "2026-11-28T22:00:59.966Z",
+        "sourceType": "file",
+        "localPath": "/notion-assets/%E5%A4%A7%E4%BC%97%E6%A8%A1%E6%8B%9F%E4%BB%BF%E7%9C%9F%E9%A9%BE%E9%A9%B6%E7%B3%BB%E7%BB%9F%E5%BB%BA%E8%AE%AE%E4%B9%A6/fa9849980b2c4f60802958e2c00b06e0.png"
+      }
+    },
+    {
+      "id": "e5465a2e-fc2d-44be-b9e0-6f3cf662b72e",
+      "type": "paragraph",
+      "color": "default",
+      "richText": []
+    },
+    {
+      "id": "0ead0d77-a040-4d20-9947-f59ebb67f4a7",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "https://docs.unrealengine.com/4.27/en-US/InteractiveExperiences/Physics/ChaosPhysics/ChaosVehicles/HowToSetupChaosVehicles/",
+          "href": "https://docs.unrealengine.com/4.27/en-US/InteractiveExperiences/Physics/ChaosPhysics/ChaosVehicles/HowToSetupChaosVehicles/",
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ce4da2b9-f86d-4943-91a3-479a3bc90acc",
+      "type": "paragraph",
+      "color": "default",
+      "richText": []
+    },
+    {
+      "id": "fdcb4268-da80-407d-9db5-397937281169",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "大众ID.4X的ECU",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "与虚拟仿真程序通信",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "8f2c92d8-937e-4c20-8ac2-205bdf19f0df",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "ICAS1与ICAS3",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0eaccd16-3a6e-45e1-ab6b-84ee21dd7122",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "域控制器ICAS1，其主要是负责车内应用服务，同时为ECU提供跨网通信能力，包括车身控制、电动系统、高压驱动、灯具系统、舒适系统等，其中ICSA1中分不同的网关，用于区分不同的网络，同时也为不同的局域网提供不同的安全防护，保证内部网络的数据安全。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f31b1b61-cb8e-4aeb-b1d7-c07d803f0cef",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "其共有4个接插件，如图1所示。其中D为2线100BASE-T1接口，用于ICAS1与驾驶辅助系统连接，C为3线1000BASE-T接口，用于与ICAS1与ICAS3&OCU连接，还有一路100M TX以太网在接插件A中，用于与OBD诊断相连。三路以太网的接线如图2所示。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b84bff72-f0ad-455b-8385-70d550a90181",
+      "type": "image",
+      "caption": [],
+      "media": {
+        "url": "http://mianbaoban-assets.oss-cn-shenzhen.aliyuncs.com/xinyu-images/MBXY-CR-8211fc7ecc842ee31d4ef4c048689863.png",
+        "expiryTime": null,
+        "sourceType": "external"
+      }
+    },
+    {
+      "id": "6ea73797-876e-4de4-9913-102f520affd8",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "利用can总线获取电门、刹车、方向盘、挡位等的数据转换DirectXInput API, 把实车内的输入数据映射到虚幻引擎。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "73269b01-57bb-4f30-bc8b-2f04106d8e44",
+      "type": "paragraph",
+      "color": "default",
+      "richText": []
+    }
+  ],
+  "outboundPageIds": []
+}

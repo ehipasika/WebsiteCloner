@@ -1,0 +1,547 @@
+{
+  "meta": {
+    "slug": "游戏地图生成及世界观",
+    "title": "游戏地图生成及世界观",
+    "date": "2022-05-23",
+    "updated": "2026-11-28",
+    "category": "技术策划",
+    "tags": [
+      "UE5",
+      "世界观"
+    ],
+    "summary": "阿兹加尔/幻想地图生成器 https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Run-FMG-locally Inkarnate https://inkarnate.com/maps/ 5 Free Map Tools for…",
+    "readingTime": 1,
+    "cover": "https://app.notion.com/images/page-cover/woodcuts_9.jpg",
+    "icon": "👁️‍🗨️",
+    "notionPageId": "291e0e5b-0aef-451d-82c0-d32fb6f0281a",
+    "notionUrl": "https://app.notion.com/p/291e0e5b0aef451d82c0d32fb6f0281a",
+    "relativePath": "notion:291e0e5b-0aef-451d-82c0-d32fb6f0281a"
+  },
+  "blocks": [
+    {
+      "id": "e5b8a67c-8971-418b-869f-eba5bf2e8a0a",
+      "type": "heading_1",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "阿兹加尔",
+          "href": "https://github.com/Azgaar",
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "/",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "幻想地图生成器",
+          "href": "https://github.com/Azgaar/Fantasy-Map-Generator",
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "03708c66-86aa-4ac0-a9bc-615e67c70d7e",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Run-FMG-locally",
+          "href": "https://github.com/Azgaar/Fantasy-Map-Generator/wiki/Run-FMG-locally",
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b9169fdc-cb1d-43c7-96d5-087517c7b0eb",
+      "type": "heading_1",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Inkarnate",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "76782e41-8207-4540-bad6-0f4712036fdf",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "https://inkarnate.com/maps/",
+          "href": "https://inkarnate.com/maps/",
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "06bf8a76-a0a1-46c8-ad0a-2c4cf85dbe47",
+      "type": "bookmark",
+      "caption": [],
+      "url": "https://discord.gg/UnGYtrN2"
+    },
+    {
+      "id": "c801cc1a-29cf-4f63-add5-e101379696f4",
+      "type": "heading_1",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "5 Free Map Tools for Dungeon Masters",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "7e5dca86-14ec-4853-9758-c391752bf662",
+      "type": "video",
+      "caption": [],
+      "media": {
+        "url": "https://www.youtube.com/watch?v=D6Lff8MYbAo",
+        "expiryTime": null,
+        "sourceType": "external"
+      }
+    },
+    {
+      "id": "8c18bf7e-1f2d-4577-a1ff-b97a8c522b53",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Donjon:",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fe89b628-b652-481a-822b-808bc7e624e5",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "https://donjon.bin.sh/world/",
+          "href": "https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbGRrTVgxdXl2anp5bGhxVE1ETUI4LUNmUlhTd3xBQ3Jtc0trX21hUEhpOFhFYmQ4c0p3ZWsyNTZ3eXFqZXVDQWwyNmtuQ3luNkRoWXhWSHhBajJvVlhuZUVqUU8tR2wxajZnZk12VmZwZUJsYjAwZ2lJa2F2aHB5SExwNzVUYVdwQ0ptc2UxX19kM2kySUsyeU5Jdw&q=https%3A%2F%2Fdonjon.bin.sh%2Fworld%2F&v=D6Lff8MYbAo",
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0fe446be-1cbc-438c-a85d-87c112aab840",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Tectonics:",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "2436ed41-c35c-40fd-b3db-3e5cb895a070",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "http://davidson16807.github.io/tecton...",
+          "href": "https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbXAxcm1SMnlneHIyUHpGVFVrdldSenRKTGhXUXxBQ3Jtc0trUzVTYzBPVE5STVBBV2tIbTdYLXYxVFB0dmpBbGlyOERsUTd4Y0p2LXV6SDRoSk1mOUdBT0NETE03aU1YQWpmdENvX29hN214WV91c2RrR3ZhVFFSVTlXalNNZmZfSnVuNFpLOWU4YnFreFl4OWlUVQ&q=http%3A%2F%2Fdavidson16807.github.io%2Ftectonics.js%2F&v=D6Lff8MYbAo",
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "59e8ec91-b8e6-4710-947e-015534d353b4",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Azgaar's Fantasy Map Gen:",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "825255a8-2abf-4e89-9efe-e60346f9afa1",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "https://azgaar.github.io/Fantasy-Map-...",
+          "href": "https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbDFtSTdpam1ZTkhqalU5a0RzMWlwVFpzS1MwUXxBQ3Jtc0tuUzJXYzZOZVNvOFMzOUZOLUVCZ2dmYWJWb2ZwMnpJOXMwd0FPdnV1OHhqcExaaDdxX2FRbmplQWJqWUdMdkswZWF4OXF0aUx3ZkNzQjJTeFc2LXBmWmR5dUtsb3VQR1ZKd19xV0NDYlpfMlJpb3Mtbw&q=https%3A%2F%2Fazgaar.github.io%2FFantasy-Map-Generator%2F&v=D6Lff8MYbAo",
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ce11d997-74e9-42d1-a133-ac835d2d91db",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Inkarnate:",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ae6ef38b-e95e-4a93-901f-048789898223",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "https://inkarnate.com/",
+          "href": "https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqa05hOFVvUnY3T2xKMDMxdXNNNFJGSWRZQmRTUXxBQ3Jtc0tsaXFleEMzV3pQc19IRUUtN2JzZUtURTlHT0haM0MxRVdyVHZzamdST29EWGxsT01Ib2hMQUw4R3Z1U2NpNkQ5YnU1eWxTWGVFelUxNFpiQzdJRFFVWUgxcjJXb20zQ1ZnSGZLM2UyLTdEUXBvanRjYw&q=https%3A%2F%2Finkarnate.com%2F&v=D6Lff8MYbAo",
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b0e6bfd3-1dc8-47b5-93b5-4dcb4cad679a",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Medieval City:",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "6db3ebfc-0aac-40b2-b91f-3f821ea6ddb5",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "https://watabou.itch.io/",
+          "href": "https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbmp5eW1QVXhJUU9lblU3cmprNld3bjNZTFMwUXxBQ3Jtc0trOEFzZl9PMmVQNV9WN2Q2U09wdjFJRnVneW9TWURMb3FJVmVsUXFINjRicWUzQ050SndPdXBrN194Z0NSdHhVMHBreHNydWFIRUc1XzhBaVVKM2REeTB6WnJCWEpTZjY2NTk5R0ItVXJaOWZoVlJEcw&q=https%3A%2F%2Fwatabou.itch.io%2F&v=D6Lff8MYbAo",
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cf2e27b5-1fc9-432e-981d-964fa5d2ca62",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Dungeon Painter:",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "1d1b7dbc-e782-449b-8886-b2ee951c8104",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "http://pyromancers.com/dungeon-painte...",
+          "href": "https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqa2F1LWxlQXY3MV9hS1h3UEpuUHNEckRqMldWZ3xBQ3Jtc0ttSmFjN0RwWkdwT1pTODBHLWlOZHREOE93U3lDcnh3NHBQM0VIRE5oV0J4VEZvSzNZcVRxaVhrbHU2N0pCZHFwRm1lSHpBWjFwVGR3ZXQxZzJNcDY2ekd1T090bEhOcmZLMnNfREhDalNJdHVQRXo5cw&q=http%3A%2F%2Fpyromancers.com%2Fdungeon-painter-online%2F&v=D6Lff8MYbAo",
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0fa53d2a-199f-4c22-9a46-2a6d269d1e95",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Illwinter's floor plan:",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "1bc45d8c-0c18-402a-9987-9c9ec27e31f6",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "http://www.illwinter.com/floorplan/",
+          "href": "https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqa3hIT1FCUl9MRHNHMFl1STVEWDh1VjEyckZ0UXxBQ3Jtc0ttSFFfRlMwQzh2VVpYYWp2R3dxakpRSkJIdXYyTHgtaWZWLUdJbXlGMU84LUR2bkVvbVZVOTY1RnlhYWdGcWNLU29TZXZzOGExSW8wa3ZyUUx6V0k2dXBDeUppN2JyRk9CSjRLZ1dxYm40bU5aaUxBcw&q=http%3A%2F%2Fwww.illwinter.com%2Ffloorplan%2F&v=D6Lff8MYbAo",
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d5d78007-9175-4c72-aefc-236e3cc25af7",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Mapforge:",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "58743d92-da98-471e-b56c-b1d4094166e4",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "https://www.mapforge-software.com/",
+          "href": "https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbVBGaE1OLTRIdV93bXpSTHRxN09POFUwY1pDUXxBQ3Jtc0ttNFc1eWJwcnJrV3JCVEVReWJZSk9nWE93bWQtZFd5dG1BajUySFBEanpxdWZxc0I1bnlXbUlhTklmZlI4SXF2VzJsYm1vamo0MjRDbjB3U19jcmVwNFFoclZLOWt3N05YU01FRHROSVVzS0x3dTRtaw&q=https%3A%2F%2Fwww.mapforge-software.com%2F&v=D6Lff8MYbAo",
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "046ac441-c4d3-42bf-83f6-e63dff2221de",
+      "type": "paragraph",
+      "color": "default",
+      "richText": []
+    },
+    {
+      "id": "587f0507-7bea-491f-873e-c61525c2093a",
+      "type": "heading_1",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "兰德卷科幻小说随机生成器",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "cc26b40a-9f9d-4f16-962c-f01c94a2ec48",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "https://www.randroll.com/science-fiction-generators-guide/",
+          "href": "https://www.randroll.com/science-fiction-generators-guide/",
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ac758c26-96db-4fc4-b6ad-b371b82eb03d",
+      "type": "paragraph",
+      "color": "default",
+      "richText": []
+    },
+    {
+      "id": "f7b8e1e3-fbdf-4f74-bbca-16bf1bc45dbe",
+      "type": "paragraph",
+      "color": "default",
+      "richText": []
+    }
+  ],
+  "outboundPageIds": []
+}

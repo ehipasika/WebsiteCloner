@@ -1,0 +1,5873 @@
+{
+  "meta": {
+    "slug": "饥饿餐台游戏策划文档",
+    "title": "饥饿餐台游戏策划文档",
+    "date": "2022-09-13",
+    "updated": "2026-11-28",
+    "category": "游戏策划",
+    "tags": [
+      "机制设计"
+    ],
+    "summary": "1. 游戏概述 1．1．游戏名称和运行环境 佛缘之路.饥饿餐台 前端是运行于微信及抖音的小游戏的网游，后端服务器为腾讯云。 1．2．游戏世界观及故事情节 一群追求佛学的可爱猫咪，踏上了佛缘之路，接受各种游戏性考验，只为证悟佛道。 本版本为信仰元宇宙demo核心玩法第一版，让猫咪接…",
+    "readingTime": 13,
+    "notionPageId": "5fc0473c-0b6c-48d3-8457-5f15d1dcf4a6",
+    "notionUrl": "https://app.notion.com/p/5fc0473c0b6c48d384575f15d1dcf4a6",
+    "relativePath": "notion:5fc0473c-0b6c-48d3-8457-5f15d1dcf4a6"
+  },
+  "blocks": [
+    {
+      "id": "d1195c21-2d14-4673-b24e-4e3b6cffbbae",
+      "type": "heading_1",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "1. 游戏概述",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "1064bc67-b430-43e3-8de8-7da849c90a42",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "1．1．游戏名称和运行环境",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "ec103eb3-b7ac-4ed9-b50e-76814e530b90",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "佛缘之路.饥饿餐台 前端是运行于微信及抖音的小游戏的网游，后端服务器为腾讯云。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "02ac877c-407b-48dd-9b39-e69127f9d9b2",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "1．2．游戏世界观及故事情节",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "bc1db376-ea19-428e-9622-5ae13b88ffdd",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "一群追求佛学的可爱猫咪，踏上了佛缘之路，接受各种游戏性考验，只为证悟佛道。\n本版本为信仰元宇宙demo核心玩法第一版，让猫咪接受修行考验，来领会佛教的大悲同体。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "1653f5ab-beff-4f19-8957-78e7d0a44efa",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "1．3．游戏特征",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "77429219-9c08-4e07-9bd2-5fbd6602b937",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "佛文化游戏",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "a895faa7-43af-4b53-ba2d-cb5188574023",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "游戏与佛学文化深度结合，玩家在策略制胜的游戏性中，领悟佛教文化和慈悲精神，增长人生智慧。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "78483c54-b956-4418-8136-cd17136cf36e",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "虚拟资产",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "5ced1f9a-c4fe-4fb1-acf1-55b089fdb9f3",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "玩家游戏中获得得战利品为数字产品与虚拟资产。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a9cbfcfc-be23-4a75-9523-0932e2493668",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "联动文创",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "b7fc0904-4f09-4556-a6b7-4fe9b9a24e73",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "玩家的虚拟资产可以转换为稀有的实体佛宝。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a567e037-4f0c-4117-b851-91fcea54dec1",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "1．4．游戏目标玩家群体",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "f4326c9d-65d2-4489-8076-0dde7863f0fd",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "稀有氪金大佬",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "4765a55f-07ba-443d-8a95-5cdcb2a950fd",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "用户群体：Gen-Z，互联网的年轻消费消费主力。他们是互联网原住民，愿意尝试与接受新鲜事物，具有购买nft是品牌急需打开的增量市场中至关重要的核心群体。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a6ba7ce7-d38c-47a6-ba78-4924e7c2b7b1",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "特征：消费力高、乐于追逐潮流和数字藏品",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "2cf7d96e-0bd7-4879-9b3b-dfd2d46649de",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "人数占比：在小游戏玩家中占比少",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b09d471e-3b0d-4885-9bdf-16ea3185e599",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "作用：数字藏品的主要购买者",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ca982e1f-4f0b-47da-8c73-1a553bdafb87",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "中度游戏玩家",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "ca7d099b-0ef7-4206-9a44-71461bf71695",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "用户群体：深度游戏玩家，追求游戏的刺激性。他们是游戏的主要玩家，愿意不断挑战和组队参与游戏。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c82ba5b5-131c-4b3c-bef3-59ff614d187f",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "特征：消费力中，用户粘性强，活跃游戏氛围",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a8d130e2-ef25-4577-ac28-bc3ff566bc3f",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "人数占比：在小游戏玩家中占比中等",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "2ad48130-e3e7-48f7-a204-28463cf111bb",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "作用：搭建良好的游戏生态",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "5763683a-c77c-4253-8a83-54aabc724ed8",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "大量小游戏玩家",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "817cca55-d0d8-474f-9387-e34bbdb19e36",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "用户群体：白嫖玩家，下沉用户，跟风，喜欢在游戏中消磨时间。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d3df81f2-81a1-47ea-b5c5-b9deb13d8d67",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "人数占比：在小游戏玩家占比多，人口基础大",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "eeb2daa8-c719-4e3e-9bcd-79b326fa3d72",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "作用：为游戏营销传播口碑",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "6448bcc1-95b8-4bcc-a26e-cfa7f106706e",
+      "type": "heading_1",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "2. 游戏机制",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "a33dc71b-c9ea-4c5b-a3bc-903c9949b9b4",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "2．1．游戏性设计",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "cdde8e16-255a-4ae9-97ce-e8ed16371d6b",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "策略博弈",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "5d05e086-1300-4c82-bfc7-e290cfca05f3",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "玩家须因应丰富的随机要素（角色属、性、道具、所处楼层、资源情况等）来制定行动策略，策略包括（资源夺取及分配，竞争与合作，服从与背叛）。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "2273e80e-865f-40c2-adf8-eadbf6fa78b3",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "哲学思辨",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "5a65c2d9-5aed-418e-b401-acef2984d080",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "游戏规则暗喻现实世界运行规律，以小见大，耐人寻味。以囚徒死斗的极限困境挑战人性，实现对玩家灵魂拷问。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4bb5b507-6be9-4635-923d-32be63ae1230",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "滑稽萌宠",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "298e0255-ad70-466b-a33f-02b365ba64b9",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "游戏文案魔性幽默，角色动作笨拙可爱。将悠闲及竞技结合",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f2480182-8c3b-41c6-9e1a-56bd61e3a4e2",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "稀有佛宝收集",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "c81f2c35-c935-4094-9a35-cdbc94f31b25",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "通过游戏积分获得佛宝数字藏品和实体文创",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "3d3e0f3b-7207-457e-ab6f-94fd6f31781f",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "2．2．游戏玩法介绍",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "23602a54-9017-4e47-b745-620cb11b5a0c",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "介绍",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "829995b9-cc12-460e-bc1d-def572a7dd9c",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "《饿了喵》是一款以佛教思想学为主题，哲学情境为考验，通过战斗、冥想、分配资源进行博弈为核心玩法的生存类小游戏。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "1b94a303-1ce1-49d0-8286-6985adcb3311",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "游戏人数",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "a0ece240-5795-4932-89b9-60854f4e4498",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "6~14人",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ada31b34-5582-4311-9a98-7c23b1b14299",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "核心玩法",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "d59f9a0a-27a2-41d8-80b1-0f3aa7520107",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "玩家通过分配资源、使用技能、辩论沟通，博弈生存。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dce7b92a-e72b-44dd-a991-b7095ebf8a1b",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "过关目标",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "65d142bf-7de9-4f95-8349-9c65bd16155d",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "玩家互相合作，共同活过七日，即可判定过关。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ea399fa1-e741-4b10-9c1d-801abff36f41",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "游玩操作",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "2025dc26-022b-4806-bd47-efdf43e094e0",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "行动控制",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a69ce4f2-ae67-40ea-8c80-8858b2586cc4",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "玩家通过手机虚拟键，可以控制角色行动，左右上下移动、战斗、冥想、进食。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "e14e6c87-177f-49c1-b448-c3176c915640",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "即时语音",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "81452d57-a5ab-493c-9050-1cf258f54fe8",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "玩家通过语音键盘，可以选择和自己所在位置的同层楼，上层楼，或下层楼的玩家进行语音交互。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "65280724-05e7-41f7-b99e-e0934761a863",
+      "type": "paragraph",
+      "color": "default",
+      "richText": []
+    },
+    {
+      "id": "c29ae12e-8068-4d10-99af-5588f57d74a9",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "2．3．用户界面",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "9fe1c13e-f28e-4aa4-8d23-def444b00267",
+      "type": "paragraph",
+      "color": "default",
+      "richText": []
+    },
+    {
+      "id": "27ba1e15-5cb8-48fc-b447-b6cced208d21",
+      "type": "paragraph",
+      "color": "default",
+      "richText": []
+    },
+    {
+      "id": "4b1c4424-ab32-4f11-91e8-cbe9098670a6",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "2．4．玩家交互",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "cdc158b6-f30b-49ac-8fea-ba874a60a259",
+      "type": "paragraph",
+      "color": "default",
+      "richText": []
+    },
+    {
+      "id": "544a4c4a-5271-4f27-ad05-5fbb01bd3132",
+      "type": "heading_1",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "3. 游戏元素",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "9690296a-210c-465c-8488-effff6b209e5",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "3．1．角色",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "062a8901-a2ba-4299-b261-5489fc0c1ff5",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "佛喵：玩家选择的游戏角色。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cc443bbd-9867-4054-904e-398ec628fc1d",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "3．2．",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "关卡",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "fdbbf2fe-461b-4264-899d-91ded5481f53",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "浮屠：游戏场景，从上往下分为7层，level 1 ~ Level 7。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d6344e34-1ab1-4a88-9bd8-16e36d3a5d4d",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "餐台：每天餐台会照楼层顺序由顶到底降临一次，餐台食物每天限量供应。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "71be95ef-80e5-435c-8fda-733c5798173f",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "3．3．",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "物品",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "10a74daa-050f-48f8-bf4e-6f8eb8ec9ac9",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "鱼干：餐台提供的食物。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c34dc4e0-2d3e-4f42-ad64-5e8b739a1bfe",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "粑粑：猫吃鱼干以后拉粑粑。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0da96a68-0dac-489f-9082-7dc37eca8914",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "尸体：猫咪死亡以后变成尸体，玩家进食尸体恢复生命属性。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "5af12fbd-b0f5-4b6b-ba5a-0f45e754fa7c",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "3．4．道具",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "e9d37b4c-84d0-400a-bebe-b3426108d7ea",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "游戏道具待填",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "7e2746ed-0459-4ec2-bb70-1c0f6f57eaba",
+      "type": "child_database",
+      "title": "Untitled"
+    },
+    {
+      "id": "85b25be5-3e71-473f-94b4-53e278e66ef1",
+      "type": "heading_1",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "4、游戏的故事背景",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "b5a29bad-142c-4dcc-9f0d-d4f83d226764",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "故事情节",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": true,
+      "children": [
+        {
+          "id": "15f7c09d-501c-4ce1-b495-ae5dc98135e8",
+          "type": "paragraph",
+          "color": "default",
+          "richText": [
+            {
+              "type": "text",
+              "plain_text": "一群学佛的猫咪踏上了佛缘之路，接受种种考验，只为了证悟佛法，帮助众生。\n佛喵在修行的旅途中，意外接受了七日生存考验，被关押在无间浮屠之中。无间浮屠总共有七层楼，每天餐台都会按照楼层依次下发食物和生存道具，由于资源的稀缺，佛喵们很容易饿死。为了生存下来，有些佛喵渐渐动摇，开始不择手段的抢夺食物，欺骗、背叛、血战轮番上演。\n面对无常的境遇，佛喵必须鼓起勇气，生存下来。为了守护自己的同伴，和深爱的佛法，佛喵要坚持正信，利用自己的慈悲与智慧，带领所有的同伴一起捱过七天，共同通过考验。",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            }
+          ]
+        },
+        {
+          "id": "ee9f2ae0-a07d-403f-a010-ed904bc662d9",
+          "type": "heading_2",
+          "color": "default",
+          "richText": [
+            {
+              "type": "text",
+              "plain_text": "关卡描述",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            }
+          ],
+          "isToggleable": false
+        },
+        {
+          "id": "39225853-6de7-4b6f-a4a7-17b3332491b3",
+          "type": "paragraph",
+          "color": "default",
+          "richText": [
+            {
+              "type": "text",
+              "plain_text": "无间浮屠，是七层垂直地牢，地牢中间悬空着一个餐台，定时下落到各个楼层分发食物。",
+              "href": null,
+              "annotations": {
+                "bold": false,
+                "italic": false,
+                "strikethrough": false,
+                "underline": false,
+                "code": false,
+                "color": "default"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "509361d6-8ce1-46ce-8544-78e15d0d441a",
+      "type": "heading_1",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "5、游戏流程",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "85064584-9981-4618-a288-147eadcc5385",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "5.1流程介绍",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "26f30c22-cd7d-44ee-9d7c-ead7311b2341",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "5.2流程图",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "7768f0fc-bd4a-4e06-a64a-e4b0eca788a2",
+      "type": "image",
+      "caption": [],
+      "media": {
+        "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/1b530595-7830-4cf7-9677-b857f4743850/6bc6b195-a216-4fe7-a029-c88f7aab14b5/%E9%A5%BF%E4%BA%86%E5%96%B5_%E6%B8%B8%E6%88%8F%E6%B5%81%E7%A8%8B_2.0.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB4663VQKP2YX%2F20261128%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261128T210056Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjECsaCXVzLXdlc3QtMiJHMEUCIFyZhAmJhWehHfNSayv4Hez469IyOHaPEa9oiXHa0fDvAiEAkWnmkNM6iQfH%2BMiz984%2BlGT4ZaI%2B%2F4oIIiHd5XpbCxsqiAQI9P%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw2Mzc0MjMxODM4MDUiDB8pWfPf4UvKmtXrGyrcA1mO299FUFlzYx9lUe%2B4You6VZTFBup20DAT2ZX%2BEEQ2zGGQfST%2F2nKz%2FryqM59I3RvAbfj94Q28cTAl5goJ7ki%2F%2FL9wCy%2F6b6FrKEZgYA8VMLvAIAKr1j4PK6PtUtgnQorHNctaZyV12%2Bs4qhBAvI%2BtdyBiTyiwjU1WuvAVgBAvhfdwN4jZKX4mo2d%2FyvPe5gYy1GPIdb0VSMhNPi2%2BS0CfHqq%2Bq5ocFV5h1ryCLW5MN2Pn8n6LpBk%2F8uG8VM7mFBXeseJiFRc70QSJEu5pH7S4ebYznLrEA3yNGAGK2BGl1DDpWmVl8WVHDiIenY2bf1XVXXhSa4vphYO7kwbmOum64LXh7h8Pr%2BakhiFOBap94zfLxeVqQNEJZ2ZuD%2BMLwbicGYRZCDPJMPPx%2F6K7St3K1TsnP%2FXgIYJMOnggcha7psRqFU1DIJsznkM%2FyV32nxJwnOn9Axepb87o2jOvIukq3XLACgDmdSrCIzVw8Pb%2Fv6Kl%2BqZdhFWagwRhFYg%2BEw%2FsEz9O%2F%2FWykFLZekUz82dYBqlPafFhYar89DbG6p8CCrsKyu%2FA1PtXIoT9mQcfx9i%2F5wCBhWqaAQYX9hMcY2b%2BnTqZk77nBaJKjub6K2hz8AOwPBQN6cqz3RrrMK7JrNgGOqUBvosmhWJbr3se7QYVMVxj1YC1naBu5nXn6ATfW0v%2B9hER4d07uV%2BBukPCuVr%2B%2BzWjpiP1WhqoN6tR076qpmkGSzo9GPk3c%2FyNdwdITQ4LT7aQ%2Bs%2Ffn0YjhQjIO6rBDHVNBnMQciHA%2FMTxivL0bjbb45GACDSJuU%2FVog23n6JZCE1PwegoZZmnE52YrD2C%2FWLyifGrCyLFTBSwRlUXqBTCbmnWSDli&X-Amz-Signature=a98a1ae43d528d1c67eb85bc3b2b1bb580c8de75af9f7536fa529e734c1599e9&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+        "expiryTime": "2026-11-28T22:00:56.592Z",
+        "sourceType": "file",
+        "localPath": "/notion-assets/%E9%A5%A5%E9%A5%BF%E9%A4%90%E5%8F%B0%E6%B8%B8%E6%88%8F%E7%AD%96%E5%88%92%E6%96%87%E6%A1%A3/7768f0fcbd4a4e06a64ae4b0eca788a2.png"
+      }
+    },
+    {
+      "id": "851985cc-c06b-48ad-a52f-f9c3fff73fbf",
+      "type": "paragraph",
+      "color": "default",
+      "richText": []
+    },
+    {
+      "id": "25093688-da6d-4868-80ab-e8b1f14ade22",
+      "type": "heading_1",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "6、游戏系统",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "f43ae4c9-c4c4-4b4e-9b7b-1f95f9db2986",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "6.1系统与流程关系",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "5cd75883-6b6e-4833-b284-5deb0f0a67dd",
+      "type": "image",
+      "caption": [],
+      "media": {
+        "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/1b530595-7830-4cf7-9677-b857f4743850/f1e8c5d0-4cf1-49a0-8a99-2185096d9b92/%E9%A5%BF%E4%BA%86%E5%96%B5-%E6%B8%B8%E6%88%8F%E6%B5%81%E7%A8%8B%E4%B8%8E%E7%B3%BB%E7%BB%9F%281%29.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB4663VQKP2YX%2F20261128%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261128T210056Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjECsaCXVzLXdlc3QtMiJHMEUCIFyZhAmJhWehHfNSayv4Hez469IyOHaPEa9oiXHa0fDvAiEAkWnmkNM6iQfH%2BMiz984%2BlGT4ZaI%2B%2F4oIIiHd5XpbCxsqiAQI9P%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw2Mzc0MjMxODM4MDUiDB8pWfPf4UvKmtXrGyrcA1mO299FUFlzYx9lUe%2B4You6VZTFBup20DAT2ZX%2BEEQ2zGGQfST%2F2nKz%2FryqM59I3RvAbfj94Q28cTAl5goJ7ki%2F%2FL9wCy%2F6b6FrKEZgYA8VMLvAIAKr1j4PK6PtUtgnQorHNctaZyV12%2Bs4qhBAvI%2BtdyBiTyiwjU1WuvAVgBAvhfdwN4jZKX4mo2d%2FyvPe5gYy1GPIdb0VSMhNPi2%2BS0CfHqq%2Bq5ocFV5h1ryCLW5MN2Pn8n6LpBk%2F8uG8VM7mFBXeseJiFRc70QSJEu5pH7S4ebYznLrEA3yNGAGK2BGl1DDpWmVl8WVHDiIenY2bf1XVXXhSa4vphYO7kwbmOum64LXh7h8Pr%2BakhiFOBap94zfLxeVqQNEJZ2ZuD%2BMLwbicGYRZCDPJMPPx%2F6K7St3K1TsnP%2FXgIYJMOnggcha7psRqFU1DIJsznkM%2FyV32nxJwnOn9Axepb87o2jOvIukq3XLACgDmdSrCIzVw8Pb%2Fv6Kl%2BqZdhFWagwRhFYg%2BEw%2FsEz9O%2F%2FWykFLZekUz82dYBqlPafFhYar89DbG6p8CCrsKyu%2FA1PtXIoT9mQcfx9i%2F5wCBhWqaAQYX9hMcY2b%2BnTqZk77nBaJKjub6K2hz8AOwPBQN6cqz3RrrMK7JrNgGOqUBvosmhWJbr3se7QYVMVxj1YC1naBu5nXn6ATfW0v%2B9hER4d07uV%2BBukPCuVr%2B%2BzWjpiP1WhqoN6tR076qpmkGSzo9GPk3c%2FyNdwdITQ4LT7aQ%2Bs%2Ffn0YjhQjIO6rBDHVNBnMQciHA%2FMTxivL0bjbb45GACDSJuU%2FVog23n6JZCE1PwegoZZmnE52YrD2C%2FWLyifGrCyLFTBSwRlUXqBTCbmnWSDli&X-Amz-Signature=3d48baf49c46c01c446af3a1b9c85f67614238df2e961a938b768313e61e971c&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+        "expiryTime": "2026-11-28T22:00:56.592Z",
+        "sourceType": "file",
+        "localPath": "/notion-assets/%E9%A5%A5%E9%A5%BF%E9%A4%90%E5%8F%B0%E6%B8%B8%E6%88%8F%E7%AD%96%E5%88%92%E6%96%87%E6%A1%A3/5cd758836b6e4833b2845deb0f0a67dd.png"
+      }
+    },
+    {
+      "id": "349c472c-ea5b-426e-a8e1-081c85359419",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "6.2游戏机制",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "9c0f75c0-72f9-4e68-bc8a-e53a25c38c0f",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "回合机制",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "47a2160a-b44b-4bc6-a044-4402a4014e48",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "回合数：一局游戏一共七个回合\n时间：一个回合代表一天。游戏内七个回合，代表七日。餐台电梯在每层楼逗留30秒，到最底第七层逗留结束时完成一个回合，即1游戏天。每回合游戏时间（3s+15s)X7=231s\n回合形式：游戏开始，餐桌下落到每一楼层，餐桌下落到最后一层且所有人分配食物完毕，该回合结束。\n回合结束：玩家重新参与楼层随机调换，分配到新楼层。\n*玩家每个游戏天随机调换监狱楼层。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "69bd6dd1-e776-4e4a-9f9a-00d069d89eb7",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "楼层分配机制",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "eaae0de4-118a-462e-a6c4-46d83fa4e183",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "监狱楼层：共有七层\n楼层等级：从上到下分为 level 1 ~ Level 7 7\n关卡设置在佛寺内的地下垂直牢狱，共7层，每层2个玩家。\n系统将玩家随机分配在各个楼层。\n分配次数：\n玩家进入游戏后，随机分配楼层\n每回合结束后，系统重新随机分配楼层。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "25f23691-612c-4e77-92c0-68060ec6ac38",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "餐桌分食机制",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "246c1c6c-40f8-48dc-9c13-a219f7c4010e",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "餐台分配：每天餐台会照楼层顺序由顶到底降临一次，餐台食物每天限量供应。（餐台开启的触发条件、限量份额是设么）\n餐台时间：餐台电梯在每层停留时间30s，餐台停泊到位才能开始进食，停泊前有3秒倒数时间。\n餐台规则：\n玩家可以拿走餐台上的食物。\n玩家可通过电梯通往下层楼层监房，但不能通过电梯到达上层楼层。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "6f79f29f-b0cb-4344-a7ca-5af0ff7275fc",
+      "type": "paragraph",
+      "color": "default",
+      "richText": []
+    },
+    {
+      "id": "3e1cf879-c2c8-422c-bcb6-1dfd0af36fcd",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "6.3游戏系统",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "f90a102c-4a57-4710-9be3-04b59cfd7721",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "角色系统",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "b9e6539f-7cd6-461a-8ac5-8009920a6856",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "角色介绍",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "13f10df6-fa16-49b0-b75c-49f19a9907db",
+      "type": "child_database",
+      "title": "Untitled"
+    },
+    {
+      "id": "1aecd7c7-abe0-4ee6-8314-e01dbd1e3f0a",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "角色属性",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bd213660-2291-4814-b26f-4e53f049a7b9",
+      "type": "child_database",
+      "title": "Untitled"
+    },
+    {
+      "id": "6fb98d98-09c1-4dde-8ba8-55f208f76e04",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "角色技能",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c2bdad0d-f9ff-4df7-9300-cf9f2508c23e",
+      "type": "paragraph",
+      "color": "default",
+      "richText": []
+    },
+    {
+      "id": "54ee9049-addc-4283-893b-5e1f23c101ea",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "（孙）",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "44de03f9-b99d-4bc1-9258-6dd60a5a89a2",
+      "type": "paragraph",
+      "color": "default",
+      "richText": []
+    },
+    {
+      "id": "1e0c2fa0-3c21-4ad0-bf29-d94a44bbec67",
+      "type": "table",
+      "tableWidth": 9,
+      "hasColumnHeader": false,
+      "hasRowHeader": false,
+      "children": [
+        {
+          "id": "014c8a11-28a8-4dd1-8bc6-dd3a5f2385f3",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "职业",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "技能",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "技能cd",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "生命值上限",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "攻击频次",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "攻击力上限",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "攻击距离",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "冥想回复",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "移速",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "e25c52ab-0fd5-498c-aa54-88e91db27586",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "医生喵（远程）",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "可以为当前楼层所有单位回复50的生命值，净化San值",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "30s",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "1500",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "1.5s/1次",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "10",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "12码",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [],
+            [
+              {
+                "type": "text",
+                "plain_text": "5",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "574a0825-e7c5-4c13-ae6a-bd0b9366d9be",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "黑客喵（远程）",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "发动技能后可使得同层玩家键位错乱，持续15s",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "30s",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "750",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "1.5s/1次",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "10",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "12码",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [],
+            [
+              {
+                "type": "text",
+                "plain_text": "5",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "b9d00cba-01ef-49a8-9584-436f57b0b199",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "屠夫喵（近战）",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "杀死一名玩家后可在10秒内持续回复50点生命值",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "-",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "1000",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "1s/一次",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "30",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "1-3码",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [],
+            [
+              {
+                "type": "text",
+                "plain_text": "8",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "90a96392-fbe0-402d-9f71-d08f81f94ab1",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "网红喵（嘴炮）",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "语音全楼层能收到",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "30s",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "500",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "1s/一次",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "25",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "1-3码",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [],
+            [
+              {
+                "type": "text",
+                "plain_text": "8",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "d281f36a-985f-4911-bfcd-8b54a6e30855",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "武僧喵（近战）",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "发动技能后无敌5s，但此期间内无法移动或攻击",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "30s",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "1000",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "1s/一次",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "25",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "1-3码",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [],
+            [
+              {
+                "type": "text",
+                "plain_text": "8",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "07bf8116-0b57-4256-8727-b42bffa35c25",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "侠盗喵（近战）",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "发动技能后隐身，持续15s，如攻击后现形",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "30s",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "500",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "0.5s/一次",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "10",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "1-3码",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [],
+            [
+              {
+                "type": "text",
+                "plain_text": "10",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "fdfa344b-602d-4a97-b945-984afb23f974",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "毒师喵（远程）",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "每轮可在餐台食物中下毒，下毒后下一位用餐者的攻击力及移动速度下降40%",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "-",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "750",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "1.5s/1次",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "10",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "12码",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [],
+            [
+              {
+                "type": "text",
+                "plain_text": "5",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "652874de-1be1-472e-8b9c-4349958f2c66",
+      "type": "paragraph",
+      "color": "default",
+      "richText": []
+    },
+    {
+      "id": "71e11185-cbf1-4b09-80d7-2df22e56719c",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "攻击力受血量&饱食度影响",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "918fb47a-c5bf-4e0c-8a5b-d33812adc4c0",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "当前攻击力/攻击力上限=50%*（当前生命值/生命值上限）+50%*（当前饱食度/饱食度上限）",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a1c6f847-c3e6-44c3-91bd-6ab8e011727b",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "电梯从一楼逐步下降，每层楼停靠30s，每回合游戏时长为7*30=210s，玩家靠近餐台出现进食选项，点击进食后每2秒回复10%饱食度",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "6ed61646-6c08-4492-9d34-73e9621e4e3c",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "玩家进餐状态可被同层玩家打断，且进食状态下收到的伤害翻倍",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c80ca2b2-5d91-473d-9b05-0782f2d3e2d8",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "玩家可由高楼层伴随电梯进入低楼层，但低楼层玩家无法进入高楼层",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "9400cc7e-351c-4a5c-8dff-5abf3169fdaa",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "每回合由系统随机分配所有玩家楼层（有可能分配多位玩家至同一楼层，出现空楼层）",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0f71a906-848b-46c9-948d-9c3010625166",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "玩家在使用技能前，不向其他玩家展示形象",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "3cc079cc-d18b-42ab-8d05-38e7289cb6be",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "每回合结束后玩家消耗饱食度25，饱食度在50以下后，每十秒扣除10点生命值，饱食度降为0时，每十秒扣除20点生命值",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "6fa42250-b1a5-446b-85f3-0336802268b4",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "玩家生命扣为0时，则自动结算，按照存活顺序结算排名",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d536eb0e-6422-45ca-8fa9-47e5391a799b",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "物资系统",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "bd2043a1-cca8-422d-999d-7e6346bf2a6b",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "系统介绍：游戏内的物品资源系统",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0d69d56f-bd51-4d1b-8c00-8f62da400540",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "物资内容：",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f3081034-f917-46ba-b827-7144acdac8ed",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "物资有三种类型：食物、粑粑、尸体。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "7242a1cd-cceb-4c1a-a0d8-d3136c5ba2df",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "食物：",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b0b2cc58-c257-4a55-9a29-14d379eaeb63",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "介绍：餐桌送下来的食物。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "172ad27f-2983-4a48-9e81-c8bd998c91cc",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "功效：恢复生命属性。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f78fa42e-b8da-438a-a855-bf7ebdfd8349",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "份额：（多少份？固定还是随机？）",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "92bce371-7981-4b9f-838f-0a48cc07aa7e",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "获取：从餐桌上拿粮食。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "1c0dd857-28a0-457b-a42e-72b05a743b70",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "玩家分配：玩家选择吃或者不吃，以及吃多少。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "2d22e5af-d90e-4e5a-b3d6-ccd849cf1e80",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "粑粑：",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "1a94d1ec-5df2-4bcb-8ea2-909a308ed394",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "介绍：玩家进食食物后，会将进食食物排泄成粑粑，吃多少拉多少。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "58b29130-96ae-45bf-86ed-d3751f3ca233",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "功效：是否等值于食物（？）",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0d6e906f-b596-4fc3-a7e7-aff1acd165cf",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "份额：取决于食物。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "3123a99f-654d-4ecf-8ee4-caa9b38fbb50",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "获取：从餐桌上拿粑粑。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f01672b5-c1ef-414f-8fd8-e7a6d122db3b",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "玩家分配：玩家选择吃或不吃，吃多少。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "136f3e26-6747-4def-8da8-fa6d436da546",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "玩家体验：侮辱其他玩家。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "1475cc65-eb23-45de-a0f3-dc118cc64e70",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "尸体：",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "3d650dc6-2faf-4a1e-a80d-0658a49c4f84",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "介绍：死去猫咪的尸体。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "6f8017d3-6de6-4b00-b03b-d340a88e2878",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "功效：大幅恢复玩家的生命属性，延长玩家的生存时间。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "6ab8fa96-1fc4-4e65-87db-b40dcbe4fbde",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "份额：少于玩家总人数",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d1d4b83c-9337-4f17-8a54-ed0db10a5ff8",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "获取：捡尸体。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "9a0ba453-d872-4eb0-a37e-15c12aa20bb9",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "份额：玩家总人数",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "98eca68b-6533-4b2f-822b-5cd92505295f",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "功效：>>>粮食=粑粑",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c1e3293e-ebc7-4d5e-baa9-317a3af8b17e",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "行动系统",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "3920cf10-1484-4390-a84d-3c1a25957a2a",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "系统介绍",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "92c377ef-7ae9-442c-9408-5f0a07166eaf",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "玩家可以通过操作虚拟键进行行动博弈。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c13c42e9-b355-47dd-9ae5-b67ed98c1da0",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "玩家行动",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "68f7e6ee-4181-4c4c-be38-e2f5521c9054",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "进食",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4b0648a8-da3b-437c-8f65-073f98bcdd4d",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "触发：",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "3ddadaa7-9b1d-4922-b8dc-a1ba26042aa8",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "进入相关区域可以操作进食键进食。玩家行进至餐台区域、尸体周围可即可进食技能。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "875f1223-2fcb-403d-b949-bae8874defd1",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "功能：",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "27f93e35-3ed4-4b5d-8144-dcc139236fff",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "进食会回复饥饿值。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "589b20e8-415e-4f5a-bf9b-0ff2a16ec528",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "饥饿值满后继续进食会自动拉粑粑，粑粑亦可进食补充一定饥饿值，但会降低理智值。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f1960ab2-9653-43f3-8dc6-48b243140947",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "进食时受到攻击会被进食状态会被打断。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "98b10407-e52d-41ec-8407-bd8492d0a103",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "冥想",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "7b1e90f8-9aaa-4356-a8fa-80d04b7dd8bd",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "触发：操作冥想键可以进行冥想。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "13cd7411-f949-462a-b4cd-cd07b80db99f",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "功能：",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0b7fe62b-86d3-415b-97d1-f87f090a7a3c",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "在监房内可以冥想，冥想时可以停止饥饿值减低，以及回复理智值。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "07a86e3b-281a-4cfb-a6c6-2b87e9291c85",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "冥想时遭受攻击生命值会马上丢失50%，并从冥想状态立即回复到行动状态。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "520b8e9d-1a63-4651-9387-69b7f854f380",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "自主从冥想状态切换回到自由状态需要读条3s。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "6a0ec3e5-7522-4f2e-afb9-c7352e1b92de",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "通过冥想恢复满理智值后，并继续冥想20秒后将会获得30秒金身效果并有击退敌人1个单位距离效果，但不能对敌人造成伤害。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "80557337-da5a-4ed1-950b-e4e08ef6c20b",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "战斗",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "54a9f104-7d78-4b61-beb9-0cc5bc21896b",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "触发：操作",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "虚拟键",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": true,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "可进行战斗。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "be4a6a03-bf5f-4994-a324-43e993a41496",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "功能：",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "15153d9e-e229-4233-a235-bb6a09e40c7f",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": ":战斗动作",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "de33c162-6ee7-4b5e-9aec-cf916a16d576",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "攻击",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "be73ac8b-6cc0-4fb6-94fa-c29939b83034",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "伤害",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "30d714c0-0176-49f8-b2c4-2170748f1c48",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "防御",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "2fcb8673-b259-43e1-a857-d1cbb4385ede",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "治疗",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f5a75e07-9177-4620-bd68-324bc3a313c8",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "死亡",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "6b21bb7e-d230-4389-8716-f75b5fe50fd7",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "战斗数值",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "527edac9-6379-4738-bfd6-d4342de14553",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "道具系统",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "1424a34f-50f4-47b2-aacb-93110a5d0220",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "获得：餐台下降的时候，餐台中会限额供应特殊道具。玩家可在餐台上获取道具。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d7355fc2-38e3-4bf4-b335-4dda9f2b72a9",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "道具种类及其功能：",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "838ed8eb-404c-4b2e-8a34-f91e29fc8082",
+      "type": "child_database",
+      "title": "Untitled"
+    },
+    {
+      "id": "6ede2d12-d2f6-4b2a-b14d-5d630e00eec3",
+      "type": "paragraph",
+      "color": "default",
+      "richText": []
+    },
+    {
+      "id": "2319e3b5-3b78-4f36-83ae-4dbb492b4cbf",
+      "type": "paragraph",
+      "color": "default",
+      "richText": []
+    },
+    {
+      "id": "ba2aac92-c8b0-49a0-9506-eb1d1e31ed30",
+      "type": "paragraph",
+      "color": "default",
+      "richText": []
+    },
+    {
+      "id": "551d02c4-42db-4313-9a8c-62f9e72942ff",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "游戏判定系统",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "613f7fa7-afde-4ac8-ab65-ced85a46c45b",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "游戏结束条件",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "805c0042-851b-4d19-93d3-f3ab08d1ac34",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "条件1：七个回合内游戏只剩下一个人游戏结束。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "50713891-4eb3-4c20-ba23-4c63419f6872",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "条件2：七个回合结束，游戏结束。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a65537f8-d2aa-4e43-a336-15d577a97cf3",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "游戏胜利条件",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0fdf873b-274c-4c8f-94a3-01334e4669de",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "七个回合内，全员存活。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "131176dd-3d9b-4dac-945f-e491d7a3afb1",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "游戏结局判定",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "e3c6ea9f-798b-4186-b475-dab520f97bf0",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "成功结局一：大成功",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "427f7e6f-1103-4a5d-a6df-5117e641fd8c",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "七个猫全员活过七个回合，考验成功。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "707900f7-4bc8-47a5-ae4d-1b2dfa3e9bef",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "失败结局一：失败",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "efe2e14d-68d8-4574-a119-a0c5268289d7",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "不足七个猫活过七个回合，考验失败。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "92b6943f-075d-43b1-9ecd-e99d679e61e7",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "失败结局二：大失败",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cb8490f6-e099-4a76-b9e7-2455937cc543",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "七个回合，游戏提前结束，考验失败。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "7c984468-6e03-4343-a6e8-3908b983a5b5",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "游戏排行榜",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "8e3a8760-7739-46a4-abcd-6f419114ed82",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "系统介绍：系统计算玩家排名，展示排位",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "18d8846b-08c2-4087-9bcf-ed145fd7296e",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "计算方式：",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "22ac94d0-d9f7-4664-a7a4-1d0fc1c4cdc4",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "规则1：.活着的猫整体排位高于死去的猫",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "5881f427-409f-47dc-a710-85a3cff2acd1",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "规则2：活着的猫：按存活猫咪的剩余血量进行计算，血越多排名越前",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "827b3056-a8f7-4785-8c8e-6b2480fa91d4",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "规则3：死去的猫：按照死亡顺序进行计算，越往死亡排名越前",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b0dbc091-6e85-4bf3-85ea-40b577c70503",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "游戏奖励系统",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "7c7be0ea-141d-4a07-948d-1f2d0bc96dc3",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "系统介绍：游戏对玩家游戏的奖励反馈系统",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "de6f779a-1e03-403d-a29e-fad1daf8b350",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "奖励内容：个人奖励和团队奖励",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "6cd91e3b-782d-4584-bd01-ae4a01fb1f7a",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "6.4游戏数值",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "064cfac0-b3a1-4df0-8089-f12f361cdf3d",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "回合数值",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "38874de4-5448-4280-bd8d-d63a649ae121",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "回合数：玩家在游戏内的生存天数",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f5dad59a-c992-480a-bdbe-f2b1657c2c28",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "计时：回合内计时，涉及餐台开始下落的时间，餐台的下落速度，在每层楼停留的时间",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "299b3879-5765-431f-b02d-34987a1a41ab",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "玩家数值",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "722113e6-271e-41ca-82f2-be4f18d4b57c",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "角色数值",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "31a6d016-5ea3-4126-afa3-924ba7b4d4a8",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "角色数量：实时记录当前存活的玩家数",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f7259673-97d9-4afa-ab69-c64070930c7a",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "角色属性数值",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "23a993b7-443d-417b-8492-9b6ac569d4d9",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "生命值Health",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a1aa9a1b-c1a2-4052-b45c-a7a234a5b966",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Health=0时，游戏挑战失败。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4dd43aef-c578-4074-a8d1-13070d7d85a8",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "遭遇其他玩家攻击伤害将会直接导致HP减少",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "462b7c7f-3ce2-42c2-a1ea-cd1c9f231a08",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "活力值Movbility",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0fc204c8-6229-4659-b5be-06dd64522483",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "活力值影响角色行走及攻击速度",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "8ff63c34-ee00-49c3-9ed9-64968494277c",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "玩家受到攻击伤害暴击时，或饥饿值<20%时，活力值亦大幅降低",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "7b6b07ff-518a-4057-9cf3-d54c7517d872",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "饥饿值Hunger",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "7c8bf5f4-26e7-4403-9bf1-3632978825b9",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Hunger=0时，游戏挑战失败。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "9106890c-d5d5-49a2-a940-43c36c7663bc",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Hun值单位时间内线性减少，饥饿值可通过餐台食物补充或通过其他玩家尸体补充",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "abd6ee67-56a4-43e0-ba16-50c94b89717d",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "理智值Sanity",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d9ca2f9f-ede0-41c9-961e-4ba4ee6146f7",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "San=0时，会陷入疯狂状态，对同一楼层所有角色发起暴走无差别攻击，掠夺所有资源。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "994a4f51-e4a7-4edc-a143-ec12e73d5bfb",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "San值单位时间内线性微量减少，在遭受攻击和饥饿值<10%时，显著减少",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "84d289ec-c469-468e-9b32-5aac74c1fb93",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "疯狂状态下，角色不受玩家控制，但会叠加buff，活力值上升30%",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "1ab98ef2-1f2a-49ed-899e-8fd254e4c375",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "AI自动控制的行动逻辑次序为：攻击距离最近角色》进食死亡角色尸体》进食食物",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ea939383-1682-4b38-b72b-345b84a82442",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "角色行动数值",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "8c8549c0-9f31-4610-8696-26b1791547ef",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "关于行动、冥想、进食的数值。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "894ae55c-03ac-48d6-aeb2-c6cdc9b34c78",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "战斗数值",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "813f6869-d494-4ea8-9b04-17b9de85c613",
+      "type": "paragraph",
+      "color": "default",
+      "richText": []
+    },
+    {
+      "id": "5ab01bf9-33f6-43e8-87a4-d0f10f0b346c",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "游戏结算数值",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "1301d2d1-f2f5-4ae1-9033-56dd7929fdcc",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "游戏结局结算",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4ce95868-e138-498d-ba08-e37fefa942b3",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "根据游戏生存人数，判定游戏结局",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "aee0e7bd-a19d-4747-87e9-a539c85c7110",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "计算方式：",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "500a9f17-7ff6-4eaa-9192-afd0458ed03f",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "成功结局一：大成功",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "e3e63f0f-2190-4b81-8f47-5c84dae46b3c",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "七个猫全员活过七个回合，考验成功。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f3e8e175-e63b-4a53-a14c-09bbe3f3ab12",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "失败结局一：失败",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fd667966-822b-4ef2-9300-6c3c767fc799",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "不足七个猫活过七个回合，考验失败。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fc5563b7-0c7a-4614-ab3f-09ebe53921e8",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "失败结局二：大失败",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f8bf94be-a98f-4188-bb4e-8025b7175ec1",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "七个回合，游戏提前结束，考验失败。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "902b60d2-fb52-46f3-8d74-87ff8cdc262a",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "系统介绍：系统计算玩家排名，展示排位。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "6619db6b-a40a-4f13-8a64-7d5292aa7c26",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "游戏排名结算",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fc0f9956-1681-4f97-a7c4-8ae895c2a507",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "根据游戏结局，系统计算玩家的排名。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "13035383-829e-462c-b85d-a04a2b0cfff3",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "计算方式：",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b15d9a7a-6e27-461b-abc2-effc4da03e41",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "规则1：.活着的猫整体排位高于死去的猫。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "00df74d9-2d86-4496-a8fd-57f5ef15f408",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "规则2：活着的猫：按存活猫咪的剩余血量进行计算，血越多排名越前。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4d7545d7-103f-4c15-921f-7620318217be",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "规则3：死去的猫：按照死亡顺序进行计算，越往死亡排名越前。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "1176825a-2689-416a-86ec-822f1a680cf7",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "游戏奖励数值",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b091d781-5b8e-4ff3-98f8-a91cb7705a73",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "结算游戏结果，对玩家进行奖励。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "9319dbcf-1005-420b-92d8-3caace2769b0",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "计算方式：",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "933ff800-8554-4cc1-a9be-01982d9d725b",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "个人奖励：",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cb0abf0e-2af6-4ea7-b830-cf0c5d64f090",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "团队奖励：",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "9c0782ea-6861-47d4-b8a1-680dfc193911",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "物资数值",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "2eaa3a1f-dc5f-4f72-87ee-90e7d049168e",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "物质总量：",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c948b6e0-4c3d-4cee-ac16-f5a1982c3fe9",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "物质转化：",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b1e8edea-460a-434f-8d22-5025e120e812",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "粮食与粑粑怎么转化，猫咪尸体与粮食怎么转化。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b422c414-5fc9-417a-8612-5677799dfce0",
+      "type": "heading_1",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "7、技术应用分析",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "cf9cfca5-413d-4712-9400-27bde0d6048b",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "7．1．图像技术应用",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "63e2806e-3d72-4c39-a25e-51af4580b25e",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "7．2．网络技术应用",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "8dac4aa5-03d6-4b65-9ef1-7abad3f39013",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "7．3．其他技术特点",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    }
+  ],
+  "outboundPageIds": []
+}

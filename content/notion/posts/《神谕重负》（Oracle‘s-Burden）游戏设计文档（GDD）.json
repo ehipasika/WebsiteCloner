@@ -1,0 +1,5631 @@
+{
+  "meta": {
+    "slug": "《神谕重负》（Oracle‘s-Burden）游戏设计文档（GDD）",
+    "title": "《神谕重负》（Oracle‘s Burden）游戏设计文档（GDD）",
+    "date": "2025-07-28",
+    "updated": "2026-11-28",
+    "category": "游戏策划",
+    "tags": [
+      "机制设计",
+      "世界观"
+    ],
+    "summary": "一、游戏概述 游戏名称：神谕重负 / Oracle’s Burden 游戏类型：科幻题材 · 卡牌驱动 · 生存叙事策略游戏（Roguelite 叙事策略 RPG） 目标平台：PC / Steam 核心玩法一句话：你被迫执行“神明”的荒唐指令——每 7 天折一张神谕卡，否则迎来真…",
+    "readingTime": 16,
+    "cover": "https://app.notion.com/images/page-cover/nationalMuseumOfAsianArt_sparrowsFeedingTheirYoung.jpg",
+    "notionPageId": "23ed82e7-4ed2-80b5-a077-d792b66458a9",
+    "notionUrl": "https://app.notion.com/p/Oracle-s-Burden-GDD-23ed82e74ed280b5a077d792b66458a9",
+    "relativePath": "notion:23ed82e7-4ed2-80b5-a077-d792b66458a9"
+  },
+  "blocks": [
+    {
+      "id": "352d82e7-4ed2-8061-8cf7-d4afc872ee9c",
+      "type": "heading_1",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "一、游戏概述",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "352d82e7-4ed2-802c-8f31-cfd061bb0e4f",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "游戏名称",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：神谕重负 / Oracle’s Burden",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-807b-b135-e86b0bd9edd9",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "游戏类型",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：科幻题材 · 卡牌驱动 · 生存叙事策略游戏（Roguelite 叙事策略 RPG）",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-8053-a8cd-c3b41eb1bf9c",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "目标平台",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：PC / Steam",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-8079-a134-c47c2db995a8",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "核心玩法一句话",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：你被迫执行“神明”的荒唐指令——每 7 天折一张神谕卡，否则迎来真正死亡。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-80a5-906f-e71811b9c40b",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "目标受众",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：偏好深度叙事、道德困境、资源管理与多周目重玩的策略叙事游戏玩家；科幻文学爱好者。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-8058-abf7-cae5e19a6b23",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "游戏标语",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：当科技成了神性，服从还是反抗？每一次抉择，都在重新定义“人”。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-80b8-a382-f80940ecde06",
+      "type": "heading_1",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "二、世界观与背景设定",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "352d82e7-4ed2-805e-b00d-cd03498ab137",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "2.1 核心设定",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "352d82e7-4ed2-80d6-a2c2-c1795dde636f",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "无数年后，人类的母星地球已成湮灭的记忆。一小撮人类殖民者——“原祖”——乘坐星舰抵达一颗距离地球无数光年外的蛮荒星球。他们击败了当地纯能态的原生智慧生命“罗刹”，在这片陌生土地上繁衍生息。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-8096-9e8e-dea85083e374",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "然而这并不是一个开疆拓土的故事。掌握着超高科技的原祖们，拥有将意识传输进入另一具躯壳的技术——一次次传输令他们永世长存。面对这个荒蛮世界，原祖们觉得自己无所不能，等同于天神。于是，技术不再是技术，而是“神性”。意识传输不再是技术操作，而是一次次“转世轮回”。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "8a93affe-7748-4e6d-a80b-2aa349549b3a",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "原祖们借用远古地球的印度教神话包装自己，分封神位——梵天、湿婆、毗湿奴、阎摩、迦梨、夜之女神罗缇……各自掌控不同的技术领域，以“业报大师”手中的心理探针探查任何反叛念头，用种姓制度将凡人牢牢锁死在精神牢笼中。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-8087-be2c-d49dfdadf487",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "“真正的死亡”（即意识不再被允许转入新躯壳）作为最极端的惩罚，悬于每一个凡人头顶。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-80ae-95af-e0bc2ba470d3",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "ā核心技术设定——意识传输（轮回）",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：原祖掌握着唯一一套意识上传/下载系统。当一具躯体衰老或损毁，意识可转入新的克隆体或改造体。但这套技术被严格垄断：凡人只有在“效忠天庭、奉献自身”的前提下才能获得转世资格，而“业报”等级决定转世后身体的品质。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-80a7-a332-e3cfc0fc85cc",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "2.2 故事起点",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "352d82e7-4ed2-80ae-a5e6-c11f48d723b5",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "你是天庭的一名中层技术行政官（业报审查员），负责审查凡人的转世申请。在一次例行公务中，你发现了一位意识异常者——某个凡人身上竟然出现了疑似被删除的“第一原祖”的意识印记。你准备上报，却被卡莉女神截获。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "e9f84eeb-3d27-43e8-bda0-7b0a33f7b124",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "卡莉以她的方式，决定给你一次机会。她将一套“神谕卡”交到你手中——这是她设计的“游戏”。天庭默许了这场游戏的进行。于是，你的游戏属性被全面修改。自此，你必须服从天庭游戏规则：抽出它，折断它；拒斥它，面对它。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-808b-a3dd-e0dc1d0a82e6",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "失败，意味着你被天庭处以“真正的死亡”——即永生系统上的全面下线。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-802d-afdf-e3793e6b89aa",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "你的身份卡从一个普通的业报技术员，被卡莉女神强制修改为了“游戏的角色”。你可以选择成为天庭的忠实执行者，也可以暗中积蓄力量，成为下一个“萨姆”——那个在神话中被铭记为“光明王”、敢于以佛陀之名与诸神对抗的叙事叛逆者。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-8057-a921-de76734c5f09",
+      "type": "heading_1",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "三、核心机制设计",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "352d82e7-4ed2-8031-a211-d5e33f608fff",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "3.1 神谕卡系统（核心玩法）",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "352d82e7-4ed2-8069-a0fa-ff76e848fc93",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "游戏的核心循环为：",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "抽卡 → 销卡 → 存活",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "。每折一张神谕卡，时间重置为 7 天。由卡莉女神的化身在每轮开始时派发下一张神谕卡。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-805e-86ae-e55a08da4e47",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "3.1.1 卡牌类型（四类）",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "86c42883-6649-4003-b9b6-f26bc5d0e2df",
+      "type": "table",
+      "tableWidth": 4,
+      "hasColumnHeader": true,
+      "hasRowHeader": false,
+      "children": [
+        {
+          "id": "76d44d73-f308-48ed-b6c5-88f1349bb349",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "卡牌类型",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "天庭解读",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "游戏内要求",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "对应科技/异能领域",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "e0f27048-89ec-49ad-8fc2-5b1ec109bc6c",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "裁决卡",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "抹杀不应存在的意识",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "你必须用技术或武力终结一个目标的存在",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "涉及阎摩（死亡/武器）技术",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "b7b263cd-551e-407f-9f84-189bc0d618d6",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "转世卡",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "展示神权的延续性",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "你必须在一个新的“化身”中体验存在形态",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "涉及意识传输/生物改造技术",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "ca5772d7-259c-4148-a390-ccf38a541fb2",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "神谕卡",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "展示神迹、耗费神力",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "你必须在凡间挥霍神力以彰显神威",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "涉及能量场操控/资源分配",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "8a78fcc7-6eda-4e20-9bec-a7c91948fd6d",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "征服卡",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "镇压异端、降伏蛮族",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "你必须深入危险区域或征服反抗势力",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "涉及罗刹/异端/蛮荒区域",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-80ff-99d5-d394f5c4562f",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "参考《苏丹的游戏》中同样存在的四类卡——杀戮卡、纵欲卡、奢靡卡、征服卡，分别对应不同的人性极限和游戏要求。本作将这些要求转化为科幻语境下的四种“神权行使方式”。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "338f1507-b864-4cd8-840e-cce3b3bffe4e",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "3.1.2 卡牌品质（四级）",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "8b67ae34-b53a-4f8d-b9b6-5288b3cdd381",
+      "type": "table",
+      "tableWidth": 4,
+      "hasColumnHeader": true,
+      "hasRowHeader": false,
+      "children": [
+        {
+          "id": "24682a7e-5254-4418-adba-6e3cd40b6e86",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "品质",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "天庭品级",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "说明",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "数量（基础）",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "8290d336-befe-4d41-9783-e25c029d740e",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "数据碎片",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "贱民级",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "最低品质，可执行最简单/低代价的目标",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "8 张",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "f7328881-62f8-4822-a2e9-7da7056f3e1c",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "青铜",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "吠舍/首陀罗级",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "中等品质",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "6 张",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "8c4db28c-d00a-4cf5-8741-ab7a6ec20373",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "白银",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "刹帝利级",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "高品质",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "6 张",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "8989bdf4-3020-47d0-9691-7f6532c54ab8",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "黄金",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "婆罗门级",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "最高品质，代价最大，但可解锁最高级剧情",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "8 张",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3cc4fa08-f3a7-4cce-81e7-66113f384ff2",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "每种类型包含四个品质等级。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "3ec3b002-08f2-42ec-8ca3-d5a9b4f7011c",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "品质向下兼容（如黄金裁决卡可以对黄金及以下品质的目标使用），但不可向上兼容。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-80d6-9f72-f37a33beefd1",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "基础套牌共计 ",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "28 张",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "，可通过命运商店扩展至 ",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "44 张",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-8083-8103-d2284955a81c",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "3.1.3 卡牌规则",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "352d82e7-4ed2-8011-af90-fc325c8d8b8a",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "时限",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：每张神谕卡自带 7 天强制时限（游戏内回合），超时未折卡 → 触发“头身分离术”——天庭对你执行真正的死亡，游戏失败。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-8052-965d-d3365fc3f694",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "强制完成",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：每张卡必须被执行。可以选择“如何”执行，但不可选择“不执行”。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-805d-8604-ef1c44c23724",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "失败惩罚",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：未折卡 / 主角死亡 / 关键资源耗尽而无法继续 → 天堂将你从系统中删除。周目结束，进入结算阶段。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-80cb-a050-ca4e2af7707d",
+      "type": "heading_1",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "四、资源与属性系统",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "352d82e7-4ed2-8061-9ddc-fe7f23517b36",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "4.1 核心属性",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "352d82e7-4ed2-805f-8364-c8aa792f8089",
+      "type": "code",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "业力（Karma）：你在天堂的声望和权限等级。影响上朝/转世审批/神祇对你的态度。\n觉悟（Enlightenment）：你对技术真相的理解程度。影响解锁隐藏剧情/技术装备/反叛路线。\n神性（Divinity）：你的身体与异能强化等级。影响战斗/异能检定的成功率。\n凡人移情（Empathy）：你与凡人之间的联系纽带。影响凡人阵营剧情/隐藏结局触发。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "caption": [],
+      "language": "plain text"
+    },
+    {
+      "id": "352d82e7-4ed2-8012-99a8-ee983b33b1e9",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "属性系统设计参考《苏丹的游戏》中对角色属性维度的拆分，但将道德维度从单一的“善恶”扩展为更复杂的四维结构，以适应科幻世界观中“神性”与“人性”之间的张力。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "e3616af6-9ee0-47da-a6e4-50548c1e8b23",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "4.2 核心资源",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "031a2a10-bf37-40dd-9024-747089f8e258",
+      "type": "table",
+      "tableWidth": 2,
+      "hasColumnHeader": true,
+      "hasRowHeader": false,
+      "children": [
+        {
+          "id": "d9cbb62f-04a1-489f-9504-3ce7ab197f4b",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "资源",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "说明",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "ba502b77-9861-45ff-a0be-4024a7d54c68",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "神力结晶（Power Crystals）",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "通用货币，可用于强化装备、贿赂天庭侍从、购买信息",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "521df1ae-8c5f-4c06-a08d-9cfe6cb23e56",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "转世次数（Reincarnations）",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "一次性的“复活”资源，耗尽后若死亡则真正终结",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "5366c488-6a7f-46d3-8bd5-334d49d9486f",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "追随者（Followers）",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "包括凡人盟友、背叛的天神、被降伏的罗刹能量体",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "7ac7f296-86dc-45e7-9301-7d71769e5c73",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "奇珍（Artifacts）",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "特殊装备/技术物品（如“湿婆的雷霆战车”设计图、“心理探针”干扰器等），每种提供独特的局内效果",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d7982038-a730-489c-bd57-123c51d1d955",
+      "type": "heading_1",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "五、关键系统详细设计",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "c9634e8d-2a59-49e9-a38e-dd049b963dd8",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "5.1 抽卡与销卡流程",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "405073f0-ea39-4738-a578-0082d180b58e",
+      "type": "code",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "游戏流程（单轮循环）：\n卡莉化身派发下一张神谕卡\n      ↓\n审视卡牌：类型 + 品质 + 时限\n      ↓\n“俺寻思”触发：拖拽卡牌至不同场景/NPC/任务入口 → 查看可选事件\n      ↓\n制定策略：消耗资源 → 分配追随者 → 提升属性 → 选择执行方案\n      ↓\n执行事件：骰子检定 → 能力判定 → 触发叙事段落\n      ↓\n销卡判定：\n  成功 → 时间重置为 7 天 → 进入下一轮抽卡\n  失败 → 重新尝试（消耗时间/资源）/ 超时 → 天庭处决",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "caption": [],
+      "language": "plain text"
+    },
+    {
+      "id": "352d82e7-4ed2-8089-8b20-fef1469f5ad6",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "每一张神谕卡都是推动剧情的主引擎：",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-808d-8083-f58f9636226d",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "裁决卡牵出压抑的受害者剧情线。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-80fb-b419-d2d7e4c95187",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "征服卡展开某位反叛天神的往事。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "9c988a0f-1bdd-4bc4-8b46-a8193f0286ce",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "神谕卡暴露出天庭资源分配的不公体系。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-8088-9c1c-e080bc20276e",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "转世卡可能唤醒你被删除的前世记忆——你曾是谁？你的身份是否本身就是被植入的？",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-802d-b70d-dcfb05384dc3",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "5.2 事件卡与随机遭遇",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "352d82e7-4ed2-802c-8f74-e38434c95ef1",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "除神谕卡外，游戏中还存在事件卡，通过探索/时间推进随机触发。事件卡影响角色属性、资源储备和声望，包括：",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f3ac3807-87ba-4bad-89ca-29e2f5aa1807",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "限时事件",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：如“罗刹能量泄漏”（可消耗征服卡前往处理，获得神力结晶）、“叛军袭击信号”（可消耗裁决卡镇压或消耗觉悟属性策反）",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-806d-beec-c9450be322d9",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "不限时事件",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：如“被删除记忆的科学家求助”、“业报大师的心理探针审查”、“某个凡人觉醒前世记忆”",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-808e-88b3-ce43bb6bd62d",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "事件的触发和解决方式受玩家当前属性值影响，不同的检定结果导向不同的叙事分支。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-80ad-84ab-f222e0c09bd5",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "5.3 角色与追随者系统",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "352d82e7-4ed2-8018-971c-d4729ce397a6",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "追随者是本作的关键机制——每条剧情线的核心盟友，也是战斗中执行神谕卡的消耗资源。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b476d31c-f20a-4bd6-82b5-c537e382163b",
+      "type": "code",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "追随者卡牌（示例）：\n┌────────────────────────────────┐\n│ 科学异常者·阿周那               │\n│ 品质：白银  阵营：凡人科学教派   │\n│ 能力：技术解析（执行神谕卡时可替代神力消耗） │\n│ 背景：曾在轮回中被删除前世记忆的物理学者，残存的公式在梦中浮现 │\n└────────────────────────────────┘",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "caption": [],
+      "language": "plain text"
+    },
+    {
+      "id": "1950d8a6-1522-4b47-9587-6e50dad46344",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "追随者可以通过：",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "770477fa-4e37-4560-8c93-2938139c802a",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "任务获取（如帮助科学家逃避业报审查）",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "582c1552-260a-4122-abef-0e690bf2623a",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "战斗征服（降伏罗刹能量体）",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c87e6a7f-70d1-4300-b976-ccec8864b641",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "剧情分支（说服某位天神倒戈，如原著中的阎摩）",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-80df-9ada-e76f63d0bd2e",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "部分追随者可能在剧情中背叛——当你的业力值因执行神谕卡而过高时，人类追随者会逐渐失去对你的信任。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-801e-8079-c04333b994ec",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "5.4 骰子检定与叙事结合",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "352d82e7-4ed2-8089-8e05-dfa668bd7e96",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "本作以 TRPG 为基底，用骰子检定作为叙事推进的关键手段。关键事件/战斗/说服均需通过属性检定：",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-807c-ac3d-c3762914b8c9",
+      "type": "code",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "骰子检定流程：\n触发事件/NPC交互 → 选择执行方案（不同方案对应不同属性检定）\n→ 掷骰判定（随机数 + 对应属性加成 vs 事件难度阈值）\n→ 成功/部分成功/失败 → 触发对应叙事段落（短篇小说级文案）",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "caption": [],
+      "language": "plain text"
+    },
+    {
+      "id": "15a24451-c564-46ff-899b-a3c873385d23",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "这一设计继承了《苏丹的游戏》的 TRPG 叙事传统。本作将这一传统延续并融入科幻语境：每一次骰子掷出不只是数值运算，而是一段新的叙事可能性的开启。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b6cd9ff0-a596-4c7a-90d0-522c785f25ec",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "5.5 多结局系统",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "6b0c907a-5fd5-43ef-bbf9-6af2ea31e43a",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "本作提供超过 ",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "50 种",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "深度结局。终盘阶段的 4–5 天倒计时中，游戏将通过高度文学性的文案渲染走向命运的焦虑感。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "72fea34c-5f63-452b-8df0-ad987c833a51",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "正教弑神",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：在天庭体系内颠覆梵天统治，取而代之，但延续技术垄断。你成为新神，秩序依旧。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c9469634-0672-458e-aff1-3034e8761b9a",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "密教灭世",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：摧毁意识传输系统，打破永生特权，但可能引发科技文明的全面崩溃。凡人获得了自由——和死亡。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-8084-8e65-ef0b5faaf447",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "逃亡路线",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：携带关键追随者和技术资料逃离天庭势力范围。你是不再属于任何阵营的流浪者。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-80d9-ab4f-dfc623f7296c",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "光明王降临",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：成为萨姆的继承者，将技术火种撒向凡间，开启全民启蒙时代。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-8005-90b1-fc63e03fd3fc",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "堕落成神",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：你彻底放弃了人性，成为天庭中最冷酷的技术官僚。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-80d4-a058-ca1620003fb4",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "罗刹联盟",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：与星球原生智慧生命罗刹建立同盟。他们是被原祖镇压百年的纯能态生命体。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-80f2-bff3-db352ac87152",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "每个结局类别下有大量差分分支，取决于玩家在游戏过程中积累的属性偏向、关键 NPC 存活状态、完成的支线剧情数量。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-803b-a92d-e1a6dd1e70bb",
+      "type": "heading_1",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "六、叙事设计架构",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "352d82e7-4ed2-80be-8ac7-dee78282d26e",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "6.1 “生物模型”叙事架构",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "352d82e7-4ed2-8039-954c-e368d4c8c9ea",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "本作采用与《苏丹的游戏》相同的叙事架构理念——“生物模型”：",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "9668867f-0c46-4c10-8279-bde7c6470c74",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "核心脊椎",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：游戏循环与天庭关系为主线，提供贯穿始终的生存压力和道德拷问。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "49cdaa7c-be32-4e09-9938-12bd344412d5",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "模块化肢体",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：各角色/支线/区域剧情相对独立，像“器官”一样各自生长。某条支线废弃不影响主体循环，但每条都与主线相连，共同丰富叙事。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d83fb005-b18c-4660-86c1-c556c7ace20f",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "骨肉相连",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：每一段剧情都与游戏机制深度结合。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "9370262a-c04a-4919-b5b1-51ab1c8eb9d5",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "文字肌理",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：短篇小说级的叙事文案，在关键检定节点不惜笔墨地注入情境叙事。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "1f6a8763-4a22-4761-88a7-050e8f751f9e",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "6.2 网状叙事结构",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "ab72a5bf-886a-40f8-b971-a999f853ae59",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "游戏叙事并非线性展开，而呈现为一张“多线交织、环环相扣的网”。一个看似独立的事件（例如在裁决卡压力下你选择处决或保护某个凡人）其后果可能在第 20 轮、甚至第 40 轮后才以意想不到的方式回响：",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "33f529ed-38e1-4983-ae08-de1f50dcf1b0",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "那个凡人的孩子长大后成为叛军领袖；",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4bc702df-ab49-479a-9b2b-a4e8f1f753e1",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "被你放过的科学家最终发明破解意识传输系统的关键设备；",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-80f7-bb59-ce0875a9660e",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "被你处决的“无害凡人”实际上是某位沉睡天神的人间化身。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-80b5-8258-fdaf2fa794dc",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "这不是简单的因果链，而是织网——每一根丝线的拨动都会让整张网微妙变形。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-8013-bde3-f99f975fa57d",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "6.3 主题内核",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "352d82e7-4ed2-800e-9e9c-ff96110c8e16",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "技术垄断与权力异化",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：当技术被少数人垄断且以宗教话语包装，“知识”本身就成了最危险的禁忌。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-80ba-a701-d124a2657b51",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "永生与人性",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：意识传输赋予天神们“永生”，但这种永生带来的是对凡人的彻底漠视。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-8032-9283-ce52ab052b17",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "服从与反抗的博弈",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：你在每一轮游戏中都面临“被迫作恶”或“坚守本心”的抉择。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-80b6-9ffa-c24bdda93cf0",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "身份与轮回",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：每次转世，你还是“你”吗？当意识可转移、记忆可被删除与改写，“自我”究竟是什么？",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-8050-a8fc-f928ad5146f9",
+      "type": "heading_1",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "七、角色设定",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "352d82e7-4ed2-8087-b9aa-f116580b5994",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "7.1 主要 NPC",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "a7914f7e-6ff4-438e-bf6f-e7e90f6f99d0",
+      "type": "table",
+      "tableWidth": 5,
+      "hasColumnHeader": true,
+      "hasRowHeader": false,
+      "children": [
+        {
+          "id": "c4fe2bcc-283d-4f54-bf83-c0c659d4c922",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "角色",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "神职",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "技术领域",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "立场",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "原型参考",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "82e731ed-30ab-4f51-be0f-57e1959a0a65",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "卡莉（Kali）",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "毁灭与重生女神",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "意识传输系统管理者",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "神秘旁观者/亦敌亦友",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "原著迦梨：黑暗而暴虐，徘徊于各方之间",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "0bdbb11e-a16b-4ada-ac64-bfba3caee827",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "梵天（Brahma）",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "创造之神/天庭之首",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "天庭最高权限持有者",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "主要对立面（体制化身）",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "原著梵天：享乐主义者，居住于尽善极乐城",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "9b90911c-6940-4f2d-a536-6711805764fa",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "阎摩（Yama）",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "死神",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "武器研发大师/死亡之眼",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "可倒戈的摇摆角色",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "原著阎摩：技术大师，制造雷霆战车，与卡莉关系复杂",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "150b8e37-e21b-4172-adc2-9856f81992f7",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "萨姆（Sam）",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "无（自称）",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "电磁力/能量场操控",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "反抗象征（可能隐藏）",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "原著主角：以佛陀之名对抗诸神，被尊为“光明王”",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "c1b03ab5-ea68-4ec5-adad-ef3e919fcc25",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "罗缇（Ratri）",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "夜之女神",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "意识广播/信息传输",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "中立情报提供者",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "原著罗缇：远程寺院持有祷告广播机",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-80bc-99b4-f2f2c2473a57",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "7.2 阵营系统",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "352d82e7-4ed2-80bd-81f9-c988468c9382",
+      "type": "code",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "天庭阵营 —— 维持技术垄断，以神权统治凡人\n凡人科学教派 —— 暗中恢复科技知识的地下组织\n罗刹意识体 —— 被镇压百年的原生纯能态智慧生命，寻求共存或复仇\n佛教/启蒙运动 —— 萨姆的信徒网络，以平权理念对抗种姓制度",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "caption": [],
+      "language": "plain text"
+    },
+    {
+      "id": "352d82e7-4ed2-80b8-afd2-f942ee06a66b",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "你可以在游戏中与不同阵营建立关系。某个阵营的好感度会影响可用追随者、剧情线解锁和结局走向。但阵营之间的忠诚互斥——当天庭发现你与凡人科学教派来往时，你的业力值将受到严重扣除。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-805d-8bf7-ed908203cdf2",
+      "type": "heading_1",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "八、局外成长与多周目系统",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "352d82e7-4ed2-80bf-afcf-fcb112788e7a",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "8.1 命运点数与命运商店",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "352d82e7-4ed2-8020-9970-ce924f7b72e4",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "每次完成特定目标或成功折断一张神谕卡，玩家获得“命运点数”。命运点数可在命运商店中购买局外永久性增益，降低下一周目的前期难度：",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "02a16926-a5ae-439f-8b07-7347b872a0cf",
+      "type": "table",
+      "tableWidth": 2,
+      "hasColumnHeader": true,
+      "hasRowHeader": false,
+      "children": [
+        {
+          "id": "6b72aa35-aba0-4055-b368-2d7182c00b28",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "商品类别",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "示例",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "032647fb-3ccb-42b6-8b8c-052ee13809b1",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "属性起始值提升",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "初始觉悟 +2 / 初始凡人移情 +2",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "3dc03717-031d-475a-be3b-1cb92ccb2543",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "开局资源",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "初始神力结晶 +30 / 初始转世次数 +1",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "e0989934-5181-4333-90cf-069539d00054",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "开局追随者",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "开局携带某位青铜级追随者",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "2c6e0e34-1e47-41ab-b555-a1f4b4c6b02c",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "剧情线解锁",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "解锁密教线 / 解锁光明王线必要条件",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-803e-bab1-fe838a98dc28",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "8.2 Roguelite 周目引导",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "352d82e7-4ed2-8043-90d6-c576d6134f46",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "游戏支持多周目循环。每一局失败或通关后，玩家积累的资源和解锁的增益将带入新周目，鼓励尝试不同流派和路线：",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b09b2c57-bb27-46b5-96c7-47094906abfa",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "神权流（高业力 · 低移情）",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：全力效忠天庭，积累业力解锁天庭高层剧情线",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "9a2406c8-49e6-444e-a620-dad656ae1cd0",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "启蒙流（高觉悟 · 高移情）",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：暗中帮助凡人，积累觉悟触发光明王线",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "5d43d5b8-e9c1-402d-a73a-009b9f93f314",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "密教流（高觉悟 · 低业力）",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：破坏天庭系统本身",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "44bc4a6a-4a20-4ed2-8a08-dff84a948d47",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "罗刹流（特殊路线）",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：与原生生命体结盟，走向第三条道路",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "23fb2f60-466d-4e7c-9b2c-fc2d57b20505",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "8.3 成就系统",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "472b3839-dd3e-4821-8ad2-9eb10e5d8e13",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "参照《苏丹的游戏》的 13 个 Steam 成就设计思路，本作设计以下成就体系：",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "734cea91-ce1d-4234-ad7d-47904e2378e5",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "体验成就",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：第一次完成游戏（无论成败）",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "21f8b745-0f9d-4aab-af14-b606c88909a8",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "路线成就",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：达成各主要结局线（天庭神权/光明王/密教/逃亡/罗刹联盟）",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "7315f0d5-f432-4211-929c-3fde722b4d0e",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "收集成就",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：触发全部四条主线、集齐指定品质的追随者等",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "7e4fabea-33cb-4b70-879e-9768357571a6",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "极限成就",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：在不消耗任何转世次数的情况下通关、在最低业力值下触发天庭弑神等",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "56e1f9a2-0f99-4a30-8086-f3e8f0c4e161",
+      "type": "heading_1",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "九、美术风格与视觉呈现",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "3f6d4e64-0ca7-4529-80b3-36a7a4113421",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "核心美学",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：“神话朋克”（Mythpunk）——以印度教神话视觉元素为基底，融入赛博格/生物改造/能量场可视化等科幻视觉语言。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-8065-bf7c-dd5e20ea235e",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "卡牌设计",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：每张神谕卡以印度教诸神的法器、手印、曼陀罗为基础图案，叠加电路纹路、数据流线条、全息投影质感，形成“古老神性 + 未来科技”的视觉冲突。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-80f1-b82f-ddd09601f72d",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "UI 风格",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：以“天庭终端”为界面概念。主界面模拟天庭业报管理系统的操作界面——大量蓝色/金色全息投影、梵文与代码混杂的文本、状态栏以“因果线”的视觉形式呈现。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-8030-80a4-dabd4a08a199",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "氛围核心",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：在超凡神力与极度压迫之间建立视觉张力——如凡人灵魂传输线路在黑暗的数据空间中如光缆般延伸、罗刹作为闪烁不定的能量生物游荡在废弃的人类前哨站周围。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-80f0-a233-d6cc5ef94e38",
+      "type": "heading_1",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "十、技术概要",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "352d82e7-4ed2-80d3-b5e5-d5acf7c734aa",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "引擎推荐",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：Unity（2D/UI 为主的叙事策略游戏，Unity 在资源管理和多分支叙事逻辑方面有成熟工具链）",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-800c-87c9-fdbdcec899a0",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "文本管理系统",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：因剧本量预计达 80–120 万字且涉及复杂的网状分支，推荐使用专业叙事中间件（如 Ink、Yarn Spinner 等）管理对话树与叙事变量，确保在多线交织的情况下不发生文本断裂",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-8009-99e4-de398e43c231",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "核心系统模块",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：卡牌系统（抽卡/品质判定/销卡流程）、叙事分支引擎（文本触发/变量追踪/结局判定）、属性与资源管理（四维属性/神力结晶/追随者状态）、局外成长系统（命运点数/商店/周目继承）",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-80da-b2e7-fd87c2d969fe",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "存档方案",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：支持多周目继承的存档系统，记录已完成结局和周目数据",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-80fd-bdaa-cb6a8533f2d8",
+      "type": "heading_1",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "十一、开发路线图",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "fc0c1bdf-5ba2-4939-b759-5df23ad43d1a",
+      "type": "table",
+      "tableWidth": 3,
+      "hasColumnHeader": true,
+      "hasRowHeader": false,
+      "children": [
+        {
+          "id": "6a0333db-5f1e-4994-b79d-077648c8123f",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "阶段",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "时间预估",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "核心目标",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "15815f49-1daa-4476-8670-dbaac4d3ea32",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "阶段一：概念验证",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "3 个月",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "完成基础卡牌循环（抽卡→销卡→计时→失败惩罚）+ 1 条完整剧情线（逃亡线）",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "d0cdee88-4263-4b34-a98e-76104add1b22",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "阶段二：核心内容构建",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "6 个月",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "完成全部 4 类神谕卡的事件库、所有主要 NPC 剧情线、3 个核心结局",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "dbcbc3d7-72e1-4d06-a2bb-09d0640475b4",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "阶段三：全面内容填充",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "6 个月",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "完成全部 50+ 结局、局外成长系统、命运商店",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "d554210d-2a8b-4c37-a98c-d281c2ac499f",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "阶段四：打磨与测试",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "3 个月",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "平衡性调优、文本润色、本地化、Steam 集成",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "ad5e843a-640c-48a9-bf1f-5f0c2e5b1c3b",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "预计总开发周期",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "约 18 个月",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "9–11 人核心团队 + 美术与音效外包合作",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-80b5-a22a-e91fe4533942",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "扩展参考注释：本路线图建议基于类似体量项目《苏丹的游戏》约 18 个月的核心开发周期估算。实际开发周期将根据团队规模和融资状况灵活调整。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-8025-8ee6-d656fd270ed7",
+      "type": "heading_1",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "十二、附录：关键参考来源映射",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "2cfd176f-4fb7-493b-b145-0e87d2d0cfc1",
+      "type": "table",
+      "tableWidth": 2,
+      "hasColumnHeader": true,
+      "hasRowHeader": false,
+      "children": [
+        {
+          "id": "78a167d2-fb97-4c75-a4c9-e4749d5b2087",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "参考来源",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "对应游戏设计元素",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "3b96a959-4949-418b-9bfd-b0f141ef87be",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "《光明王》原著：意识传输技术",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "局内“转世次数”复活资源 + “真正的死亡”失败惩罚",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "4283e355-c718-4e31-b4aa-53ab1227454f",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "《光明王》：种姓制度",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "四级卡牌品质（数据碎片→青铜→白银→黄金），对应贱民/首陀罗/刹帝利/婆罗门",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "74fe43bb-7dba-4deb-bb7a-32a9d4a62f0c",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "《光明王》：业报大师与心理探针",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "四维属性中的“业力”——天庭对玩家行为的监控维度",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "f74eb5a3-0277-41fd-9d40-16fff9e9e59c",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "《光明王》：罗刹纯能态生命体",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "罗刹路线阵营 + 能量体追随者 + 原生智慧主题事件",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "918860f0-cd7d-4535-9ed5-735d93d4b10e",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "《光明王》：萨姆/佛教反抗线",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "光明王结局线 + 凡人科学教派阵营 + 觉悟属性",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "5850c251-b730-4017-893c-d5a1b5516767",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "《苏丹的游戏》：苏丹卡四类机制",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "神谕卡四类型（裁决/转世/神谕/征服）+ 四级品质",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "f1743d79-2bb0-4e00-8bc4-ed4776b96b64",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "《苏丹的游戏》：7 日时限与失败惩罚",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "神谕卡 7 天强制时限 + 天庭处决机制",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "90c6a27a-92c0-4596-9530-1649f8f4c94c",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "《苏丹的游戏》：网状叙事与“生物模型”",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "本作叙事架构设计理念",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "ca225246-594c-4511-8a43-8eaa29569ec8",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "《苏丹的游戏》：命运点数与 Roguelite 局外成长",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "本作命运商店 + 多周目继承系统",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "eaa94742-a8a9-4951-bfaa-c9db4bbe5ee0",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "《光明王》原著：“技术即神性”",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "游戏核心世界观 + 美术“神话朋克”方向",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "352d82e7-4ed2-8046-954c-f21edb185945",
+      "type": "heading_1",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "文档版本信息",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "500b7610-1105-49db-bded-6cb916327f39",
+      "type": "table",
+      "tableWidth": 2,
+      "hasColumnHeader": true,
+      "hasRowHeader": false,
+      "children": [
+        {
+          "id": "02be6341-b4ea-4179-8df0-81c8925b3074",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "项目",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "内容",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "6d69fe25-5aea-4c16-91e3-5e0cae54310e",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "文档版本",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "V1.0",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "01590036-6709-4960-b284-14cda34351fd",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "起草日期",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "2026 年 5 月",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "de09c962-c86d-4d22-86ff-0ba7883e8067",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "目标版本阶段",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "概念设计文档（供内部审阅与立项讨论）",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "66c0b019-0c0d-46bc-b5ae-b28fb81f7a32",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "后续待补充",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "详细数值表、精确卡牌数量及分布、完整的首条剧情线文案示例、战斗/检定详细公式、首期美术概念图",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "outboundPageIds": []
+}

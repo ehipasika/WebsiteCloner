@@ -1,0 +1,576 @@
+{
+  "meta": {
+    "slug": "体素大世界场景地图",
+    "title": "体素大世界场景地图",
+    "date": "2022-07-03",
+    "updated": "2026-11-28",
+    "category": "计算机图形学",
+    "tags": [
+      "UE5",
+      "Shader",
+      "开发笔记"
+    ],
+    "summary": "在游戏里建造无穷大又逼真的元宇宙场景是对技术极大挑战，也是我一直思考的课题。 现时技术最适合的解决方案是运行时算法生成体素地形+高清卫星高程图。其制作过程主要分为三个阶段。 高清卫星高程图 World Creator 2022+ Maptiler + topaz up-scale…",
+    "readingTime": 3,
+    "notionPageId": "da11b127-0a11-4f6b-9323-c7356722128c",
+    "notionUrl": "https://app.notion.com/p/da11b1270a114f6b9323c7356722128c",
+    "relativePath": "notion:da11b127-0a11-4f6b-9323-c7356722128c"
+  },
+  "blocks": [
+    {
+      "id": "c2e8a09f-8db3-4c91-84e8-4e94fc47a70d",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "在游戏里建造无穷大又逼真的元宇宙场景是对技术极大挑战，也是我一直思考的课题。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b04d3c35-3106-400b-8c86-72fe95d1a6c9",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "现时技术最适合的解决方案是运行时算法生成体素地形+高清卫星高程图。其制作过程主要分为三个阶段。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "2af5c813-4dbf-4704-a7f5-8d3625340d00",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "高清卫星高程图",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "96011ef6-8699-4b18-8c80-9965bad11977",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "World Creator 2022+ Maptiler + topaz up-scale",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d15bdbf4-1ec1-449c-9f47-e2109b0c3515",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "World Creator 2022 ",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "022f66ae-f8eb-434b-8b1e-0d9d2746233f",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "individual终身版约为349美金",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c5cba092-268c-445e-821d-8b21a19256d9",
+      "type": "bookmark",
+      "caption": [],
+      "url": "https://www.world-creator.com/buy.html"
+    },
+    {
+      "id": "64c3d2a7-a714-4f63-ae69-273cbd0a3ce1",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Maptiler",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "f3826d9b-7992-457a-838d-b6e9a97e7640",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "月费约为25美金",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "738edb63-e7a5-41d1-9729-89c167ef20f0",
+      "type": "bookmark",
+      "caption": [],
+      "url": "https://www.maptiler.com/cloud/pricing/"
+    },
+    {
+      "id": "ade48411-7bad-4092-9188-350f6759ac9c",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "工作流程",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "47bd7b76-9244-4432-82e8-47f5f98fe8f2",
+      "type": "numbered_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "先通过WC2022来链接maptiler，获取高清的卫星高程图。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bdeb9ee0-f549-42e4-9c81-5dba64052498",
+      "type": "numbered_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "利用wc的算法节点细化处理地形的腐蚀风化，模拟自然环境对地形影响。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "20137034-2939-44f5-b460-77062f9a7906",
+      "type": "numbered_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "最后再输出成8K*8K，或者16K*16K的地形高程灰度图，以及BIOMS分层图导入虚幻引擎。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ad324c26-d07a-4131-877c-d18a5ef5b066",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "算法生成体素 voxel plugin pro ",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "33e7401f-51bc-41fe-acf9-f74691a0b5f6",
+      "type": "bookmark",
+      "caption": [],
+      "url": "https://www.unrealengine.com/marketplace/en-US/product/voxel-plugin-pro?sessionInvalidated=true"
+    },
+    {
+      "id": "7718d7fc-a178-4e1b-8eac-e08f94420306",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "虚幻商城插件 价格约为人民币2344元",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ef7d91db-bfda-40d7-a0ef-b86a96e9f06a",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Voxel Plugin 为 Unreal 带来了最先进的体素技术。释放体素的全部力量，创造完全立体的无限景观。在编辑器中和运行时编辑它们，单人或多人。使用网格冲压、表面雕刻等工具或使用体素图进行完全程序化。使用内置的程序植物系统轻松在地形顶部添加植物。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4acb97f3-bdc9-4726-8426-c4ce8c074cde",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "World Generator 体素世界生成器",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "c480e565-b87a-4f69-999c-bf81ce068dd6",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "World Generator是该插件核心模块，可以利用算法生成山脉，海洋，岛屿，沟壑，悬崖，洞穴，沙丘，星球，环形世界等地形地貌。还可以叠加erosion算法节点模拟天气（降雨与风沙）对地形造成的侵蚀，沉积。其中算法实现方法可以有两种：C++和插件自带的Voxel Graph函数节点封装。这里主要讨论voxel graph的实现方法。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "453133b6-8abc-439e-a4cf-77720edf9c68",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Voxel Graph 体素图",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "a6339603-eaa5-417d-b282-c8027d0b9b36",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "C++封装的函数节点，无需编译瞬间生成数百万体素的密度",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "9a200599-580e-4b92-b59d-bd7c26e21768",
+      "type": "bookmark",
+      "caption": [],
+      "url": "https://wiki.voxelplugin.com/Voxel_Graphs"
+    },
+    {
+      "id": "1c296bf1-3424-4f2b-9485-18afe5d7f66b",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Terrain Basic 地形基础节点",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "383b9ce0-4349-4a36-a6d9-76e543b4dfdb",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "主要是各种噪音函数的封装实现地形的起伏。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a20afb5f-2ef6-47f1-be5b-9529caeb2c64",
+      "type": "image",
+      "caption": [],
+      "media": {
+        "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/1b530595-7830-4cf7-9677-b857f4743850/431f8b9a-f1e0-44b3-b7b8-5c58334f4478/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB46636DX2KK3%2F20261128%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261128T210101Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjECsaCXVzLXdlc3QtMiJHMEUCIQDoNooHxkZkVXZW2vWvyL43uDIzT1BGKZVrvppf%2Bz1JBAIgeazBjXXQsSh3RHOcIaRpMXVLbFSqJD1TPFESFOlY9s4qiAQI9P%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw2Mzc0MjMxODM4MDUiDNEyb0YRarkMjVLbxyrcAxJjS14f9IB%2FrOPluqTAu70uNB4uhj2YspiQtgTPBiFma5gpvvwmsgeVGZenB%2FMPampouqHd1n7akwXJCsaPFob8M58b0J%2Bl99v2seU%2FPgTai5%2F%2FdYc0LgenB9jO24ohZJGcxApqyx2onqVdfg3DxA6MOH1af8UpVqMcL7i%2FVi7%2BSLnaYWDykK0AYmteAgPK%2BHpmsKSp8Ok7f10NZ8x9TwM7eHMjEpcTE8DwAKxXcP5w0n15O47LI05WyxjUvG%2B3vSCG%2BwWot037CkzvfEYLB4UT40IfAWG0JNzc46wNMqnWRaR2jEvvMMCSy3%2Bck0KtbJLlaVBkBQDo9WJzLwQMJwyaavmlALvmD58giqmwFP3l0ZoTigUha%2Fd5LCVzNB1IhwD%2BJIUxuBwXrAuHz4vKPEWlC%2B4ePnRhSxz5etyPL2lvgCXCopSf28bOuGesuXkOgoKCrpbU9O5ajUDXRZNLmzv9%2F%2BY6P8ahgvHUwaXyw1tZshoWyqwo7B5OUxtqHiJIc7iV3EwMIwmJQB9VtD8HtACLtEJvrip17t2VvLDlP8SXjUa3uGt9QFPW40N71Y5b7c6RmyCiNCzeakUORo%2FU%2Bxp3EpBB0k8El92jFXopUvR7Tpwu5Xfq1STL8eMBMPbJrNgGOqUBMIlJ0HNpH2FsMl4OvIqjApdzknF4Cw5ZPiRjuDWimDvKuf%2FR6uSlTygWu%2BWE0WduL7Ftr4p%2BPtglxDtB7kcvDXCAQmY%2F%2F3CQqZZbnq5SvcDMGIYLiN0lACziDldrfhBm5gUlb4Au%2BhpHWvK1A8AwSd6%2BvvqYYIfee%2FxJNTtFmyIMU0XvoWb70q5Ytkceeu%2BNJJ9xrvvDkpZpK0RlactdLAiGtTRG&X-Amz-Signature=12b27fe179cb35a65defc2c6ddd2d3016d1635f4ebde1ed05b9889787a00c6a1&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+        "expiryTime": "2026-11-28T22:01:01.352Z",
+        "sourceType": "file",
+        "localPath": "/notion-assets/%E4%BD%93%E7%B4%A0%E5%A4%A7%E4%B8%96%E7%95%8C%E5%9C%BA%E6%99%AF%E5%9C%B0%E5%9B%BE/a20afb5f2ef647f1be5b9529caeb2c64.png"
+      }
+    },
+    {
+      "id": "b91c724b-d3f7-4511-864e-a91a80d03f78",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Biomes 生态群聚落",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "6cad108b-935f-407b-86c6-dacb0e3886af",
+      "type": "paragraph",
+      "color": "default",
+      "richText": []
+    },
+    {
+      "id": "b02c22b4-d63a-412d-bc74-21297b54c9db",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Multi Index Materials 多重索引材质层",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "e6dcc647-cea1-4dc6-b293-4e3edd4ab40e",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "多索引材质是插件中包含的强大工具，可平滑混合多种材质。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "67fd29a9-50e8-4fc2-ab9f-85c47993042c",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "它们允许每个体素最多 4 种不同的材料，每个块最多 6 种不同的材料。它们支持平滑过渡，并有一个名为 Wetness （材质表面湿度折射）的附加通道，可用于存储 Wetness 或任何其他数据。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f7cbfe87-b4d8-440b-952c-8c567752d0cd",
+      "type": "paragraph",
+      "color": "default",
+      "richText": []
+    }
+  ],
+  "outboundPageIds": []
+}

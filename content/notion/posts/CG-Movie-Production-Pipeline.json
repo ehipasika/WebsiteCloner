@@ -1,0 +1,1519 @@
+{
+  "meta": {
+    "slug": "CG-Movie-Production-Pipeline",
+    "title": "CG Movie Production Pipeline",
+    "date": "2023-10-23",
+    "updated": "2026-11-28",
+    "category": "计算机图形学",
+    "tags": [
+      "开发笔记"
+    ],
+    "summary": "CG电影流程 Story Board/Animating 故事板 Intern team to finish Concept Design 概念设计 Character Concept Out Sourcing 角色概念合作艺术家/团队 https://www.artstatio…",
+    "readingTime": 2,
+    "notionPageId": "c427d7f4-bc04-4f6c-bee9-6928b56eab1d",
+    "notionUrl": "https://app.notion.com/p/CG-Movie-Production-Pipeline-c427d7f4bc044f6cbee96928b56eab1d",
+    "relativePath": "notion:c427d7f4-bc04-4f6c-bee9-6928b56eab1d"
+  },
+  "blocks": [
+    {
+      "id": "0dbfb584-e6f4-4a73-aa4a-761cea5ac3e1",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "CG电影流程",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "77714e4a-5d74-4f7f-a6eb-a67b3fd0d55b",
+      "type": "heading_1",
+      "color": "default",
+      "richText": [],
+      "isToggleable": false
+    },
+    {
+      "id": "c726b015-2c5a-485d-8bc5-b97b0f0cd5aa",
+      "type": "image",
+      "caption": [],
+      "media": {
+        "url": "https://mblogthumb-phinf.pstatic.net/MjAxNjExMjFfMTEx/MDAxNDc5NjU2ODUxOTgy.1wfXjtqWNf0AJpJeDnhT48dTYP0Iv5c2-7sksLZ3dVQg.a2Ssca8n7K4oFG4Her2pNPgazQOSY89aAKpDSUgs6UQg.JPEG.wroseboy/3d_production_timelines.jpeg?type=w800",
+        "expiryTime": null,
+        "sourceType": "external"
+      }
+    },
+    {
+      "id": "9d7ad84b-c122-4323-a7b3-29ee0ed5f20d",
+      "type": "heading_1",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Story Board/Animating 故事板",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "8b15da3a-8562-42ea-95ee-2e7db97e3801",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Intern team to finish ",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4d2de9f6-8183-4c99-b96a-720170b164c7",
+      "type": "image",
+      "caption": [
+        {
+          "type": "text",
+          "plain_text": "For Ref.",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "media": {
+        "url": "https://img-c.udemycdn.com/course/750x422/5354908_4c54.jpg",
+        "expiryTime": null,
+        "sourceType": "external"
+      }
+    },
+    {
+      "id": "125324f2-8833-45e6-aa76-72b7d4cf917a",
+      "type": "heading_1",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Concept Design 概念设计",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "5e4b6d55-253e-4511-842e-a77fec8d0ac5",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Character Concept Out Sourcing 角色概念合作艺术家/团队",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "c61f12a7-6c81-4fea-8f62-467f8b38dce8",
+      "type": "image",
+      "caption": [],
+      "media": {
+        "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/1b530595-7830-4cf7-9677-b857f4743850/a0d84603-37db-4b81-b82d-336d9ba2c2f4/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB466SGK7JBUC%2F20261128%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261128T210039Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjECsaCXVzLXdlc3QtMiJHMEUCIDxk8%2Fdc%2BT7%2BxIP0aaQJbYMN4ka8Xv5narUq6SK8HMBUAiEA4Gn0z4eJA9zcEcu5BmU7VNQsi%2BsJF73FdCQqhUX7PIQqiAQI9P%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw2Mzc0MjMxODM4MDUiDOA85fSs33pnIJdRnSrcAxaWTFErO7Ut2YfYUQLIPQMUB%2FUIUu0Osz8MlerGMWKVfqaPXgkbYEaNn0h%2FMTSTz49Qnf5JeRHbob05yoCbKgH0nMEfL%2FtJMysLUmx%2F5qVq%2BAFcxWwBgkkqZShAwNB2E74o%2BDKj6OG0l%2B4jE%2BPybQ61i4zE%2F%2BKrpgMB3RVPD%2F0PLyx2PooQTFyy2mUfb91BQz7g%2BFibBQOoXiyr9S1mAy14jAvNnJimkExtL8OKfcO3tDmD378BqV4s5nzvzP11%2BpQfaD3xQZtFo3xlnVZdsmkIamhF%2FUSJ5M0cMdg8l55EzuIC1%2B6VTHcDskRWZmTVXpjssU6%2FyF7sE4Q14EFfOGzXGzxMSsQwLNbp%2B%2BdB42nY6E15NRDtiDc6TJ4eMEAWAOemAMwXh18AflYh7m3LGD2LUYQ9oRrZBqQ5gq%2B52lMkBddCUp6Z%2BRVyf5pPxC3d%2BZ2EawUsyjg7hsU5BH2JUmjSDf87x%2FvjxBPhCsRna390bmfbVfvmBIjqbPV%2B3Vgi1h%2FrCl3FQnQZT4mENOvmrDcT%2FqYAf%2ForPHVIqMjzYXHj6aIsME0ab2RKAfuitQe2s%2BA%2FiwxrfzEcRnRlsp%2FBE5yse09zKaQGOneTPbdBEGfyny7%2B87lQMe9Jzu3qMI%2FJrNgGOqUBAV1eo6sTw7fr5K1l6LX6MVxanBviT65F9mjPzMXfC%2FoEadQxWDY5u%2BBhnWM4mwP2HN2MRIFaMJ%2F6xeREcOXq4luTuA4NMVudCjetlNqBpw3tJLmJ5C5rKwZ6dPhJtLOdA5I%2By%2BOzagEDUQbrQKiS2R88KHznSCnJ%2BAIflJFaXP0torDXm6SaXxp5Xep3JaVFKb1pIzqtOVuA1VQT5RbapZzqJFBO&X-Amz-Signature=13295a16a276b21ca44a41c05d46bb0b78b86d9078afc3a3f67a242a03ccc2bc&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+        "expiryTime": "2026-11-28T22:00:39.199Z",
+        "sourceType": "file",
+        "localPath": "/notion-assets/CG-Movie-Production-Pipeline/c61f12a76c814fea8f62467f8b38dce8.png"
+      }
+    },
+    {
+      "id": "6b614d6a-53c8-412b-8679-ee08bc04674a",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "https://www.artstation.com/anihausdrew",
+          "href": "https://www.artstation.com/anihausdrew",
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "e03bf443-0dc3-4332-a45c-3f6c0d657c7a",
+      "type": "image",
+      "caption": [],
+      "media": {
+        "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/1b530595-7830-4cf7-9677-b857f4743850/83bd9625-aa80-430c-a27a-85d75e63227a/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB466SGK7JBUC%2F20261128%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261128T210039Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjECsaCXVzLXdlc3QtMiJHMEUCIDxk8%2Fdc%2BT7%2BxIP0aaQJbYMN4ka8Xv5narUq6SK8HMBUAiEA4Gn0z4eJA9zcEcu5BmU7VNQsi%2BsJF73FdCQqhUX7PIQqiAQI9P%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw2Mzc0MjMxODM4MDUiDOA85fSs33pnIJdRnSrcAxaWTFErO7Ut2YfYUQLIPQMUB%2FUIUu0Osz8MlerGMWKVfqaPXgkbYEaNn0h%2FMTSTz49Qnf5JeRHbob05yoCbKgH0nMEfL%2FtJMysLUmx%2F5qVq%2BAFcxWwBgkkqZShAwNB2E74o%2BDKj6OG0l%2B4jE%2BPybQ61i4zE%2F%2BKrpgMB3RVPD%2F0PLyx2PooQTFyy2mUfb91BQz7g%2BFibBQOoXiyr9S1mAy14jAvNnJimkExtL8OKfcO3tDmD378BqV4s5nzvzP11%2BpQfaD3xQZtFo3xlnVZdsmkIamhF%2FUSJ5M0cMdg8l55EzuIC1%2B6VTHcDskRWZmTVXpjssU6%2FyF7sE4Q14EFfOGzXGzxMSsQwLNbp%2B%2BdB42nY6E15NRDtiDc6TJ4eMEAWAOemAMwXh18AflYh7m3LGD2LUYQ9oRrZBqQ5gq%2B52lMkBddCUp6Z%2BRVyf5pPxC3d%2BZ2EawUsyjg7hsU5BH2JUmjSDf87x%2FvjxBPhCsRna390bmfbVfvmBIjqbPV%2B3Vgi1h%2FrCl3FQnQZT4mENOvmrDcT%2FqYAf%2ForPHVIqMjzYXHj6aIsME0ab2RKAfuitQe2s%2BA%2FiwxrfzEcRnRlsp%2FBE5yse09zKaQGOneTPbdBEGfyny7%2B87lQMe9Jzu3qMI%2FJrNgGOqUBAV1eo6sTw7fr5K1l6LX6MVxanBviT65F9mjPzMXfC%2FoEadQxWDY5u%2BBhnWM4mwP2HN2MRIFaMJ%2F6xeREcOXq4luTuA4NMVudCjetlNqBpw3tJLmJ5C5rKwZ6dPhJtLOdA5I%2By%2BOzagEDUQbrQKiS2R88KHznSCnJ%2BAIflJFaXP0torDXm6SaXxp5Xep3JaVFKb1pIzqtOVuA1VQT5RbapZzqJFBO&X-Amz-Signature=528b2d908f1aa18e3af839673e5decb17373fdcccd40cf1c8e8f066911cfcda5&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+        "expiryTime": "2026-11-28T22:00:39.199Z",
+        "sourceType": "file",
+        "localPath": "/notion-assets/CG-Movie-Production-Pipeline/e03bf4430dc34332a45c3f6c0d657c7a.png"
+      }
+    },
+    {
+      "id": "fc98365d-e775-4ca6-bc54-c693cbdeedd2",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "https://www.artstation.com/tacitsignstudio",
+          "href": "https://www.artstation.com/tacitsignstudio",
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "9085e1d5-af97-4895-924d-2540586a2f8e",
+      "type": "paragraph",
+      "color": "default",
+      "richText": []
+    },
+    {
+      "id": "00d594c9-af32-4016-bf11-5ef0d7395877",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Scene/Props/Vehicles by Intern & Indepentant Artis 我们团队做场景道具概念设计",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "68c8e5fb-73b1-453b-b9ac-d4043fb86aaa",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "https://www.zcool.com.cn/u/17983200",
+          "href": "https://www.zcool.com.cn/u/17983200",
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "9a192614-9031-45e1-b30a-60b5b0190a22",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "watch hardisk",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "eb6e768c-50a2-46f1-88e9-e4f5c5d5c80f",
+      "type": "heading_1",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Modeling/Texturing 模型材质",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "9c8f7922-d326-4a50-929c-616a6329ddde",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "purchase art asset",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "75b99288-0d9b-40c6-8986-51448f078633",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "https://kitbash3d.com/",
+          "href": "https://kitbash3d.com/",
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "58ce8ca4-dd67-437d-8e7e-0ec8af843af5",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "https://www.cgtrader.com/",
+          "href": "https://www.cgtrader.com/",
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ae1a350e-93bd-427d-9fbd-f7ede15780a3",
+      "type": "heading_1",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "out sourcing channel",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "f2ec17e3-d4d6-4b2f-b339-233bd02c60a3",
+      "type": "image",
+      "caption": [],
+      "media": {
+        "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/1b530595-7830-4cf7-9677-b857f4743850/6909b9bb-29b6-4054-97b4-00b713ce2485/LOGO.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB466SGK7JBUC%2F20261128%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261128T210039Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjECsaCXVzLXdlc3QtMiJHMEUCIDxk8%2Fdc%2BT7%2BxIP0aaQJbYMN4ka8Xv5narUq6SK8HMBUAiEA4Gn0z4eJA9zcEcu5BmU7VNQsi%2BsJF73FdCQqhUX7PIQqiAQI9P%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw2Mzc0MjMxODM4MDUiDOA85fSs33pnIJdRnSrcAxaWTFErO7Ut2YfYUQLIPQMUB%2FUIUu0Osz8MlerGMWKVfqaPXgkbYEaNn0h%2FMTSTz49Qnf5JeRHbob05yoCbKgH0nMEfL%2FtJMysLUmx%2F5qVq%2BAFcxWwBgkkqZShAwNB2E74o%2BDKj6OG0l%2B4jE%2BPybQ61i4zE%2F%2BKrpgMB3RVPD%2F0PLyx2PooQTFyy2mUfb91BQz7g%2BFibBQOoXiyr9S1mAy14jAvNnJimkExtL8OKfcO3tDmD378BqV4s5nzvzP11%2BpQfaD3xQZtFo3xlnVZdsmkIamhF%2FUSJ5M0cMdg8l55EzuIC1%2B6VTHcDskRWZmTVXpjssU6%2FyF7sE4Q14EFfOGzXGzxMSsQwLNbp%2B%2BdB42nY6E15NRDtiDc6TJ4eMEAWAOemAMwXh18AflYh7m3LGD2LUYQ9oRrZBqQ5gq%2B52lMkBddCUp6Z%2BRVyf5pPxC3d%2BZ2EawUsyjg7hsU5BH2JUmjSDf87x%2FvjxBPhCsRna390bmfbVfvmBIjqbPV%2B3Vgi1h%2FrCl3FQnQZT4mENOvmrDcT%2FqYAf%2ForPHVIqMjzYXHj6aIsME0ab2RKAfuitQe2s%2BA%2FiwxrfzEcRnRlsp%2FBE5yse09zKaQGOneTPbdBEGfyny7%2B87lQMe9Jzu3qMI%2FJrNgGOqUBAV1eo6sTw7fr5K1l6LX6MVxanBviT65F9mjPzMXfC%2FoEadQxWDY5u%2BBhnWM4mwP2HN2MRIFaMJ%2F6xeREcOXq4luTuA4NMVudCjetlNqBpw3tJLmJ5C5rKwZ6dPhJtLOdA5I%2By%2BOzagEDUQbrQKiS2R88KHznSCnJ%2BAIflJFaXP0torDXm6SaXxp5Xep3JaVFKb1pIzqtOVuA1VQT5RbapZzqJFBO&X-Amz-Signature=dc1f46238efcfc7daabe68b2f55dfc7d1e91284a6079f749f9cc780f1ed2b2df&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+        "expiryTime": "2026-11-28T22:00:39.199Z",
+        "sourceType": "file",
+        "localPath": "/notion-assets/CG-Movie-Production-Pipeline/f2ec17e3d4d64b2fb339233bd02c60a3.png"
+      }
+    },
+    {
+      "id": "53b129df-0684-43c2-9470-f40f25c5591c",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "https://www.gzarts.edu.cn/",
+          "href": "https://www.gzarts.edu.cn/",
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ecdf05e1-94e7-4e83-a0a9-a307de1ad5d7",
+      "type": "paragraph",
+      "color": "default",
+      "richText": []
+    },
+    {
+      "id": "9da508c0-b1b7-492e-9b88-a979e43d57e6",
+      "type": "image",
+      "caption": [],
+      "media": {
+        "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/1b530595-7830-4cf7-9677-b857f4743850/7e728fc1-300a-4869-a8e7-8d757f5d25c6/logo-virtuos.svg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB466SGK7JBUC%2F20261128%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261128T210039Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjECsaCXVzLXdlc3QtMiJHMEUCIDxk8%2Fdc%2BT7%2BxIP0aaQJbYMN4ka8Xv5narUq6SK8HMBUAiEA4Gn0z4eJA9zcEcu5BmU7VNQsi%2BsJF73FdCQqhUX7PIQqiAQI9P%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw2Mzc0MjMxODM4MDUiDOA85fSs33pnIJdRnSrcAxaWTFErO7Ut2YfYUQLIPQMUB%2FUIUu0Osz8MlerGMWKVfqaPXgkbYEaNn0h%2FMTSTz49Qnf5JeRHbob05yoCbKgH0nMEfL%2FtJMysLUmx%2F5qVq%2BAFcxWwBgkkqZShAwNB2E74o%2BDKj6OG0l%2B4jE%2BPybQ61i4zE%2F%2BKrpgMB3RVPD%2F0PLyx2PooQTFyy2mUfb91BQz7g%2BFibBQOoXiyr9S1mAy14jAvNnJimkExtL8OKfcO3tDmD378BqV4s5nzvzP11%2BpQfaD3xQZtFo3xlnVZdsmkIamhF%2FUSJ5M0cMdg8l55EzuIC1%2B6VTHcDskRWZmTVXpjssU6%2FyF7sE4Q14EFfOGzXGzxMSsQwLNbp%2B%2BdB42nY6E15NRDtiDc6TJ4eMEAWAOemAMwXh18AflYh7m3LGD2LUYQ9oRrZBqQ5gq%2B52lMkBddCUp6Z%2BRVyf5pPxC3d%2BZ2EawUsyjg7hsU5BH2JUmjSDf87x%2FvjxBPhCsRna390bmfbVfvmBIjqbPV%2B3Vgi1h%2FrCl3FQnQZT4mENOvmrDcT%2FqYAf%2ForPHVIqMjzYXHj6aIsME0ab2RKAfuitQe2s%2BA%2FiwxrfzEcRnRlsp%2FBE5yse09zKaQGOneTPbdBEGfyny7%2B87lQMe9Jzu3qMI%2FJrNgGOqUBAV1eo6sTw7fr5K1l6LX6MVxanBviT65F9mjPzMXfC%2FoEadQxWDY5u%2BBhnWM4mwP2HN2MRIFaMJ%2F6xeREcOXq4luTuA4NMVudCjetlNqBpw3tJLmJ5C5rKwZ6dPhJtLOdA5I%2By%2BOzagEDUQbrQKiS2R88KHznSCnJ%2BAIflJFaXP0torDXm6SaXxp5Xep3JaVFKb1pIzqtOVuA1VQT5RbapZzqJFBO&X-Amz-Signature=bb61210ea2f693bd848ab06967853b6b2a8dd8bc26de3568e4ba2366c909fa72&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+        "expiryTime": "2026-11-28T22:00:39.199Z",
+        "sourceType": "file",
+        "localPath": "/notion-assets/CG-Movie-Production-Pipeline/9da508c0b1b7492e9b88a979e43d57e6.svg"
+      }
+    },
+    {
+      "id": "24d15e27-b57f-4816-a48e-3990a2db4d81",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "https://www.virtuosgames.com/zh-hans/",
+          "href": "https://www.virtuosgames.com/zh-hans/",
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0536e8bc-b24e-4e4a-9964-5b0a1eafe380",
+      "type": "paragraph",
+      "color": "default",
+      "richText": []
+    },
+    {
+      "id": "37b72450-87a4-4eb8-8e8e-7b67e0ff0b98",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Art asset sheet",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "7c3e9b03-59ba-47a5-b2e1-b803dd798a00",
+      "type": "image",
+      "caption": [],
+      "media": {
+        "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/1b530595-7830-4cf7-9677-b857f4743850/f38d75da-3f47-480e-9560-ea7c74174008/v2-0e16db52bd9eeb6457dd0022a039e967_720w.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB466SGK7JBUC%2F20261128%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261128T210039Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjECsaCXVzLXdlc3QtMiJHMEUCIDxk8%2Fdc%2BT7%2BxIP0aaQJbYMN4ka8Xv5narUq6SK8HMBUAiEA4Gn0z4eJA9zcEcu5BmU7VNQsi%2BsJF73FdCQqhUX7PIQqiAQI9P%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw2Mzc0MjMxODM4MDUiDOA85fSs33pnIJdRnSrcAxaWTFErO7Ut2YfYUQLIPQMUB%2FUIUu0Osz8MlerGMWKVfqaPXgkbYEaNn0h%2FMTSTz49Qnf5JeRHbob05yoCbKgH0nMEfL%2FtJMysLUmx%2F5qVq%2BAFcxWwBgkkqZShAwNB2E74o%2BDKj6OG0l%2B4jE%2BPybQ61i4zE%2F%2BKrpgMB3RVPD%2F0PLyx2PooQTFyy2mUfb91BQz7g%2BFibBQOoXiyr9S1mAy14jAvNnJimkExtL8OKfcO3tDmD378BqV4s5nzvzP11%2BpQfaD3xQZtFo3xlnVZdsmkIamhF%2FUSJ5M0cMdg8l55EzuIC1%2B6VTHcDskRWZmTVXpjssU6%2FyF7sE4Q14EFfOGzXGzxMSsQwLNbp%2B%2BdB42nY6E15NRDtiDc6TJ4eMEAWAOemAMwXh18AflYh7m3LGD2LUYQ9oRrZBqQ5gq%2B52lMkBddCUp6Z%2BRVyf5pPxC3d%2BZ2EawUsyjg7hsU5BH2JUmjSDf87x%2FvjxBPhCsRna390bmfbVfvmBIjqbPV%2B3Vgi1h%2FrCl3FQnQZT4mENOvmrDcT%2FqYAf%2ForPHVIqMjzYXHj6aIsME0ab2RKAfuitQe2s%2BA%2FiwxrfzEcRnRlsp%2FBE5yse09zKaQGOneTPbdBEGfyny7%2B87lQMe9Jzu3qMI%2FJrNgGOqUBAV1eo6sTw7fr5K1l6LX6MVxanBviT65F9mjPzMXfC%2FoEadQxWDY5u%2BBhnWM4mwP2HN2MRIFaMJ%2F6xeREcOXq4luTuA4NMVudCjetlNqBpw3tJLmJ5C5rKwZ6dPhJtLOdA5I%2By%2BOzagEDUQbrQKiS2R88KHznSCnJ%2BAIflJFaXP0torDXm6SaXxp5Xep3JaVFKb1pIzqtOVuA1VQT5RbapZzqJFBO&X-Amz-Signature=8a06ea4739f03b9a8449b34473c2ab9c0e16156b25412204ae282ebc44abacb0&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+        "expiryTime": "2026-11-28T22:00:39.234Z",
+        "sourceType": "file",
+        "localPath": "/notion-assets/CG-Movie-Production-Pipeline/7c3e9b0359ba47a5b2e1b803dd798a00.png"
+      }
+    },
+    {
+      "id": "5ee88dc4-5d98-472a-b968-a27aebb3f018",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Arts Assets Managing System",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "0d8f496b-e756-4309-b5dd-72b10e49e587",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "https://www.atlassian.com/software/jira",
+          "href": "https://www.atlassian.com/software/jira",
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4e8ca1d1-0e1e-47b7-aa03-4733ed3776b3",
+      "type": "paragraph",
+      "color": "default",
+      "richText": []
+    },
+    {
+      "id": "2d9172a0-0c7d-4c76-a59c-a920df42f3c2",
+      "type": "heading_1",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Rigging",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "0e22d0d4-3af7-4db0-909f-74cc7ebe2600",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Intern TA team For R&D",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "bcecd78e-4c2c-4f62-929c-cfbe64f33978",
+      "type": "paragraph",
+      "color": "default",
+      "richText": []
+    },
+    {
+      "id": "302d1c07-18e6-4bee-8666-20bd9c2c71d5",
+      "type": "embed",
+      "caption": []
+    },
+    {
+      "id": "b5254226-84e8-42e8-a184-98949e1f0ea8",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Out Sourcing ",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "7465a3ad-a5f2-43a7-9157-45a0508d6968",
+      "type": "image",
+      "caption": [],
+      "media": {
+        "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/1b530595-7830-4cf7-9677-b857f4743850/f827db1c-1a0c-4f63-b7c4-0be98821a870/63eb71835eb83515d23a0eab_Snappers_Logo.webp?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB466SGK7JBUC%2F20261128%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261128T210039Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjECsaCXVzLXdlc3QtMiJHMEUCIDxk8%2Fdc%2BT7%2BxIP0aaQJbYMN4ka8Xv5narUq6SK8HMBUAiEA4Gn0z4eJA9zcEcu5BmU7VNQsi%2BsJF73FdCQqhUX7PIQqiAQI9P%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw2Mzc0MjMxODM4MDUiDOA85fSs33pnIJdRnSrcAxaWTFErO7Ut2YfYUQLIPQMUB%2FUIUu0Osz8MlerGMWKVfqaPXgkbYEaNn0h%2FMTSTz49Qnf5JeRHbob05yoCbKgH0nMEfL%2FtJMysLUmx%2F5qVq%2BAFcxWwBgkkqZShAwNB2E74o%2BDKj6OG0l%2B4jE%2BPybQ61i4zE%2F%2BKrpgMB3RVPD%2F0PLyx2PooQTFyy2mUfb91BQz7g%2BFibBQOoXiyr9S1mAy14jAvNnJimkExtL8OKfcO3tDmD378BqV4s5nzvzP11%2BpQfaD3xQZtFo3xlnVZdsmkIamhF%2FUSJ5M0cMdg8l55EzuIC1%2B6VTHcDskRWZmTVXpjssU6%2FyF7sE4Q14EFfOGzXGzxMSsQwLNbp%2B%2BdB42nY6E15NRDtiDc6TJ4eMEAWAOemAMwXh18AflYh7m3LGD2LUYQ9oRrZBqQ5gq%2B52lMkBddCUp6Z%2BRVyf5pPxC3d%2BZ2EawUsyjg7hsU5BH2JUmjSDf87x%2FvjxBPhCsRna390bmfbVfvmBIjqbPV%2B3Vgi1h%2FrCl3FQnQZT4mENOvmrDcT%2FqYAf%2ForPHVIqMjzYXHj6aIsME0ab2RKAfuitQe2s%2BA%2FiwxrfzEcRnRlsp%2FBE5yse09zKaQGOneTPbdBEGfyny7%2B87lQMe9Jzu3qMI%2FJrNgGOqUBAV1eo6sTw7fr5K1l6LX6MVxanBviT65F9mjPzMXfC%2FoEadQxWDY5u%2BBhnWM4mwP2HN2MRIFaMJ%2F6xeREcOXq4luTuA4NMVudCjetlNqBpw3tJLmJ5C5rKwZ6dPhJtLOdA5I%2By%2BOzagEDUQbrQKiS2R88KHznSCnJ%2BAIflJFaXP0torDXm6SaXxp5Xep3JaVFKb1pIzqtOVuA1VQT5RbapZzqJFBO&X-Amz-Signature=01d44f1c1b37b30d8eed56ec1f2d6eeef40ce1fc71fe1e30ea6fa46920b2ea8e&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+        "expiryTime": "2026-11-28T22:00:39.234Z",
+        "sourceType": "file",
+        "localPath": "/notion-assets/CG-Movie-Production-Pipeline/7465a3ada5f243a7915745a0508d6968.webp"
+      }
+    },
+    {
+      "id": "95fbf002-3336-4212-bce6-a74bb363aec1",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "https://www.snapperstech.com/",
+          "href": "https://www.snapperstech.com/",
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "9d5894d7-a09a-4305-b218-28a2f9f6a333",
+      "type": "paragraph",
+      "color": "default",
+      "richText": []
+    },
+    {
+      "id": "936f5682-7e49-44f9-acc7-df2a72960002",
+      "type": "heading_1",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Animating",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "14d4c865-91eb-4310-abdb-e234a25bc630",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Green Suit Motion Capture + Virtual Production",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "130d3da7-69fd-4407-8b8e-a2f01e0fe61b",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "3样道具拍一部科幻短片，首部全程虚拟制片作品《诞辰》幕后大揭秘！_哔哩哔哩_bilibili",
+          "href": "https://www.bilibili.com/video/BV1vU4y1X7Uo/?spm_id_from=333.337.search-card.all.click&vd_source=af91706b572a7b45b521eb287e0dbcee",
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "6b48d890-1630-4f19-8a0e-8e529beddaaf",
+      "type": "column_list",
+      "children": [
+        {
+          "id": "5cee9ebe-8593-492c-83d6-d184f3727698",
+          "type": "column",
+          "columnRatio": 0.5,
+          "children": [
+            {
+              "id": "0f2f27f9-ed82-4b30-aeee-a68e39294202",
+              "type": "image",
+              "caption": [],
+              "media": {
+                "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/1b530595-7830-4cf7-9677-b857f4743850/1078d7d4-dada-47a7-8414-dfeb8277fd50/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB466TFRRGKNF%2F20261128%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261128T210040Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjECsaCXVzLXdlc3QtMiJHMEUCIH7nzn1qlU%2F2Oc212j9fzzEC5hyLxskZicLac0tQtofIAiEA2RVXiCChaM1ebwTX4kBlwKrwxMXZmXzWxXS3t5n5O9MqiAQI9P%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw2Mzc0MjMxODM4MDUiDKFU2IbjpA3cZErTcircA4kOmvoVCO6TVpB1lX90ysB0FyjLjNjGMnrpPDgNkoDMNfztQ3%2BIa0gqIwLBrOSFbKfA6ysr80sf4keoZP91HVSkoJ5nxKDA35SIcBAPA%2BO1tF%2B3rdc0iFi%2FFYOp1g%2FGaZTWo9fYNzdDjG0JvAWlxQJKH8kpn3prx%2F0TJc7jvFe662yVShFbQlDE80VY9Y7zY0DtHLAf%2BVrIIAEaNIwqLVridSVHCvyVsvYvfSGKbplRJHgErnd7T%2FJzZHT%2BvC1pI5nhm6qk6%2Fwr83x4by67vGmpcoK8jakjCqDi1lJbpBLIACIHnQ%2FIvY6BjwxI85Ac2HFY6sq2DRzefh2f%2FMtRvzhq%2B0I%2B8yhrI%2BMX2I%2BqHAkYvrYS7Y8JGNfeQBt27j77VKUzE85U7RFBm%2Ftj06JsWFcVTo4cZNBlOaNLsIAuXXvrrnoS9r4mqsVg2P7LVTVE37yyBR8cEBR%2B1Y6EK%2B9yUDcdgwEX1tvLNdojSLJ%2B7pQYo8S1xFbydTUHXzpOffT4DVUj9c2cVY8atQ6oYAU7sglLkVm%2FdQ5ykzWhlAcgFrtbnJY%2BXDo55dK8Kl4ZzmEPMSNBzAySSgTZN%2Bbbz5S7ak2578rAFHJNT5gmDHqWsDY1%2BHymGi5XmVcpytcsMOHJrNgGOqUBQsozyI%2BE0WTdGc6Zre820sLRFkX9l6yJYXRf8GwmbD%2B4Q6wyze2x%2F4rhjRb7dPP%2B33NyI6PCXwO6cHe93KHQvmLyjFi84XqU4iyDDCcbYVslJVkJhx2%2BQfTtWzleHluIt0rOsg8vD%2FM506SNn0KL3SOpdWErVFNx3EF9O%2BdT7WOjbAJv1KPorY4%2F8Up%2FCF1nRW44c26%2BWWmtvR3XF0MdmrNRxNDv&X-Amz-Signature=3121b0acd953377a988a63a275211971297db3823e770ec5b58aa84c736e283e&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+                "expiryTime": "2026-11-28T22:00:40.213Z",
+                "sourceType": "file",
+                "localPath": "/notion-assets/CG-Movie-Production-Pipeline/0f2f27f9ed824b30aeeea68e39294202.png"
+              }
+            }
+          ]
+        },
+        {
+          "id": "3cc55272-6c6e-4cb3-927c-ed1aaf39d67a",
+          "type": "column",
+          "columnRatio": 0.5,
+          "children": [
+            {
+              "id": "1a4e0bfd-fe60-4aec-ad15-bcf1e52cf110",
+              "type": "image",
+              "caption": [],
+              "media": {
+                "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/1b530595-7830-4cf7-9677-b857f4743850/906de797-271c-4dcf-832d-fecf7d422dd8/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB4662AQEOIC4%2F20261128%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261128T210040Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjECsaCXVzLXdlc3QtMiJHMEUCIAcm8Nn%2BSAIY%2FTR2WlC9jAVH9HzyqmJNBVzzdWgw6drcAiEA%2BjtvPO1jWn4vYo9X1k2aKjIfxU6Z7CoEjW4tg7NCAIsqiAQI9P%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw2Mzc0MjMxODM4MDUiDGGbClvabW0Hd4jGjCrcAzseLc2ixGhJXaWcIv6BEM1TPeMdeD3Z31D9%2Ba0oDkRWniW2Ogf%2B%2BgWQnGPVjnvhhV4sdO2aMhw5SPJp68mtffQPJc%2BkdYcWg4dsdXutwIQzHVeXhGOmp7EM8F7PHLECnYsLqjsoCyOOye9hLtWSaIfbAUJST32Cl7wp0XYoHtGiWQxtyF6KIKmbCVbA1wcbDtdCaimBTN6YLcY8x2%2FN4BAk0VZ8KVEpvmsdVYR4xclFtA2Izy3Fb68QGpicxcVGHO4EK03yhQv3YGUYHtkJ3ynSEyiWc8P%2F%2Fmyz2zdfrPkcoC6LTLPRIf3%2F5gaBkkNNoVtxk6s1MhpJF5T3JxQQbrhuzLoIVb6sajZKdami3rmY6je3FxoH%2BMnsYWJJf35501G7blYVhGtyXxczAUi9GXJg2CZ4Tep5zLsGcT9F3%2F4pNDwfurOPdhidWsdXSMKlloRt9gq5Vad6g%2FSCgujsgSg0RvbMFGPuy8NOZuXCRylQzP1xRmUU3NsPiQvaYxKua0X3KFzdIJcsP30ajAfpffCJCJr6dF9tmN%2FVncroGyQGFton4OmW2lcrgL2xCyqRhr6mkrE3TfungOCBeOyNmo%2Be0Kb8f7lX0v60pTSKChYVzkNgvA20t2SIoec7MK3JrNgGOqUBm7ECcSlyybbvZ91%2BtuRM6FWHtO6YSnW8xd67y7tuzHmS7o8iN7MZSeZ1LwLR54C3zakcJrAIE5ET%2Fclia2fdLMz2qulvWKRe94SmL5GvANCHqm9IGY%2BXMJmjARDlhCOeWqeoVMtVc8iBJ00KWabj%2FbUg2UdXMjKJJEE%2Bp0dh0ioiyxkl%2F0qdE7ZY3Ux6DH39UaeG83x%2Fa%2FuY6aNqcBdZIzgxtWat&X-Amz-Signature=cc0e4dfc41187d1ab9713c6d0b8ce0afa9eb32e9083f5e39c6b2f926a3795a89&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+                "expiryTime": "2026-11-28T22:00:40.651Z",
+                "sourceType": "file",
+                "localPath": "/notion-assets/CG-Movie-Production-Pipeline/1a4e0bfdfe604aecad15bcf1e52cf110.png"
+              }
+            },
+            {
+              "id": "a4601bd7-bf43-4667-b3d9-1dc8e96b7f76",
+              "type": "paragraph",
+              "color": "default",
+              "richText": []
+            },
+            {
+              "id": "8a50e37f-b17c-489a-9fbb-90ce4abcb65a",
+              "type": "paragraph",
+              "color": "default",
+              "richText": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3b8f0054-9544-4761-a03e-1c6ec006761f",
+      "type": "paragraph",
+      "color": "default",
+      "richText": []
+    },
+    {
+      "id": "eabfac42-d087-4880-9748-b07a393bc077",
+      "type": "image",
+      "caption": [],
+      "media": {
+        "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/1b530595-7830-4cf7-9677-b857f4743850/3d8ae2e4-305f-4f7e-bcf2-d8b08d92668b/mocap-suite.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB466SGK7JBUC%2F20261128%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261128T210039Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjECsaCXVzLXdlc3QtMiJHMEUCIDxk8%2Fdc%2BT7%2BxIP0aaQJbYMN4ka8Xv5narUq6SK8HMBUAiEA4Gn0z4eJA9zcEcu5BmU7VNQsi%2BsJF73FdCQqhUX7PIQqiAQI9P%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw2Mzc0MjMxODM4MDUiDOA85fSs33pnIJdRnSrcAxaWTFErO7Ut2YfYUQLIPQMUB%2FUIUu0Osz8MlerGMWKVfqaPXgkbYEaNn0h%2FMTSTz49Qnf5JeRHbob05yoCbKgH0nMEfL%2FtJMysLUmx%2F5qVq%2BAFcxWwBgkkqZShAwNB2E74o%2BDKj6OG0l%2B4jE%2BPybQ61i4zE%2F%2BKrpgMB3RVPD%2F0PLyx2PooQTFyy2mUfb91BQz7g%2BFibBQOoXiyr9S1mAy14jAvNnJimkExtL8OKfcO3tDmD378BqV4s5nzvzP11%2BpQfaD3xQZtFo3xlnVZdsmkIamhF%2FUSJ5M0cMdg8l55EzuIC1%2B6VTHcDskRWZmTVXpjssU6%2FyF7sE4Q14EFfOGzXGzxMSsQwLNbp%2B%2BdB42nY6E15NRDtiDc6TJ4eMEAWAOemAMwXh18AflYh7m3LGD2LUYQ9oRrZBqQ5gq%2B52lMkBddCUp6Z%2BRVyf5pPxC3d%2BZ2EawUsyjg7hsU5BH2JUmjSDf87x%2FvjxBPhCsRna390bmfbVfvmBIjqbPV%2B3Vgi1h%2FrCl3FQnQZT4mENOvmrDcT%2FqYAf%2ForPHVIqMjzYXHj6aIsME0ab2RKAfuitQe2s%2BA%2FiwxrfzEcRnRlsp%2FBE5yse09zKaQGOneTPbdBEGfyny7%2B87lQMe9Jzu3qMI%2FJrNgGOqUBAV1eo6sTw7fr5K1l6LX6MVxanBviT65F9mjPzMXfC%2FoEadQxWDY5u%2BBhnWM4mwP2HN2MRIFaMJ%2F6xeREcOXq4luTuA4NMVudCjetlNqBpw3tJLmJ5C5rKwZ6dPhJtLOdA5I%2By%2BOzagEDUQbrQKiS2R88KHznSCnJ%2BAIflJFaXP0torDXm6SaXxp5Xep3JaVFKb1pIzqtOVuA1VQT5RbapZzqJFBO&X-Amz-Signature=a8428e6aa1164299e56ee1516e860e355f9252889407728d3008c1820bc6e7d8&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+        "expiryTime": "2026-11-28T22:00:39.234Z",
+        "sourceType": "file",
+        "localPath": "/notion-assets/CG-Movie-Production-Pipeline/eabfac42d08748809748b07a393bc077.jpg"
+      }
+    },
+    {
+      "id": "0153653c-6096-48d4-9fa5-3c9a8604c870",
+      "type": "image",
+      "caption": [],
+      "media": {
+        "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/1b530595-7830-4cf7-9677-b857f4743850/3d8ae2e4-305f-4f7e-bcf2-d8b08d92668b/mocap-suite.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB466SGK7JBUC%2F20261128%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261128T210039Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjECsaCXVzLXdlc3QtMiJHMEUCIDxk8%2Fdc%2BT7%2BxIP0aaQJbYMN4ka8Xv5narUq6SK8HMBUAiEA4Gn0z4eJA9zcEcu5BmU7VNQsi%2BsJF73FdCQqhUX7PIQqiAQI9P%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw2Mzc0MjMxODM4MDUiDOA85fSs33pnIJdRnSrcAxaWTFErO7Ut2YfYUQLIPQMUB%2FUIUu0Osz8MlerGMWKVfqaPXgkbYEaNn0h%2FMTSTz49Qnf5JeRHbob05yoCbKgH0nMEfL%2FtJMysLUmx%2F5qVq%2BAFcxWwBgkkqZShAwNB2E74o%2BDKj6OG0l%2B4jE%2BPybQ61i4zE%2F%2BKrpgMB3RVPD%2F0PLyx2PooQTFyy2mUfb91BQz7g%2BFibBQOoXiyr9S1mAy14jAvNnJimkExtL8OKfcO3tDmD378BqV4s5nzvzP11%2BpQfaD3xQZtFo3xlnVZdsmkIamhF%2FUSJ5M0cMdg8l55EzuIC1%2B6VTHcDskRWZmTVXpjssU6%2FyF7sE4Q14EFfOGzXGzxMSsQwLNbp%2B%2BdB42nY6E15NRDtiDc6TJ4eMEAWAOemAMwXh18AflYh7m3LGD2LUYQ9oRrZBqQ5gq%2B52lMkBddCUp6Z%2BRVyf5pPxC3d%2BZ2EawUsyjg7hsU5BH2JUmjSDf87x%2FvjxBPhCsRna390bmfbVfvmBIjqbPV%2B3Vgi1h%2FrCl3FQnQZT4mENOvmrDcT%2FqYAf%2ForPHVIqMjzYXHj6aIsME0ab2RKAfuitQe2s%2BA%2FiwxrfzEcRnRlsp%2FBE5yse09zKaQGOneTPbdBEGfyny7%2B87lQMe9Jzu3qMI%2FJrNgGOqUBAV1eo6sTw7fr5K1l6LX6MVxanBviT65F9mjPzMXfC%2FoEadQxWDY5u%2BBhnWM4mwP2HN2MRIFaMJ%2F6xeREcOXq4luTuA4NMVudCjetlNqBpw3tJLmJ5C5rKwZ6dPhJtLOdA5I%2By%2BOzagEDUQbrQKiS2R88KHznSCnJ%2BAIflJFaXP0torDXm6SaXxp5Xep3JaVFKb1pIzqtOVuA1VQT5RbapZzqJFBO&X-Amz-Signature=a8428e6aa1164299e56ee1516e860e355f9252889407728d3008c1820bc6e7d8&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+        "expiryTime": "2026-11-28T22:00:39.234Z",
+        "sourceType": "file",
+        "localPath": "/notion-assets/CG-Movie-Production-Pipeline/0153653c609648d49fa53c9a8604c870.jpg"
+      }
+    },
+    {
+      "id": "6a98f849-dc89-4073-9e9c-6929efd7ae3f",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Character Motion Capture studio / animate previs",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "67f54e4f-b213-4f42-95a7-a6158b691c78",
+      "type": "image",
+      "caption": [],
+      "media": {
+        "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/1b530595-7830-4cf7-9677-b857f4743850/7063aab0-bfd6-4e47-bfa3-a1c96522466f/header_logo2.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB466SGK7JBUC%2F20261128%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261128T210039Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjECsaCXVzLXdlc3QtMiJHMEUCIDxk8%2Fdc%2BT7%2BxIP0aaQJbYMN4ka8Xv5narUq6SK8HMBUAiEA4Gn0z4eJA9zcEcu5BmU7VNQsi%2BsJF73FdCQqhUX7PIQqiAQI9P%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw2Mzc0MjMxODM4MDUiDOA85fSs33pnIJdRnSrcAxaWTFErO7Ut2YfYUQLIPQMUB%2FUIUu0Osz8MlerGMWKVfqaPXgkbYEaNn0h%2FMTSTz49Qnf5JeRHbob05yoCbKgH0nMEfL%2FtJMysLUmx%2F5qVq%2BAFcxWwBgkkqZShAwNB2E74o%2BDKj6OG0l%2B4jE%2BPybQ61i4zE%2F%2BKrpgMB3RVPD%2F0PLyx2PooQTFyy2mUfb91BQz7g%2BFibBQOoXiyr9S1mAy14jAvNnJimkExtL8OKfcO3tDmD378BqV4s5nzvzP11%2BpQfaD3xQZtFo3xlnVZdsmkIamhF%2FUSJ5M0cMdg8l55EzuIC1%2B6VTHcDskRWZmTVXpjssU6%2FyF7sE4Q14EFfOGzXGzxMSsQwLNbp%2B%2BdB42nY6E15NRDtiDc6TJ4eMEAWAOemAMwXh18AflYh7m3LGD2LUYQ9oRrZBqQ5gq%2B52lMkBddCUp6Z%2BRVyf5pPxC3d%2BZ2EawUsyjg7hsU5BH2JUmjSDf87x%2FvjxBPhCsRna390bmfbVfvmBIjqbPV%2B3Vgi1h%2FrCl3FQnQZT4mENOvmrDcT%2FqYAf%2ForPHVIqMjzYXHj6aIsME0ab2RKAfuitQe2s%2BA%2FiwxrfzEcRnRlsp%2FBE5yse09zKaQGOneTPbdBEGfyny7%2B87lQMe9Jzu3qMI%2FJrNgGOqUBAV1eo6sTw7fr5K1l6LX6MVxanBviT65F9mjPzMXfC%2FoEadQxWDY5u%2BBhnWM4mwP2HN2MRIFaMJ%2F6xeREcOXq4luTuA4NMVudCjetlNqBpw3tJLmJ5C5rKwZ6dPhJtLOdA5I%2By%2BOzagEDUQbrQKiS2R88KHznSCnJ%2BAIflJFaXP0torDXm6SaXxp5Xep3JaVFKb1pIzqtOVuA1VQT5RbapZzqJFBO&X-Amz-Signature=206fdc6f2a1e8e58d803314c01839e0d3ce3349997533b730b017d43dae6a683&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+        "expiryTime": "2026-11-28T22:00:39.234Z",
+        "sourceType": "file",
+        "localPath": "/notion-assets/CG-Movie-Production-Pipeline/67f54e4fb2134f4295a7a6158b691c78.png"
+      }
+    },
+    {
+      "id": "76cc07d8-8a4e-4d12-a02b-cc2e85a7be93",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "http://www.alibabapictures.com/simp/0-home.html",
+          "href": "http://www.alibabapictures.com/simp/0-home.html",
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ba0794bb-84fc-4580-9d83-df16bf18627e",
+      "type": "image",
+      "caption": [],
+      "media": {
+        "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/1b530595-7830-4cf7-9677-b857f4743850/c87f6e0f-2218-475c-98f9-3b8b1d51c0d6/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB466SGK7JBUC%2F20261128%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261128T210039Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjECsaCXVzLXdlc3QtMiJHMEUCIDxk8%2Fdc%2BT7%2BxIP0aaQJbYMN4ka8Xv5narUq6SK8HMBUAiEA4Gn0z4eJA9zcEcu5BmU7VNQsi%2BsJF73FdCQqhUX7PIQqiAQI9P%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw2Mzc0MjMxODM4MDUiDOA85fSs33pnIJdRnSrcAxaWTFErO7Ut2YfYUQLIPQMUB%2FUIUu0Osz8MlerGMWKVfqaPXgkbYEaNn0h%2FMTSTz49Qnf5JeRHbob05yoCbKgH0nMEfL%2FtJMysLUmx%2F5qVq%2BAFcxWwBgkkqZShAwNB2E74o%2BDKj6OG0l%2B4jE%2BPybQ61i4zE%2F%2BKrpgMB3RVPD%2F0PLyx2PooQTFyy2mUfb91BQz7g%2BFibBQOoXiyr9S1mAy14jAvNnJimkExtL8OKfcO3tDmD378BqV4s5nzvzP11%2BpQfaD3xQZtFo3xlnVZdsmkIamhF%2FUSJ5M0cMdg8l55EzuIC1%2B6VTHcDskRWZmTVXpjssU6%2FyF7sE4Q14EFfOGzXGzxMSsQwLNbp%2B%2BdB42nY6E15NRDtiDc6TJ4eMEAWAOemAMwXh18AflYh7m3LGD2LUYQ9oRrZBqQ5gq%2B52lMkBddCUp6Z%2BRVyf5pPxC3d%2BZ2EawUsyjg7hsU5BH2JUmjSDf87x%2FvjxBPhCsRna390bmfbVfvmBIjqbPV%2B3Vgi1h%2FrCl3FQnQZT4mENOvmrDcT%2FqYAf%2ForPHVIqMjzYXHj6aIsME0ab2RKAfuitQe2s%2BA%2FiwxrfzEcRnRlsp%2FBE5yse09zKaQGOneTPbdBEGfyny7%2B87lQMe9Jzu3qMI%2FJrNgGOqUBAV1eo6sTw7fr5K1l6LX6MVxanBviT65F9mjPzMXfC%2FoEadQxWDY5u%2BBhnWM4mwP2HN2MRIFaMJ%2F6xeREcOXq4luTuA4NMVudCjetlNqBpw3tJLmJ5C5rKwZ6dPhJtLOdA5I%2By%2BOzagEDUQbrQKiS2R88KHznSCnJ%2BAIflJFaXP0torDXm6SaXxp5Xep3JaVFKb1pIzqtOVuA1VQT5RbapZzqJFBO&X-Amz-Signature=d0ecaf3e685684e0f9cc0e49efaa8bf19a7e028f3d7bbedc49acdebaadc3506a&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+        "expiryTime": "2026-11-28T22:00:39.265Z",
+        "sourceType": "file",
+        "localPath": "/notion-assets/CG-Movie-Production-Pipeline/ba0794bb84fc45809d83df16bf18627e.png"
+      }
+    },
+    {
+      "id": "e0a09ba4-d4fa-42a2-8fb0-e0c3ad3e5c8d",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "https://versatile.media/",
+          "href": "https://versatile.media/",
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "49a6508e-471a-4d9b-b9f1-082d8e6f9f4c",
+      "type": "image",
+      "caption": [],
+      "media": {
+        "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/1b530595-7830-4cf7-9677-b857f4743850/f67db660-be7a-4212-8efb-3bf52f1ef159/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB466SGK7JBUC%2F20261128%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261128T210039Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjECsaCXVzLXdlc3QtMiJHMEUCIDxk8%2Fdc%2BT7%2BxIP0aaQJbYMN4ka8Xv5narUq6SK8HMBUAiEA4Gn0z4eJA9zcEcu5BmU7VNQsi%2BsJF73FdCQqhUX7PIQqiAQI9P%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw2Mzc0MjMxODM4MDUiDOA85fSs33pnIJdRnSrcAxaWTFErO7Ut2YfYUQLIPQMUB%2FUIUu0Osz8MlerGMWKVfqaPXgkbYEaNn0h%2FMTSTz49Qnf5JeRHbob05yoCbKgH0nMEfL%2FtJMysLUmx%2F5qVq%2BAFcxWwBgkkqZShAwNB2E74o%2BDKj6OG0l%2B4jE%2BPybQ61i4zE%2F%2BKrpgMB3RVPD%2F0PLyx2PooQTFyy2mUfb91BQz7g%2BFibBQOoXiyr9S1mAy14jAvNnJimkExtL8OKfcO3tDmD378BqV4s5nzvzP11%2BpQfaD3xQZtFo3xlnVZdsmkIamhF%2FUSJ5M0cMdg8l55EzuIC1%2B6VTHcDskRWZmTVXpjssU6%2FyF7sE4Q14EFfOGzXGzxMSsQwLNbp%2B%2BdB42nY6E15NRDtiDc6TJ4eMEAWAOemAMwXh18AflYh7m3LGD2LUYQ9oRrZBqQ5gq%2B52lMkBddCUp6Z%2BRVyf5pPxC3d%2BZ2EawUsyjg7hsU5BH2JUmjSDf87x%2FvjxBPhCsRna390bmfbVfvmBIjqbPV%2B3Vgi1h%2FrCl3FQnQZT4mENOvmrDcT%2FqYAf%2ForPHVIqMjzYXHj6aIsME0ab2RKAfuitQe2s%2BA%2FiwxrfzEcRnRlsp%2FBE5yse09zKaQGOneTPbdBEGfyny7%2B87lQMe9Jzu3qMI%2FJrNgGOqUBAV1eo6sTw7fr5K1l6LX6MVxanBviT65F9mjPzMXfC%2FoEadQxWDY5u%2BBhnWM4mwP2HN2MRIFaMJ%2F6xeREcOXq4luTuA4NMVudCjetlNqBpw3tJLmJ5C5rKwZ6dPhJtLOdA5I%2By%2BOzagEDUQbrQKiS2R88KHznSCnJ%2BAIflJFaXP0torDXm6SaXxp5Xep3JaVFKb1pIzqtOVuA1VQT5RbapZzqJFBO&X-Amz-Signature=55274578f25e40cbfdfa674ef1be07187435d95dd145435a34b47bf0e8abb234&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+        "expiryTime": "2026-11-28T22:00:39.265Z",
+        "sourceType": "file",
+        "localPath": "/notion-assets/CG-Movie-Production-Pipeline/49a6508e471a4d9bb9f1082d8e6f9f4c.png"
+      }
+    },
+    {
+      "id": "60bd628d-150d-4225-bbf7-1889eb6a3040",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "https://www.timeaxis.com.cn/",
+          "href": "https://www.timeaxis.com.cn/",
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "3c705a84-5e55-45ff-bafc-f147936783ae",
+      "type": "paragraph",
+      "color": "default",
+      "richText": []
+    },
+    {
+      "id": "ac5b626b-4eff-487c-af3d-5bfa76fb0ab7",
+      "type": "paragraph",
+      "color": "default",
+      "richText": []
+    },
+    {
+      "id": "7c3f1641-46d3-403d-9887-fa51a07212c5",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Virtual Production System",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "67a451f9-9f28-4425-837c-21096e87f8e7",
+      "type": "image",
+      "caption": [],
+      "media": {
+        "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/1b530595-7830-4cf7-9677-b857f4743850/f8b52212-61ae-45ed-8de2-660252b74d47/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB466SGK7JBUC%2F20261128%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261128T210039Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjECsaCXVzLXdlc3QtMiJHMEUCIDxk8%2Fdc%2BT7%2BxIP0aaQJbYMN4ka8Xv5narUq6SK8HMBUAiEA4Gn0z4eJA9zcEcu5BmU7VNQsi%2BsJF73FdCQqhUX7PIQqiAQI9P%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw2Mzc0MjMxODM4MDUiDOA85fSs33pnIJdRnSrcAxaWTFErO7Ut2YfYUQLIPQMUB%2FUIUu0Osz8MlerGMWKVfqaPXgkbYEaNn0h%2FMTSTz49Qnf5JeRHbob05yoCbKgH0nMEfL%2FtJMysLUmx%2F5qVq%2BAFcxWwBgkkqZShAwNB2E74o%2BDKj6OG0l%2B4jE%2BPybQ61i4zE%2F%2BKrpgMB3RVPD%2F0PLyx2PooQTFyy2mUfb91BQz7g%2BFibBQOoXiyr9S1mAy14jAvNnJimkExtL8OKfcO3tDmD378BqV4s5nzvzP11%2BpQfaD3xQZtFo3xlnVZdsmkIamhF%2FUSJ5M0cMdg8l55EzuIC1%2B6VTHcDskRWZmTVXpjssU6%2FyF7sE4Q14EFfOGzXGzxMSsQwLNbp%2B%2BdB42nY6E15NRDtiDc6TJ4eMEAWAOemAMwXh18AflYh7m3LGD2LUYQ9oRrZBqQ5gq%2B52lMkBddCUp6Z%2BRVyf5pPxC3d%2BZ2EawUsyjg7hsU5BH2JUmjSDf87x%2FvjxBPhCsRna390bmfbVfvmBIjqbPV%2B3Vgi1h%2FrCl3FQnQZT4mENOvmrDcT%2FqYAf%2ForPHVIqMjzYXHj6aIsME0ab2RKAfuitQe2s%2BA%2FiwxrfzEcRnRlsp%2FBE5yse09zKaQGOneTPbdBEGfyny7%2B87lQMe9Jzu3qMI%2FJrNgGOqUBAV1eo6sTw7fr5K1l6LX6MVxanBviT65F9mjPzMXfC%2FoEadQxWDY5u%2BBhnWM4mwP2HN2MRIFaMJ%2F6xeREcOXq4luTuA4NMVudCjetlNqBpw3tJLmJ5C5rKwZ6dPhJtLOdA5I%2By%2BOzagEDUQbrQKiS2R88KHznSCnJ%2BAIflJFaXP0torDXm6SaXxp5Xep3JaVFKb1pIzqtOVuA1VQT5RbapZzqJFBO&X-Amz-Signature=7c1b75af2f4d420484aae1253cce348f9a0b21a91025288f5a7efe7bea249ca4&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+        "expiryTime": "2026-11-28T22:00:39.265Z",
+        "sourceType": "file",
+        "localPath": "/notion-assets/CG-Movie-Production-Pipeline/67a451f99f284425837c21096e87f8e7.png"
+      }
+    },
+    {
+      "id": "c71daf43-9a5c-49fc-8278-5099712c73f6",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "https://optitrack.com/",
+          "href": "https://optitrack.com/",
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d455a4d2-febc-4b59-8500-890be5564007",
+      "type": "image",
+      "caption": [],
+      "media": {
+        "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/1b530595-7830-4cf7-9677-b857f4743850/e13513b1-1774-41db-b74e-4bdaee43ac28/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB466SGK7JBUC%2F20261128%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261128T210039Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjECsaCXVzLXdlc3QtMiJHMEUCIDxk8%2Fdc%2BT7%2BxIP0aaQJbYMN4ka8Xv5narUq6SK8HMBUAiEA4Gn0z4eJA9zcEcu5BmU7VNQsi%2BsJF73FdCQqhUX7PIQqiAQI9P%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw2Mzc0MjMxODM4MDUiDOA85fSs33pnIJdRnSrcAxaWTFErO7Ut2YfYUQLIPQMUB%2FUIUu0Osz8MlerGMWKVfqaPXgkbYEaNn0h%2FMTSTz49Qnf5JeRHbob05yoCbKgH0nMEfL%2FtJMysLUmx%2F5qVq%2BAFcxWwBgkkqZShAwNB2E74o%2BDKj6OG0l%2B4jE%2BPybQ61i4zE%2F%2BKrpgMB3RVPD%2F0PLyx2PooQTFyy2mUfb91BQz7g%2BFibBQOoXiyr9S1mAy14jAvNnJimkExtL8OKfcO3tDmD378BqV4s5nzvzP11%2BpQfaD3xQZtFo3xlnVZdsmkIamhF%2FUSJ5M0cMdg8l55EzuIC1%2B6VTHcDskRWZmTVXpjssU6%2FyF7sE4Q14EFfOGzXGzxMSsQwLNbp%2B%2BdB42nY6E15NRDtiDc6TJ4eMEAWAOemAMwXh18AflYh7m3LGD2LUYQ9oRrZBqQ5gq%2B52lMkBddCUp6Z%2BRVyf5pPxC3d%2BZ2EawUsyjg7hsU5BH2JUmjSDf87x%2FvjxBPhCsRna390bmfbVfvmBIjqbPV%2B3Vgi1h%2FrCl3FQnQZT4mENOvmrDcT%2FqYAf%2ForPHVIqMjzYXHj6aIsME0ab2RKAfuitQe2s%2BA%2FiwxrfzEcRnRlsp%2FBE5yse09zKaQGOneTPbdBEGfyny7%2B87lQMe9Jzu3qMI%2FJrNgGOqUBAV1eo6sTw7fr5K1l6LX6MVxanBviT65F9mjPzMXfC%2FoEadQxWDY5u%2BBhnWM4mwP2HN2MRIFaMJ%2F6xeREcOXq4luTuA4NMVudCjetlNqBpw3tJLmJ5C5rKwZ6dPhJtLOdA5I%2By%2BOzagEDUQbrQKiS2R88KHznSCnJ%2BAIflJFaXP0torDXm6SaXxp5Xep3JaVFKb1pIzqtOVuA1VQT5RbapZzqJFBO&X-Amz-Signature=2badd8d63c90ae466edd22e8c34c02148b802616a49c83441147961434d4dab7&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+        "expiryTime": "2026-11-28T22:00:39.266Z",
+        "sourceType": "file",
+        "localPath": "/notion-assets/CG-Movie-Production-Pipeline/d455a4d2febc4b598500890be5564007.png"
+      }
+    },
+    {
+      "id": "4830f335-25c2-495d-af0b-7c6208b702d5",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "https://www.vicon.com/wp-content/uploads/2023/06/Vicon-Virtual-Production-2023-.pdf",
+          "href": "https://www.vicon.com/wp-content/uploads/2023/06/Vicon-Virtual-Production-2023-.pdf",
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fa17f39c-f247-41d1-b19b-a14a0b41e3cb",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Car Chase Shot",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "2c63eaaf-c41a-48ad-87cc-512a86eb4cbe",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Intern Team for Crash Simulation",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cdeecee7-8892-4f0d-89cd-328d8443877f",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "【虚拟制片】LED棚怎么拍悬崖翻车戏？屏幕被撞预警！_哔哩哔哩_bilibili",
+          "href": "https://www.bilibili.com/video/BV1PP4y137Pc/?spm_id_from=333.999.0.0&vd_source=af91706b572a7b45b521eb287e0dbcee",
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fc2516f3-5763-4a94-a300-cd3abfd46f8c",
+      "type": "paragraph",
+      "color": "default",
+      "richText": []
+    },
+    {
+      "id": "d3d4bbc5-eda7-412b-816e-091677c97856",
+      "type": "heading_1",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "VFX ",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "21d1ef52-3716-46ee-aaa4-6eb916e7c013",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Out Sourcing",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "47da8cd8-a0a7-436b-bbef-c326b3854080",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Oversea",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "a1adc847-e9d1-44c6-93fd-48b6b22a7c40",
+      "type": "image",
+      "caption": [],
+      "media": {
+        "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/1b530595-7830-4cf7-9677-b857f4743850/a8df169e-9b2f-4a34-9c9b-2bd4f8d838de/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB466SGK7JBUC%2F20261128%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261128T210039Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjECsaCXVzLXdlc3QtMiJHMEUCIDxk8%2Fdc%2BT7%2BxIP0aaQJbYMN4ka8Xv5narUq6SK8HMBUAiEA4Gn0z4eJA9zcEcu5BmU7VNQsi%2BsJF73FdCQqhUX7PIQqiAQI9P%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw2Mzc0MjMxODM4MDUiDOA85fSs33pnIJdRnSrcAxaWTFErO7Ut2YfYUQLIPQMUB%2FUIUu0Osz8MlerGMWKVfqaPXgkbYEaNn0h%2FMTSTz49Qnf5JeRHbob05yoCbKgH0nMEfL%2FtJMysLUmx%2F5qVq%2BAFcxWwBgkkqZShAwNB2E74o%2BDKj6OG0l%2B4jE%2BPybQ61i4zE%2F%2BKrpgMB3RVPD%2F0PLyx2PooQTFyy2mUfb91BQz7g%2BFibBQOoXiyr9S1mAy14jAvNnJimkExtL8OKfcO3tDmD378BqV4s5nzvzP11%2BpQfaD3xQZtFo3xlnVZdsmkIamhF%2FUSJ5M0cMdg8l55EzuIC1%2B6VTHcDskRWZmTVXpjssU6%2FyF7sE4Q14EFfOGzXGzxMSsQwLNbp%2B%2BdB42nY6E15NRDtiDc6TJ4eMEAWAOemAMwXh18AflYh7m3LGD2LUYQ9oRrZBqQ5gq%2B52lMkBddCUp6Z%2BRVyf5pPxC3d%2BZ2EawUsyjg7hsU5BH2JUmjSDf87x%2FvjxBPhCsRna390bmfbVfvmBIjqbPV%2B3Vgi1h%2FrCl3FQnQZT4mENOvmrDcT%2FqYAf%2ForPHVIqMjzYXHj6aIsME0ab2RKAfuitQe2s%2BA%2FiwxrfzEcRnRlsp%2FBE5yse09zKaQGOneTPbdBEGfyny7%2B87lQMe9Jzu3qMI%2FJrNgGOqUBAV1eo6sTw7fr5K1l6LX6MVxanBviT65F9mjPzMXfC%2FoEadQxWDY5u%2BBhnWM4mwP2HN2MRIFaMJ%2F6xeREcOXq4luTuA4NMVudCjetlNqBpw3tJLmJ5C5rKwZ6dPhJtLOdA5I%2By%2BOzagEDUQbrQKiS2R88KHznSCnJ%2BAIflJFaXP0torDXm6SaXxp5Xep3JaVFKb1pIzqtOVuA1VQT5RbapZzqJFBO&X-Amz-Signature=2259a2ee16795dd9c72b7bca6e24e2e55250bc33c3362181da633fcd11980644&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+        "expiryTime": "2026-11-28T22:00:39.266Z",
+        "sourceType": "file",
+        "localPath": "/notion-assets/CG-Movie-Production-Pipeline/a1adc847e9d144c693fd48b6b22a7c40.png"
+      }
+    },
+    {
+      "id": "c5056f70-bff1-4df1-90a6-dd1525dd95f5",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "https://www.wetafx.co.nz/",
+          "href": "https://www.wetafx.co.nz/",
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f4dae2fd-72bd-49ac-87b1-7c9a6413b92e",
+      "type": "image",
+      "caption": [],
+      "media": {
+        "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/1b530595-7830-4cf7-9677-b857f4743850/4138924a-a301-4df2-8200-3c4ce943b417/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB466SGK7JBUC%2F20261128%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261128T210039Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjECsaCXVzLXdlc3QtMiJHMEUCIDxk8%2Fdc%2BT7%2BxIP0aaQJbYMN4ka8Xv5narUq6SK8HMBUAiEA4Gn0z4eJA9zcEcu5BmU7VNQsi%2BsJF73FdCQqhUX7PIQqiAQI9P%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw2Mzc0MjMxODM4MDUiDOA85fSs33pnIJdRnSrcAxaWTFErO7Ut2YfYUQLIPQMUB%2FUIUu0Osz8MlerGMWKVfqaPXgkbYEaNn0h%2FMTSTz49Qnf5JeRHbob05yoCbKgH0nMEfL%2FtJMysLUmx%2F5qVq%2BAFcxWwBgkkqZShAwNB2E74o%2BDKj6OG0l%2B4jE%2BPybQ61i4zE%2F%2BKrpgMB3RVPD%2F0PLyx2PooQTFyy2mUfb91BQz7g%2BFibBQOoXiyr9S1mAy14jAvNnJimkExtL8OKfcO3tDmD378BqV4s5nzvzP11%2BpQfaD3xQZtFo3xlnVZdsmkIamhF%2FUSJ5M0cMdg8l55EzuIC1%2B6VTHcDskRWZmTVXpjssU6%2FyF7sE4Q14EFfOGzXGzxMSsQwLNbp%2B%2BdB42nY6E15NRDtiDc6TJ4eMEAWAOemAMwXh18AflYh7m3LGD2LUYQ9oRrZBqQ5gq%2B52lMkBddCUp6Z%2BRVyf5pPxC3d%2BZ2EawUsyjg7hsU5BH2JUmjSDf87x%2FvjxBPhCsRna390bmfbVfvmBIjqbPV%2B3Vgi1h%2FrCl3FQnQZT4mENOvmrDcT%2FqYAf%2ForPHVIqMjzYXHj6aIsME0ab2RKAfuitQe2s%2BA%2FiwxrfzEcRnRlsp%2FBE5yse09zKaQGOneTPbdBEGfyny7%2B87lQMe9Jzu3qMI%2FJrNgGOqUBAV1eo6sTw7fr5K1l6LX6MVxanBviT65F9mjPzMXfC%2FoEadQxWDY5u%2BBhnWM4mwP2HN2MRIFaMJ%2F6xeREcOXq4luTuA4NMVudCjetlNqBpw3tJLmJ5C5rKwZ6dPhJtLOdA5I%2By%2BOzagEDUQbrQKiS2R88KHznSCnJ%2BAIflJFaXP0torDXm6SaXxp5Xep3JaVFKb1pIzqtOVuA1VQT5RbapZzqJFBO&X-Amz-Signature=bcee5f2478e9deae82b795a28099a411ef46388557c9f793f5dff8ec3fdf3c57&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+        "expiryTime": "2026-11-28T22:00:39.266Z",
+        "sourceType": "file",
+        "localPath": "/notion-assets/CG-Movie-Production-Pipeline/f4dae2fd72bd49ac87b17c9a6413b92e.png"
+      }
+    },
+    {
+      "id": "2fcee28c-08f9-4367-88f6-25fc6c2fe3fe",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "https://www.dneg.com/",
+          "href": "https://www.dneg.com/",
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "862a4ce2-3600-46d8-bec0-9e9ec5d2ab32",
+      "type": "paragraph",
+      "color": "default",
+      "richText": []
+    },
+    {
+      "id": "12c362eb-e771-4881-aabd-f51adbc41d0c",
+      "type": "image",
+      "caption": [],
+      "media": {
+        "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/1b530595-7830-4cf7-9677-b857f4743850/9f97f0f5-da9c-4c9e-84de-5ae66dc2fa98/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB466SGK7JBUC%2F20261128%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261128T210039Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjECsaCXVzLXdlc3QtMiJHMEUCIDxk8%2Fdc%2BT7%2BxIP0aaQJbYMN4ka8Xv5narUq6SK8HMBUAiEA4Gn0z4eJA9zcEcu5BmU7VNQsi%2BsJF73FdCQqhUX7PIQqiAQI9P%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw2Mzc0MjMxODM4MDUiDOA85fSs33pnIJdRnSrcAxaWTFErO7Ut2YfYUQLIPQMUB%2FUIUu0Osz8MlerGMWKVfqaPXgkbYEaNn0h%2FMTSTz49Qnf5JeRHbob05yoCbKgH0nMEfL%2FtJMysLUmx%2F5qVq%2BAFcxWwBgkkqZShAwNB2E74o%2BDKj6OG0l%2B4jE%2BPybQ61i4zE%2F%2BKrpgMB3RVPD%2F0PLyx2PooQTFyy2mUfb91BQz7g%2BFibBQOoXiyr9S1mAy14jAvNnJimkExtL8OKfcO3tDmD378BqV4s5nzvzP11%2BpQfaD3xQZtFo3xlnVZdsmkIamhF%2FUSJ5M0cMdg8l55EzuIC1%2B6VTHcDskRWZmTVXpjssU6%2FyF7sE4Q14EFfOGzXGzxMSsQwLNbp%2B%2BdB42nY6E15NRDtiDc6TJ4eMEAWAOemAMwXh18AflYh7m3LGD2LUYQ9oRrZBqQ5gq%2B52lMkBddCUp6Z%2BRVyf5pPxC3d%2BZ2EawUsyjg7hsU5BH2JUmjSDf87x%2FvjxBPhCsRna390bmfbVfvmBIjqbPV%2B3Vgi1h%2FrCl3FQnQZT4mENOvmrDcT%2FqYAf%2ForPHVIqMjzYXHj6aIsME0ab2RKAfuitQe2s%2BA%2FiwxrfzEcRnRlsp%2FBE5yse09zKaQGOneTPbdBEGfyny7%2B87lQMe9Jzu3qMI%2FJrNgGOqUBAV1eo6sTw7fr5K1l6LX6MVxanBviT65F9mjPzMXfC%2FoEadQxWDY5u%2BBhnWM4mwP2HN2MRIFaMJ%2F6xeREcOXq4luTuA4NMVudCjetlNqBpw3tJLmJ5C5rKwZ6dPhJtLOdA5I%2By%2BOzagEDUQbrQKiS2R88KHznSCnJ%2BAIflJFaXP0torDXm6SaXxp5Xep3JaVFKb1pIzqtOVuA1VQT5RbapZzqJFBO&X-Amz-Signature=01ded7daab656ff19fbd4415ac7823f9ec1f11374b110771d7454248eab209b9&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+        "expiryTime": "2026-11-28T22:00:39.266Z",
+        "sourceType": "file",
+        "localPath": "/notion-assets/CG-Movie-Production-Pipeline/12c362ebe7714881aabdf51adbc41d0c.png"
+      }
+    },
+    {
+      "id": "6b7cff9f-9635-4e11-8bff-47bd316ce674",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "https://digitaldomain.com/",
+          "href": "https://digitaldomain.com/",
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4b3bb9ab-ab69-4b14-866b-2119488cdfaa",
+      "type": "paragraph",
+      "color": "default",
+      "richText": []
+    },
+    {
+      "id": "65ff236d-9f96-4b59-8c02-a6237efa40b3",
+      "type": "heading_1",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Lighting",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "0d2911f3-d203-44ab-970c-b7853224c0f2",
+      "type": "paragraph",
+      "color": "default",
+      "richText": []
+    },
+    {
+      "id": "739340c8-89e6-4ec4-aa90-15e906449cd4",
+      "type": "heading_1",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Rendering",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "f22d23bf-e95a-4241-88d1-c3a14646a41d",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Real Time Render / Traditional Render ?",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "737ddd57-0be4-4f07-8217-b27cae24b070",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Real Time Render ",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "f8ca2d6a-1966-4465-bf5f-0e4213fe5140",
+      "type": "image",
+      "caption": [],
+      "media": {
+        "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/1b530595-7830-4cf7-9677-b857f4743850/7e876cab-a09f-40fb-8c40-157fad0241c4/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB466SGK7JBUC%2F20261128%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261128T210039Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjECsaCXVzLXdlc3QtMiJHMEUCIDxk8%2Fdc%2BT7%2BxIP0aaQJbYMN4ka8Xv5narUq6SK8HMBUAiEA4Gn0z4eJA9zcEcu5BmU7VNQsi%2BsJF73FdCQqhUX7PIQqiAQI9P%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw2Mzc0MjMxODM4MDUiDOA85fSs33pnIJdRnSrcAxaWTFErO7Ut2YfYUQLIPQMUB%2FUIUu0Osz8MlerGMWKVfqaPXgkbYEaNn0h%2FMTSTz49Qnf5JeRHbob05yoCbKgH0nMEfL%2FtJMysLUmx%2F5qVq%2BAFcxWwBgkkqZShAwNB2E74o%2BDKj6OG0l%2B4jE%2BPybQ61i4zE%2F%2BKrpgMB3RVPD%2F0PLyx2PooQTFyy2mUfb91BQz7g%2BFibBQOoXiyr9S1mAy14jAvNnJimkExtL8OKfcO3tDmD378BqV4s5nzvzP11%2BpQfaD3xQZtFo3xlnVZdsmkIamhF%2FUSJ5M0cMdg8l55EzuIC1%2B6VTHcDskRWZmTVXpjssU6%2FyF7sE4Q14EFfOGzXGzxMSsQwLNbp%2B%2BdB42nY6E15NRDtiDc6TJ4eMEAWAOemAMwXh18AflYh7m3LGD2LUYQ9oRrZBqQ5gq%2B52lMkBddCUp6Z%2BRVyf5pPxC3d%2BZ2EawUsyjg7hsU5BH2JUmjSDf87x%2FvjxBPhCsRna390bmfbVfvmBIjqbPV%2B3Vgi1h%2FrCl3FQnQZT4mENOvmrDcT%2FqYAf%2ForPHVIqMjzYXHj6aIsME0ab2RKAfuitQe2s%2BA%2FiwxrfzEcRnRlsp%2FBE5yse09zKaQGOneTPbdBEGfyny7%2B87lQMe9Jzu3qMI%2FJrNgGOqUBAV1eo6sTw7fr5K1l6LX6MVxanBviT65F9mjPzMXfC%2FoEadQxWDY5u%2BBhnWM4mwP2HN2MRIFaMJ%2F6xeREcOXq4luTuA4NMVudCjetlNqBpw3tJLmJ5C5rKwZ6dPhJtLOdA5I%2By%2BOzagEDUQbrQKiS2R88KHznSCnJ%2BAIflJFaXP0torDXm6SaXxp5Xep3JaVFKb1pIzqtOVuA1VQT5RbapZzqJFBO&X-Amz-Signature=f239a0503aa09194029ee5c32da69dc0414e8fce419830803804bf741f19f290&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+        "expiryTime": "2026-11-28T22:00:39.304Z",
+        "sourceType": "file",
+        "localPath": "/notion-assets/CG-Movie-Production-Pipeline/f8ca2d6a19664465bf5f0e4213fe5140.png"
+      }
+    },
+    {
+      "id": "33b4a5db-26ed-4e41-9b85-1f4d41dc7ae8",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Traditional Render",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "ebdb5c27-7439-489a-afb5-fc1d390f64ac",
+      "type": "image",
+      "caption": [],
+      "media": {
+        "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/1b530595-7830-4cf7-9677-b857f4743850/718d6bb9-9cd1-42bf-9af5-baa1869bab98/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB466SGK7JBUC%2F20261128%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261128T210039Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjECsaCXVzLXdlc3QtMiJHMEUCIDxk8%2Fdc%2BT7%2BxIP0aaQJbYMN4ka8Xv5narUq6SK8HMBUAiEA4Gn0z4eJA9zcEcu5BmU7VNQsi%2BsJF73FdCQqhUX7PIQqiAQI9P%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw2Mzc0MjMxODM4MDUiDOA85fSs33pnIJdRnSrcAxaWTFErO7Ut2YfYUQLIPQMUB%2FUIUu0Osz8MlerGMWKVfqaPXgkbYEaNn0h%2FMTSTz49Qnf5JeRHbob05yoCbKgH0nMEfL%2FtJMysLUmx%2F5qVq%2BAFcxWwBgkkqZShAwNB2E74o%2BDKj6OG0l%2B4jE%2BPybQ61i4zE%2F%2BKrpgMB3RVPD%2F0PLyx2PooQTFyy2mUfb91BQz7g%2BFibBQOoXiyr9S1mAy14jAvNnJimkExtL8OKfcO3tDmD378BqV4s5nzvzP11%2BpQfaD3xQZtFo3xlnVZdsmkIamhF%2FUSJ5M0cMdg8l55EzuIC1%2B6VTHcDskRWZmTVXpjssU6%2FyF7sE4Q14EFfOGzXGzxMSsQwLNbp%2B%2BdB42nY6E15NRDtiDc6TJ4eMEAWAOemAMwXh18AflYh7m3LGD2LUYQ9oRrZBqQ5gq%2B52lMkBddCUp6Z%2BRVyf5pPxC3d%2BZ2EawUsyjg7hsU5BH2JUmjSDf87x%2FvjxBPhCsRna390bmfbVfvmBIjqbPV%2B3Vgi1h%2FrCl3FQnQZT4mENOvmrDcT%2FqYAf%2ForPHVIqMjzYXHj6aIsME0ab2RKAfuitQe2s%2BA%2FiwxrfzEcRnRlsp%2FBE5yse09zKaQGOneTPbdBEGfyny7%2B87lQMe9Jzu3qMI%2FJrNgGOqUBAV1eo6sTw7fr5K1l6LX6MVxanBviT65F9mjPzMXfC%2FoEadQxWDY5u%2BBhnWM4mwP2HN2MRIFaMJ%2F6xeREcOXq4luTuA4NMVudCjetlNqBpw3tJLmJ5C5rKwZ6dPhJtLOdA5I%2By%2BOzagEDUQbrQKiS2R88KHznSCnJ%2BAIflJFaXP0torDXm6SaXxp5Xep3JaVFKb1pIzqtOVuA1VQT5RbapZzqJFBO&X-Amz-Signature=72fd4aaccc12322d3976ec02ca0b98cce4ee6bcb66f4fe4d9646bb348e54b53b&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+        "expiryTime": "2026-11-28T22:00:39.304Z",
+        "sourceType": "file",
+        "localPath": "/notion-assets/CG-Movie-Production-Pipeline/ebdb5c277439489aafb5fc1d390f64ac.png"
+      }
+    },
+    {
+      "id": "c37e390c-d608-468a-8057-f81e06915ce2",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "https://renderman.pixar.com/",
+          "href": "https://renderman.pixar.com/",
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c802614d-785d-4d84-8c0a-d1350164384e",
+      "type": "image",
+      "caption": [],
+      "media": {
+        "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/1b530595-7830-4cf7-9677-b857f4743850/1391b918-b544-4b69-9c9b-725fdd245569/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB466SGK7JBUC%2F20261128%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261128T210039Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjECsaCXVzLXdlc3QtMiJHMEUCIDxk8%2Fdc%2BT7%2BxIP0aaQJbYMN4ka8Xv5narUq6SK8HMBUAiEA4Gn0z4eJA9zcEcu5BmU7VNQsi%2BsJF73FdCQqhUX7PIQqiAQI9P%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw2Mzc0MjMxODM4MDUiDOA85fSs33pnIJdRnSrcAxaWTFErO7Ut2YfYUQLIPQMUB%2FUIUu0Osz8MlerGMWKVfqaPXgkbYEaNn0h%2FMTSTz49Qnf5JeRHbob05yoCbKgH0nMEfL%2FtJMysLUmx%2F5qVq%2BAFcxWwBgkkqZShAwNB2E74o%2BDKj6OG0l%2B4jE%2BPybQ61i4zE%2F%2BKrpgMB3RVPD%2F0PLyx2PooQTFyy2mUfb91BQz7g%2BFibBQOoXiyr9S1mAy14jAvNnJimkExtL8OKfcO3tDmD378BqV4s5nzvzP11%2BpQfaD3xQZtFo3xlnVZdsmkIamhF%2FUSJ5M0cMdg8l55EzuIC1%2B6VTHcDskRWZmTVXpjssU6%2FyF7sE4Q14EFfOGzXGzxMSsQwLNbp%2B%2BdB42nY6E15NRDtiDc6TJ4eMEAWAOemAMwXh18AflYh7m3LGD2LUYQ9oRrZBqQ5gq%2B52lMkBddCUp6Z%2BRVyf5pPxC3d%2BZ2EawUsyjg7hsU5BH2JUmjSDf87x%2FvjxBPhCsRna390bmfbVfvmBIjqbPV%2B3Vgi1h%2FrCl3FQnQZT4mENOvmrDcT%2FqYAf%2ForPHVIqMjzYXHj6aIsME0ab2RKAfuitQe2s%2BA%2FiwxrfzEcRnRlsp%2FBE5yse09zKaQGOneTPbdBEGfyny7%2B87lQMe9Jzu3qMI%2FJrNgGOqUBAV1eo6sTw7fr5K1l6LX6MVxanBviT65F9mjPzMXfC%2FoEadQxWDY5u%2BBhnWM4mwP2HN2MRIFaMJ%2F6xeREcOXq4luTuA4NMVudCjetlNqBpw3tJLmJ5C5rKwZ6dPhJtLOdA5I%2By%2BOzagEDUQbrQKiS2R88KHznSCnJ%2BAIflJFaXP0torDXm6SaXxp5Xep3JaVFKb1pIzqtOVuA1VQT5RbapZzqJFBO&X-Amz-Signature=631a9b075208fd5d8de56c3a19e355766ac7de77507b14de632d59f586a5b743&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+        "expiryTime": "2026-11-28T22:00:39.304Z",
+        "sourceType": "file",
+        "localPath": "/notion-assets/CG-Movie-Production-Pipeline/c802614d785d4d848c0ad1350164384e.png"
+      }
+    },
+    {
+      "id": "c35668e9-85de-4496-97de-0f1ac9af098e",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "https://www.maxon.net/en/redshift",
+          "href": "https://www.maxon.net/en/redshift",
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "0979ba2b-8542-45a9-bc31-4dc72b217edd",
+      "type": "image",
+      "caption": [],
+      "media": {
+        "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/1b530595-7830-4cf7-9677-b857f4743850/fe134cc3-1002-4178-9f64-a498c7c0bb04/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB466SGK7JBUC%2F20261128%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261128T210039Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjECsaCXVzLXdlc3QtMiJHMEUCIDxk8%2Fdc%2BT7%2BxIP0aaQJbYMN4ka8Xv5narUq6SK8HMBUAiEA4Gn0z4eJA9zcEcu5BmU7VNQsi%2BsJF73FdCQqhUX7PIQqiAQI9P%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw2Mzc0MjMxODM4MDUiDOA85fSs33pnIJdRnSrcAxaWTFErO7Ut2YfYUQLIPQMUB%2FUIUu0Osz8MlerGMWKVfqaPXgkbYEaNn0h%2FMTSTz49Qnf5JeRHbob05yoCbKgH0nMEfL%2FtJMysLUmx%2F5qVq%2BAFcxWwBgkkqZShAwNB2E74o%2BDKj6OG0l%2B4jE%2BPybQ61i4zE%2F%2BKrpgMB3RVPD%2F0PLyx2PooQTFyy2mUfb91BQz7g%2BFibBQOoXiyr9S1mAy14jAvNnJimkExtL8OKfcO3tDmD378BqV4s5nzvzP11%2BpQfaD3xQZtFo3xlnVZdsmkIamhF%2FUSJ5M0cMdg8l55EzuIC1%2B6VTHcDskRWZmTVXpjssU6%2FyF7sE4Q14EFfOGzXGzxMSsQwLNbp%2B%2BdB42nY6E15NRDtiDc6TJ4eMEAWAOemAMwXh18AflYh7m3LGD2LUYQ9oRrZBqQ5gq%2B52lMkBddCUp6Z%2BRVyf5pPxC3d%2BZ2EawUsyjg7hsU5BH2JUmjSDf87x%2FvjxBPhCsRna390bmfbVfvmBIjqbPV%2B3Vgi1h%2FrCl3FQnQZT4mENOvmrDcT%2FqYAf%2ForPHVIqMjzYXHj6aIsME0ab2RKAfuitQe2s%2BA%2FiwxrfzEcRnRlsp%2FBE5yse09zKaQGOneTPbdBEGfyny7%2B87lQMe9Jzu3qMI%2FJrNgGOqUBAV1eo6sTw7fr5K1l6LX6MVxanBviT65F9mjPzMXfC%2FoEadQxWDY5u%2BBhnWM4mwP2HN2MRIFaMJ%2F6xeREcOXq4luTuA4NMVudCjetlNqBpw3tJLmJ5C5rKwZ6dPhJtLOdA5I%2By%2BOzagEDUQbrQKiS2R88KHznSCnJ%2BAIflJFaXP0torDXm6SaXxp5Xep3JaVFKb1pIzqtOVuA1VQT5RbapZzqJFBO&X-Amz-Signature=027421e4c06d301bca219c7cc3af2e840eeced0e6f059e83d235b658007b1a28&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+        "expiryTime": "2026-11-28T22:00:39.304Z",
+        "sourceType": "file",
+        "localPath": "/notion-assets/CG-Movie-Production-Pipeline/0979ba2b854245a9bc314dc72b217edd.png"
+      }
+    },
+    {
+      "id": "e2139049-a135-4233-ae9a-493e6181fd7c",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "https://arnoldrenderer.com/",
+          "href": "https://arnoldrenderer.com/",
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "100d58ef-7198-4ee2-9b99-b40e59a8c29d",
+      "type": "paragraph",
+      "color": "default",
+      "richText": []
+    },
+    {
+      "id": "9dd5857e-df2f-467b-838c-d2ef3c8b16af",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "RenderFarm",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "4db1d84e-4264-40f7-bdc9-807c0070019f",
+      "type": "image",
+      "caption": [],
+      "media": {
+        "url": "https://prod-files-secure.s3.us-west-2.amazonaws.com/1b530595-7830-4cf7-9677-b857f4743850/cb769180-2ae0-4b98-a33c-34ae906426de/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LB466SGK7JBUC%2F20261128%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20261128T210039Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjECsaCXVzLXdlc3QtMiJHMEUCIDxk8%2Fdc%2BT7%2BxIP0aaQJbYMN4ka8Xv5narUq6SK8HMBUAiEA4Gn0z4eJA9zcEcu5BmU7VNQsi%2BsJF73FdCQqhUX7PIQqiAQI9P%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgw2Mzc0MjMxODM4MDUiDOA85fSs33pnIJdRnSrcAxaWTFErO7Ut2YfYUQLIPQMUB%2FUIUu0Osz8MlerGMWKVfqaPXgkbYEaNn0h%2FMTSTz49Qnf5JeRHbob05yoCbKgH0nMEfL%2FtJMysLUmx%2F5qVq%2BAFcxWwBgkkqZShAwNB2E74o%2BDKj6OG0l%2B4jE%2BPybQ61i4zE%2F%2BKrpgMB3RVPD%2F0PLyx2PooQTFyy2mUfb91BQz7g%2BFibBQOoXiyr9S1mAy14jAvNnJimkExtL8OKfcO3tDmD378BqV4s5nzvzP11%2BpQfaD3xQZtFo3xlnVZdsmkIamhF%2FUSJ5M0cMdg8l55EzuIC1%2B6VTHcDskRWZmTVXpjssU6%2FyF7sE4Q14EFfOGzXGzxMSsQwLNbp%2B%2BdB42nY6E15NRDtiDc6TJ4eMEAWAOemAMwXh18AflYh7m3LGD2LUYQ9oRrZBqQ5gq%2B52lMkBddCUp6Z%2BRVyf5pPxC3d%2BZ2EawUsyjg7hsU5BH2JUmjSDf87x%2FvjxBPhCsRna390bmfbVfvmBIjqbPV%2B3Vgi1h%2FrCl3FQnQZT4mENOvmrDcT%2FqYAf%2ForPHVIqMjzYXHj6aIsME0ab2RKAfuitQe2s%2BA%2FiwxrfzEcRnRlsp%2FBE5yse09zKaQGOneTPbdBEGfyny7%2B87lQMe9Jzu3qMI%2FJrNgGOqUBAV1eo6sTw7fr5K1l6LX6MVxanBviT65F9mjPzMXfC%2FoEadQxWDY5u%2BBhnWM4mwP2HN2MRIFaMJ%2F6xeREcOXq4luTuA4NMVudCjetlNqBpw3tJLmJ5C5rKwZ6dPhJtLOdA5I%2By%2BOzagEDUQbrQKiS2R88KHznSCnJ%2BAIflJFaXP0torDXm6SaXxp5Xep3JaVFKb1pIzqtOVuA1VQT5RbapZzqJFBO&X-Amz-Signature=3c009ff42a32d1ecaa5e0ad8251e24e06600ff0e65f45b9eef4b85b46d65541e&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+        "expiryTime": "2026-11-28T22:00:39.304Z",
+        "sourceType": "file",
+        "localPath": "/notion-assets/CG-Movie-Production-Pipeline/4db1d84e426440f7bdc9807c0070019f.png"
+      }
+    },
+    {
+      "id": "a0582274-57b7-4945-8589-c07228a639bb",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "https://www.renderbus.com/",
+          "href": "https://www.renderbus.com/",
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    }
+  ],
+  "outboundPageIds": []
+}

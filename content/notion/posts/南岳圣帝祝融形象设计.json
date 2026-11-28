@@ -1,0 +1,2527 @@
+{
+  "meta": {
+    "slug": "南岳圣帝祝融形象设计",
+    "title": "南岳圣帝祝融形象设计",
+    "date": "2025-08-08",
+    "updated": "2026-11-28",
+    "category": "概念艺术",
+    "tags": [
+      "角色设定"
+    ],
+    "summary": "古神祝融 一、历史典籍中的祝融形象考据： 📖 出处汇总： 典籍 描述 《山海经·大荒北经》 “祝融司南方之火。” 《淮南子·天文训》 “祝融为火正，御南方之火。” 《左传》 有“祝融氏之子吴回，为高辛氏火正”的记载。 《礼记·月令》 夏季主神为“祝融”，掌管火与南方。 祝融常被…",
+    "readingTime": 5,
+    "notionPageId": "249d82e7-4ed2-804a-a933-c895b9f3204a",
+    "notionUrl": "https://app.notion.com/p/249d82e74ed2804aa933c895b9f3204a",
+    "relativePath": "notion:249d82e7-4ed2-804a-a933-c895b9f3204a"
+  },
+  "blocks": [
+    {
+      "id": "249d82e7-4ed2-8035-adfd-ef38ed3de8da",
+      "type": "heading_1",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "古神祝融",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "249d82e7-4ed2-80c1-88b8-ed4f71cad252",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "一、历史典籍中的祝融形象考据：",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "249d82e7-4ed2-80cb-b569-fa48453a0b73",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "📖 出处汇总：",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "249d82e7-4ed2-805e-bda7-c9f4be7d0ff8",
+      "type": "table",
+      "tableWidth": 2,
+      "hasColumnHeader": true,
+      "hasRowHeader": false,
+      "children": [
+        {
+          "id": "249d82e7-4ed2-80be-88e5-c63f11a48ca5",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "典籍",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "描述",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "249d82e7-4ed2-807c-87eb-c199dd2e1989",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "《山海经·大荒北经》",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "“祝融司南方之火。”",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "249d82e7-4ed2-80ff-bb25-dcce9f2c369a",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "《淮南子·天文训》",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "“祝融为火正，御南方之火。”",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "249d82e7-4ed2-80cd-9b35-c9559b3d77b5",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "《左传》",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "有“祝融氏之子吴回，为高辛氏火正”的记载。",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "249d82e7-4ed2-8077-9ae4-e81a7bd6e3e7",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "《礼记·月令》",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "夏季主神为“祝融”，掌管火与南方。",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "249d82e7-4ed2-8072-a41f-cf0b1fb7c46d",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "祝融常被视为“南方之神”，也就是",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "朱雀之主",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "，象征",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "炎热、夏季、火德、正义、威严、阳刚",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "。后来也与",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "炎帝神农氏",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "、",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "回禄",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "、甚至黄帝时期的火正吴回身份有混合。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "249d82e7-4ed2-80df-af23-ca6deb898d2f",
+      "type": "divider"
+    },
+    {
+      "id": "249d82e7-4ed2-80a0-9e38-cc0513010447",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "二、祝融的形象装扮建议（结合古籍+象征体系）",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "249d82e7-4ed2-805d-aba7-c9412b883d9d",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "👑 1. 发饰 / 冠冕",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "249d82e7-4ed2-8057-be22-c38de1de9862",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "赤焰冠",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：象征太阳与火焰的冠冕，冠顶如火焰腾起，类似太阳神象征。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "249d82e7-4ed2-80be-b5f6-c7d39e094c78",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "羽冠",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：以朱雀羽或火鸟羽毛为饰，显示其为南方神主、鸟图腾之系。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "249d82e7-4ed2-80c9-babe-ea20481d5b12",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "👘 2. 服饰",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "249d82e7-4ed2-8091-ab4a-ded94e73fe48",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "赤火袍",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：全身朱红或赤金的袍子，带有火焰图纹或朱雀羽纹。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "249d82e7-4ed2-80d7-949c-f4f72e3106b4",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "金红铠甲",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：在战斗形象中可配上刻有火焰纹的古风甲胄，象征火之威武。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "249d82e7-4ed2-8087-a5d3-cbb3226a50d4",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "🐉 3. 坐骑 / 神兽",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "249d82e7-4ed2-80b5-a0c4-ffbb1e6f60f5",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "双龙（火龙）",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：脚踏两条腾空火龙，代表控制火焰的力量。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "249d82e7-4ed2-8014-8062-e369e069d697",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "朱雀",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：作为南方神灵，也可骑乘或背后展现巨大的朱雀神鸟幻象。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "249d82e7-4ed2-80e7-adc3-c1b460d3c88c",
+      "type": "divider"
+    },
+    {
+      "id": "249d82e7-4ed2-80cb-bd74-d748d8f7164e",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "三、祝融的法宝设定建议（结合五行火德与神话创作）",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "249d82e7-4ed2-80bc-a051-fc16b6fa5ca7",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "🔥 1. 驭火神鞭（火麟鞭 / 驭炎鞭）",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "249d82e7-4ed2-806a-9efb-e84fc5a5f817",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "可召唤天火、驱使火龙，劈山焚林。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "249d82e7-4ed2-808d-9578-e2168ccde842",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "象征对“天火”的支配权，是火神的权杖化。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "249d82e7-4ed2-8025-bd8d-e6f138b2abf4",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "🔥 2. 赤焰轮 / 太阳轮",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "249d82e7-4ed2-8048-a1cb-e55d0b023747",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "巨大的火轮或日轮，可飞行、御敌、照耀四方。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "249d82e7-4ed2-8031-875f-e4d9d0b050e3",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "可能源于日神崇拜与火神融合的形象。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "249d82e7-4ed2-804a-8922-feb7acf8e552",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "🔥 3. 火镜 / 焚世宝镜",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "249d82e7-4ed2-80da-86ed-f1e2cb141e77",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "可聚日光为火，反射敌意，焚尽邪恶。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "249d82e7-4ed2-80d2-a7c0-d61511bfc927",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "类似神话中的“照妖镜”，但火德属性更强。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "249d82e7-4ed2-80c3-bdcf-f72e21d74340",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "🔥 4. 炽焰幡",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "249d82e7-4ed2-8064-a492-c6354c92683b",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "象征祝融军队或火之威仪的旌旗，展开时可引天火覆地。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "249d82e7-4ed2-8097-9ab0-cf689876b3c1",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "也可能作为祝融的权威象征，如火正执掌之幡。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "249d82e7-4ed2-805c-aebf-d21d4b6be1ed",
+      "type": "divider"
+    },
+    {
+      "id": "249d82e7-4ed2-8065-bd58-dc66c184bf68",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "四、象征意义（用于美术和叙事设计）",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "249d82e7-4ed2-801a-9c64-e80bb890a933",
+      "type": "table",
+      "tableWidth": 2,
+      "hasColumnHeader": true,
+      "hasRowHeader": false,
+      "children": [
+        {
+          "id": "249d82e7-4ed2-8071-bfef-cec373697ec8",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "元素",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "象征",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "249d82e7-4ed2-804b-8a7a-fcd1fb7955ac",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "赤色、金色、橙色",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "火、太阳、夏、正义、威严、热情",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "249d82e7-4ed2-80cc-8592-e029b2f05a7f",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "龙、朱雀",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "火之精魂、南方之灵",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "249d82e7-4ed2-804c-8574-cc5265a769a7",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "火焰图腾、日轮、烈羽",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "权威、净化、毁灭与再生",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "249d82e7-4ed2-8012-a671-e6b77b5c33d3",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "法器：火鞭、火轮、火镜",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "驭火、审判、光明、秩序",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "249d82e7-4ed2-8023-a2b0-c8552848d8fa",
+      "type": "divider"
+    },
+    {
+      "id": "249d82e7-4ed2-80d8-a8a4-fc87001b8283",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "🔚 总结（祝融形象关键词）：",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "249d82e7-4ed2-801b-bc24-f4b21cf0c419",
+      "type": "quote",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "祝融，身披赤金火袍，头戴朱羽火冠，脚踏双火龙腾空而上。手持驭火神鞭或赤焰轮，身后朱雀虚影翱翔，周围烈焰升腾，天威赫赫，掌控南方与夏火，为天地火德之正神！",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "249d82e7-4ed2-8003-9fc7-d1fc197b3956",
+      "type": "heading_1",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "南岳圣帝",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "南岳衡山司天昭圣大帝",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": true,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "249d82e7-4ed2-8028-b000-c14dec97b398",
+      "type": "paragraph",
+      "color": "default",
+      "richText": []
+    },
+    {
+      "id": "24ed82e7-4ed2-80d5-8c1c-f3773f209ebc",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "南岳衡山司天昭圣大帝，",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": true,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "又称",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "衡山圣帝君",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "、",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "南岳大帝",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "，在中国民间信仰与道教体系中地位崇高，是",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "五岳之南岳之主",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "，主司",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "南方、火德、寿命、司命、福报",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "等。若要为南岳圣帝考据法宝和装扮，必须融合以下几方面的史源与象征体系：",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "249d82e7-4ed2-8047-952f-ed35fd24735a",
+      "type": "divider"
+    },
+    {
+      "id": "249d82e7-4ed2-8084-91d5-f4c13919d9c4",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "一、历史文献与神格考据",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "249d82e7-4ed2-801b-96f9-e821618b0570",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "📖 出处与神格溯源：",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "249d82e7-4ed2-8027-a810-dc9ae19b5b01",
+      "type": "table",
+      "tableWidth": 2,
+      "hasColumnHeader": true,
+      "hasRowHeader": false,
+      "children": [
+        {
+          "id": "249d82e7-4ed2-8066-975c-c23f87b6c2c3",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "文献/体系",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "描述",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "249d82e7-4ed2-8002-811b-e1352d238739",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "《山海经》《史记·封禅书》",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "南岳衡山被列为五岳之一，与神灵相应。",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "249d82e7-4ed2-80e7-afa6-ea45b91cf199",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "《太上洞玄灵宝天尊说五岳真形图经》",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "将南岳主神列为“南岳司命洞阳真君”。",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "249d82e7-4ed2-8014-8721-f1958f09f2dd",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "《道法会元》《三教搜神大全》",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "南岳大帝为“火德之主”，主南方，称“南岳赤帝”、“衡山圣帝”或“司命真君”。",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "249d82e7-4ed2-8012-8d80-ee49c1e56bf2",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "民间信仰",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "主宰寿命、司掌人间生死簿，与灶神、城隍同列司命系统。",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "249d82e7-4ed2-80b7-a282-cad1bacdb3c5",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "注意：南岳圣帝与“祝融”在部分道教信仰中神格有重叠甚至合一",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "，皆主南方火德，常常相互混合。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "249d82e7-4ed2-80d4-a319-d5c3bc3e9cfc",
+      "type": "divider"
+    },
+    {
+      "id": "249d82e7-4ed2-808c-9230-eda6754f3895",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "二、装扮形象（基于道教五岳帝君形象传统）",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "249d82e7-4ed2-8080-bdc0-d6466070cc7e",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "👑 头饰：",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "249d82e7-4ed2-80d7-99f4-f76ee903cacb",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "丹凤冠",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：镶有赤金与火焰纹样的冠饰，象征火德与尊贵。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "249d82e7-4ed2-80d3-968b-cdfab204a3cc",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "或高束发髻、簪朱玉饰，配合道教真君形象。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "249d82e7-4ed2-80ae-8a18-db133bbe910a",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "👘 服饰：",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "249d82e7-4ed2-8094-abf4-fe91079c7518",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "火色蟒袍（赤红金边）",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：上绘火龙、朱雀、云气等象征火的瑞兽。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "249d82e7-4ed2-8088-8a20-d33489e4e35c",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "披凤羽火袍",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：象征南方朱雀与飞升之意。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "249d82e7-4ed2-80e0-82e6-d3917e803061",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "道教风格可着“鹤氅”或“霞帔”，以示仙风道骨。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "249d82e7-4ed2-8067-a16d-eaba5e8524c3",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "🧓 面容：",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "249d82e7-4ed2-80fd-83d9-cd0db754527c",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "面色赤红或金光灿灿，眉眼威严中藏慈悲。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "249d82e7-4ed2-808a-8f83-ddb3ce98480a",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "须髯飘逸，显威仪但不怒自威。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "249d82e7-4ed2-807f-88ed-cc93a7adf347",
+      "type": "divider"
+    },
+    {
+      "id": "249d82e7-4ed2-80a5-bb82-db57cdd4676b",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "三、法宝设定（考据 + 创意结合）",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "249d82e7-4ed2-80bb-9384-f1f7b4e50b7d",
+      "type": "table",
+      "tableWidth": 3,
+      "hasColumnHeader": true,
+      "hasRowHeader": false,
+      "children": [
+        {
+          "id": "249d82e7-4ed2-806c-93d0-f7f99bc53e2c",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "法宝名称",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "可能源流",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "描述与象征",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "249d82e7-4ed2-8002-85e0-d77fe3cb88ec",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "火龙印 / 司命印",
+                "href": null,
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "结合道教“主簿神”、“司命星君”系统",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "掌握生死簿籍，镇守南方火德秩序，盖印则定命。",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "249d82e7-4ed2-8024-b96f-ecbf35aabf48",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "焰光剑 / 火精剑",
+                "href": null,
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "火德象征，御敌之用",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "剑锋如火，挥之天地焚烧，亦可断业障，斩恶鬼。",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "249d82e7-4ed2-8071-ab0b-f46ec37967bf",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "朱雀幡 / 南天火旗",
+                "href": null,
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "南方朱雀象征",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "展开则百灵朝拜，火焰腾空，镇摄邪魔。",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "249d82e7-4ed2-807c-b4bf-daba8db4d7a7",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "金阙天书 / 南岳生死簿",
+                "href": null,
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "类似道教“太上生死簿”",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "掌管众生寿命长短、吉凶祸福的天命法器。",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "249d82e7-4ed2-8092-8929-ea584c83b066",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "赤阳珠 / 烈阳灯",
+                "href": null,
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "民间神话创意",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "点亮可召烈阳真火，亦照见人心善恶、黑白功过。",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "249d82e7-4ed2-80e0-8cf7-e4c11ad87932",
+      "type": "divider"
+    },
+    {
+      "id": "249d82e7-4ed2-80fb-ac8a-c8ee6e46aab5",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "四、象征元素补充（用于形象设计）",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "249d82e7-4ed2-80ca-95d7-da7ef2dce6d6",
+      "type": "table",
+      "tableWidth": 2,
+      "hasColumnHeader": true,
+      "hasRowHeader": false,
+      "children": [
+        {
+          "id": "249d82e7-4ed2-80b6-be10-ea411f124e85",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "元素",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "含义",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "249d82e7-4ed2-8069-8cbf-de1130a7bdc7",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "朱雀",
+                "href": null,
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "南方神兽，飞火之灵。可作为神兽坐骑或背后法相。",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "249d82e7-4ed2-80a5-9eca-de3c52187540",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "祥云",
+                "href": null,
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "象征神圣权威与天地共振。",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "249d82e7-4ed2-80d0-91e6-d5da7c8a6cf6",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "火焰图纹、丹玉",
+                "href": null,
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "火德权威、贵神之象征。",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "249d82e7-4ed2-803e-a42e-c7de83712ea8",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "火轮/日轮/星相",
+                "href": null,
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "火行之主，亦暗合五行与司命系统。",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "249d82e7-4ed2-80af-8c05-f26130b27a8f",
+      "type": "divider"
+    },
+    {
+      "id": "249d82e7-4ed2-803c-834b-d4c8013f7a72",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "五、南岳圣帝形象设定（总结版）",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "249d82e7-4ed2-80c9-8d6e-fe155d617821",
+      "type": "quote",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "南岳衡山圣帝，头戴丹凤冠，身披赤焰蟒袍，脚踏祥云之上，手执火龙印与焰光剑，背后朱雀盘旋、日轮腾空。威仪赫赫，主宰人间寿命祸福，察善恶、断生死、掌火德，万灵敬仰，南天不动之尊！",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "24fd82e7-4ed2-806c-8988-d13e1ee2d698",
+      "type": "paragraph",
+      "color": "default",
+      "richText": []
+    }
+  ],
+  "outboundPageIds": []
+}
