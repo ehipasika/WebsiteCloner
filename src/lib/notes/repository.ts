@@ -5,6 +5,17 @@ import matter from "gray-matter";
 
 import { getPublishMode, isPathInside, resolveNotesSource } from "./config";
 import { renderObsidianMarkdown } from "./markdown";
+import {
+  getNotionConfig,
+  hasNotionCredentials,
+  hasSyncedNotionContent,
+} from "./notion-config";
+import {
+  getLiveNotionDetailBySlug,
+  getLiveNotionSnapshot,
+  getSyncedNotionDetailBySlug,
+  getSyncedNotionSnapshot,
+} from "./notion-repository";
 import type {
   BacklinkItem,
   NoteCategory,
@@ -510,6 +521,72 @@ function getSnapshot(): VaultSnapshot {
   return cachedSnapshot;
 }
 
+export interface NotesIndexBundle {
+  notes: NoteSummary[];
+  categories: NoteCategory[];
+  source: NotesSourceInfo;
+}
+
+type ActiveBackend = "notion-live" | "notion-synced" | "local";
+
+function resolveActiveBackend(): ActiveBackend {
+  const config = getNotionConfig();
+  const hasCreds = hasNotionCredentials(config);
+  const hasSynced = hasSyncedNotionContent();
+
+  if (config.sourceMode === "local") return "local";
+  if (config.sourceMode === "live") {
+    return hasCreds ? "notion-live" : hasSynced ? "notion-synced" : "local";
+  }
+  if (config.sourceMode === "synced") {
+    return hasSynced ? "notion-synced" : hasCreds ? "notion-live" : "local";
+  }
+
+  // auto mode:
+  // - In production, prefer GitHub-versioned synced Notion snapshots if present (fast, zero API flakiness).
+  // - In development (or when no synced files exist yet), use live Notion API if credentials are configured.
+  if (process.env.NODE_ENV === "production" && hasSynced) {
+    return "notion-synced";
+  }
+  if (hasCreds) {
+    return "notion-live";
+  }
+  if (hasSynced) {
+    return "notion-synced";
+  }
+  return "local";
+}
+
+function getLocalIndexBundle(): NotesIndexBundle {
+  const snapshot = getSnapshot();
+  return {
+    notes: snapshot.notes.map((item) => item.summary),
+    categories: snapshot.categories,
+    source: snapshot.source,
+  };
+}
+
+export async function getNotesIndexData(): Promise<NotesIndexBundle> {
+  const backend = resolveActiveBackend();
+
+  if (backend === "notion-synced") {
+    const synced = getSyncedNotionSnapshot();
+    if (synced) return synced;
+  }
+
+  if (backend === "notion-live") {
+    try {
+      return await getLiveNotionSnapshot();
+    } catch (error) {
+      console.error("[notion-blog] Live Notion fetch failed, falling back:", error);
+      const synced = getSyncedNotionSnapshot();
+      if (synced) return synced;
+    }
+  }
+
+  return getLocalIndexBundle();
+}
+
 export function getNotesSourceInfo(): NotesSourceInfo {
   return getSnapshot().source;
 }
@@ -523,6 +600,24 @@ export function getAllNoteCategories(): NoteCategory[] {
 }
 
 export async function getNoteDetailBySlug(rawSlug: string): Promise<NoteDetail | null> {
+  const backend = resolveActiveBackend();
+
+  if (backend === "notion-synced") {
+    const detail = await getSyncedNotionDetailBySlug(rawSlug);
+    if (detail) return detail;
+  }
+
+  if (backend === "notion-live") {
+    try {
+      const detail = await getLiveNotionDetailBySlug(rawSlug);
+      if (detail) return detail;
+    } catch (error) {
+      console.error("[notion-blog] Live Notion detail fetch failed, falling back:", error);
+      const syncedDetail = await getSyncedNotionDetailBySlug(rawSlug);
+      if (syncedDetail) return syncedDetail;
+    }
+  }
+
   const snapshot = getSnapshot();
   const decodedSlug = decodeURIComponent(rawSlug).trim().toLowerCase();
   const note = snapshot.bySlug.get(decodedSlug);

@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 
-import type { NoteCategory, NoteSummary } from "@/lib/notes/types";
+import type { NoteCategory, NotesSourceMode, NoteSummary } from "@/lib/notes/types";
 
 import { ContactOverlay } from "./ContactOverlay";
 import { DetailPanel } from "./DetailPanel";
@@ -20,7 +20,7 @@ const BGM_SOURCE = "/sites/homunculus-jp-1def24f0/root-8a5edab2/motion/bgm2.mp3"
 type HomunculusExperienceProps = {
   notes?: NoteSummary[];
   categories?: NoteCategory[];
-  sourceMode?: "vault" | "fallback";
+  sourceMode?: NotesSourceMode;
   initialDetail?: DetailKind | null;
   initialNoteSlug?: string | null;
   initialTab?: string | null;

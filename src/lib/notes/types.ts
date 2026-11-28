@@ -1,3 +1,5 @@
+export type NotesSourceMode = "notion-live" | "notion-synced" | "vault" | "fallback";
+
 export interface NoteSummary {
   slug: string;
   title: string;
@@ -9,6 +11,9 @@ export interface NoteSummary {
   summary: string;
   readingTime: number;
   cover?: string;
+  icon?: string;
+  notionPageId?: string;
+  notionUrl?: string;
   relativePath: string;
 }
 
@@ -44,7 +49,76 @@ export interface NoteDetail {
 }
 
 export interface NotesSourceInfo {
-  mode: "vault" | "fallback";
+  mode: NotesSourceMode;
   vaultRoot: string;
   notesRoot: string;
+  syncedAt?: string;
+}
+
+export interface NotionAnnotations {
+  bold: boolean;
+  italic: boolean;
+  strikethrough: boolean;
+  underline: boolean;
+  code: boolean;
+  color: string;
+}
+
+export interface NotionRichTextItem {
+  type: "text" | "mention" | "equation";
+  plain_text: string;
+  href?: string | null;
+  annotations: NotionAnnotations;
+  equation?: { expression: string };
+  mention?: {
+    type: string;
+    pageId?: string;
+    dateStart?: string;
+    dateEnd?: string | null;
+    linkUrl?: string;
+  };
+}
+
+export interface NotionMediaRef {
+  url: string;
+  expiryTime?: string | null;
+  sourceType: "file" | "external";
+  localPath?: string;
+}
+
+export interface NotionBlockNode {
+  id: string;
+  type: string;
+  color?: string;
+  richText?: NotionRichTextItem[];
+  caption?: NotionRichTextItem[];
+  checked?: boolean;
+  isToggleable?: boolean;
+  language?: string;
+  expression?: string;
+  icon?: { type: "emoji" | "image"; value: string } | null;
+  media?: NotionMediaRef;
+  url?: string;
+  title?: string;
+  tableWidth?: number;
+  hasColumnHeader?: boolean;
+  hasRowHeader?: boolean;
+  cells?: NotionRichTextItem[][];
+  columnRatio?: number;
+  children?: NotionBlockNode[];
+}
+
+export interface SyncedNotionPost {
+  meta: NoteSummary;
+  blocks: NotionBlockNode[];
+  outboundPageIds: string[];
+}
+
+export interface SyncedNotionIndex {
+  version: 1;
+  syncedAt: string;
+  sourceKind: "database" | "page";
+  sourceId: string;
+  categories: NoteCategory[];
+  posts: NoteSummary[];
 }

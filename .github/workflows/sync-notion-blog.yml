@@ -1,0 +1,98 @@
+name: Sync Notion Blog
+
+on:
+  workflow_dispatch:
+    inputs:
+      publish_mode:
+        description: "Publish via Pull Request (recommended for version review) or commit directly"
+        required: true
+        default: "pr"
+        type: choice
+        options:
+          - pr
+          - direct
+  repository_dispatch:
+    types: [sync-notion-blog]
+  # Optional: uncomment to sync automatically every day at 02:00 UTC (10:00 Beijing time)
+  # schedule:
+  #   - cron: "0 2 * * *"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Sync articles and media from Notion
+        env:
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+          NOTION_DATABASE_ID: ${{ secrets.NOTION_DATABASE_ID }}
+          NOTION_ROOT_PAGE_ID: ${{ secrets.NOTION_ROOT_PAGE_ID }}
+          NOTION_PUBLISH_STATUS: ${{ vars.NOTION_PUBLISH_STATUS }}
+        run: npm run sync:notion
+
+      - name: Typecheck
+        run: npm run typecheck
+
+      - name: Check for content changes
+        id: changes
+        run: |
+          git status --porcelain content/notion public/notion-assets > /tmp/notion_changes.txt
+          if [ -s /tmp/notion_changes.txt ]; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            echo "Changed files:"
+            cat /tmp/notion_changes.txt
+          else
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No Notion content changes detected."
+          fi
+
+      - name: Commit directly to current branch
+        if: steps.changes.outputs.changed == 'true' && github.event.inputs.publish_mode == 'direct'
+        run: |
+          git config user.name "ehipasika-notion-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add content/notion public/notion-assets
+          git commit -m "chore(blog): sync notion posts ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+          git push
+
+      - name: Open or update Pull Request for review
+        if: steps.changes.outputs.changed == 'true' && github.event.inputs.publish_mode != 'direct'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          BASE_BRANCH="${GITHUB_REF_NAME}"
+          SYNC_BRANCH="chore/notion-sync"
+          git config user.name "ehipasika-notion-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git checkout -B "$SYNC_BRANCH"
+          git add content/notion public/notion-assets
+          git commit -m "chore(blog): sync notion posts ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+          git push --force origin "$SYNC_BRANCH"
+
+          EXISTING_PR=$(gh pr list --head "$SYNC_BRANCH" --base "$BASE_BRANCH" --state open --json number --jq '.[0].number // empty')
+          if [ -z "$EXISTING_PR" ]; then
+            gh pr create \
+              --base "$BASE_BRANCH" \
+              --head "$SYNC_BRANCH" \
+              --title "chore(blog): sync Notion posts" \
+              --body "Automated sync from Notion into \`#003 我的博客\` (\`content/notion/\` & \`public/notion-assets/\`).\n\nReview the Markdown diffs in \`content/notion/markdown/\`, then merge to publish to https://ehipasika.xyz/."
+          else
+            echo "Updated existing PR #$EXISTING_PR"
+          fi

@@ -3,10 +3,8 @@ import { notFound } from "next/navigation";
 
 import { StandaloneNoteShell } from "@/components/homunculus-jp-1def24f0/root-8a5edab2/StandaloneNoteShell";
 import {
-  getAllNoteCategories,
-  getAllNoteSummaries,
   getNoteDetailBySlug,
-  getNotesSourceInfo,
+  getNotesIndexData,
 } from "@/lib/notes/repository";
 
 export const dynamic = "force-dynamic";
@@ -33,17 +31,14 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
 export default async function NotePage({ params }: PageProps) {
   const { slug } = await params;
-  const [note, notes, categories] = await Promise.all([
+  const [note, { notes, categories, source }] = await Promise.all([
     getNoteDetailBySlug(slug),
-    Promise.resolve(getAllNoteSummaries()),
-    Promise.resolve(getAllNoteCategories()),
+    getNotesIndexData(),
   ]);
 
   if (!note) {
     notFound();
   }
-
-  const source = getNotesSourceInfo();
 
   return (
     <StandaloneNoteShell

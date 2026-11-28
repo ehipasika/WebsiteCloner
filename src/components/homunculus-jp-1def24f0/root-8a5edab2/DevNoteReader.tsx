@@ -153,7 +153,20 @@ export function DevNoteReader({
 
       <header className={blogStyles.readerHeader}>
         <span className={styles.detailRule} aria-hidden="true" />
-        <h1 className={blogStyles.readerTitle}>{note.meta.title}</h1>
+        {note.meta.cover ? (
+          <figure className={blogStyles.readerCover}>
+            {/* eslint-disable-next-line @next/next/no-img-element -- external/proxied Notion cover asset */}
+            <img src={note.meta.cover} alt={note.meta.title} loading="eager" />
+          </figure>
+        ) : null}
+        <h1 className={blogStyles.readerTitle}>
+          {note.meta.icon && !note.meta.icon.startsWith("http") && !note.meta.icon.startsWith("/") ? (
+            <span className={blogStyles.noteIcon} aria-hidden="true">
+              {note.meta.icon}
+            </span>
+          ) : null}
+          {note.meta.title}
+        </h1>
         <div className={blogStyles.readerMeta}>
           <time dateTime={note.meta.date}>{note.meta.date}</time>
           <span className={blogStyles.noteCategoryBadge}>{note.meta.category}</span>

@@ -3,7 +3,7 @@
 import { useRouter } from "next/navigation";
 import { useCallback, useEffect, useState } from "react";
 
-import type { NoteCategory, NoteDetail, NoteSummary } from "@/lib/notes/types";
+import type { NoteCategory, NoteDetail, NotesSourceMode, NoteSummary } from "@/lib/notes/types";
 
 import { ContactOverlay } from "./ContactOverlay";
 import { DetailPanel } from "./DetailPanel";
@@ -14,7 +14,7 @@ type StandaloneNoteShellProps = {
   notes: NoteSummary[];
   categories: NoteCategory[];
   initialNote: NoteDetail;
-  sourceMode: "vault" | "fallback";
+  sourceMode: NotesSourceMode;
 };
 
 export function StandaloneNoteShell({

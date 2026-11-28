@@ -1,0 +1,282 @@
+import fs from "node:fs";
+import path from "node:path";
+
+import {
+  fetchNotionPageList,
+  fetchNotionPostContent,
+} from "../src/lib/notes/notion-client";
+import {
+  getNotionConfig,
+  NOTION_CONTENT_DIR,
+  NOTION_INDEX_PATH,
+  NOTION_MARKDOWN_DIR,
+  NOTION_POSTS_DIR,
+  NOTION_PUBLIC_ASSETS_DIR,
+} from "../src/lib/notes/notion-config";
+import { blocksToMarkdownSnapshot } from "../src/lib/notes/notion-renderer";
+import type {
+  NoteCategory,
+  NoteSummary,
+  NotionBlockNode,
+  NotionMediaRef,
+  SyncedNotionIndex,
+  SyncedNotionPost,
+} from "../src/lib/notes/types";
+
+const DEFAULT_CATEGORY = "随笔";
+
+function loadEnvFile(filePath: string): void {
+  if (!fs.existsSync(filePath)) return;
+  const content = fs.readFileSync(filePath, "utf-8");
+  for (const rawLine of content.split(/\r?\n/)) {
+    const line = rawLine.trim();
+    if (!line || line.startsWith("#")) continue;
+    const eqIndex = line.indexOf("=");
+    if (eqIndex <= 0) continue;
+    const key = line.slice(0, eqIndex).trim();
+    let value = line.slice(eqIndex + 1).trim();
+    if (
+      (value.startsWith('"') && value.endsWith('"')) ||
+      (value.startsWith("'") && value.endsWith("'"))
+    ) {
+      value = value.slice(1, -1);
+    }
+    if (!(key in process.env) || !process.env[key]) {
+      process.env[key] = value;
+    }
+  }
+}
+
+function guessExtension(url: string, contentType: string | null): string {
+  const mime = (contentType ?? "").split(";")[0]?.trim().toLowerCase();
+  const mimeMap: Record<string, string> = {
+    "image/png": ".png",
+    "image/jpeg": ".jpg",
+    "image/jpg": ".jpg",
+    "image/webp": ".webp",
+    "image/gif": ".gif",
+    "image/svg+xml": ".svg",
+    "image/avif": ".avif",
+    "video/mp4": ".mp4",
+    "video/webm": ".webm",
+    "audio/mpeg": ".mp3",
+    "audio/ogg": ".ogg",
+    "application/pdf": ".pdf",
+  };
+  if (mime && mimeMap[mime]) return mimeMap[mime];
+
+  try {
+    const pathname = new URL(url).pathname;
+    const ext = path.extname(pathname).toLowerCase();
+    if (ext && ext.length <= 6 && /^\.[a-z0-9]+$/.test(ext)) {
+      return ext;
+    }
+  } catch {
+    // ignore invalid URL
+  }
+  return ".bin";
+}
+
+async function downloadMediaAsset(
+  media: NotionMediaRef,
+  slug: string,
+  baseName: string,
+  keptFiles: Set<string>,
+): Promise<string> {
+  if (media.sourceType !== "file") {
+    return media.url;
+  }
+
+  const response = await fetch(media.url, { cache: "no-store" });
+  if (!response.ok) {
+    console.warn(`  [warn] Failed to download media (${response.status}): ${baseName}`);
+    return media.url;
+  }
+
+  const ext = guessExtension(media.url, response.headers.get("content-type"));
+  const fileName = `${baseName}${ext}`;
+  const slugDir = path.join(NOTION_PUBLIC_ASSETS_DIR, slug);
+  fs.mkdirSync(slugDir, { recursive: true });
+
+  const destPath = path.join(slugDir, fileName);
+  const buffer = Buffer.from(await response.arrayBuffer());
+  fs.writeFileSync(destPath, buffer);
+  keptFiles.add(destPath);
+
+  const publicUrl = `/notion-assets/${encodeURIComponent(slug)}/${encodeURIComponent(fileName)}`;
+  media.localPath = publicUrl;
+  return publicUrl;
+}
+
+async function localizeBlockMedia(
+  blocks: NotionBlockNode[],
+  slug: string,
+  keptFiles: Set<string>,
+): Promise<void> {
+  for (const block of blocks) {
+    if (block.media && block.media.sourceType === "file") {
+      await downloadMediaAsset(block.media, slug, block.id.replace(/-/g, ""), keptFiles);
+    }
+    if (block.children && block.children.length > 0) {
+      await localizeBlockMedia(block.children, slug, keptFiles);
+    }
+  }
+}
+
+function buildCategories(posts: NoteSummary[]): NoteCategory[] {
+  const counts = new Map<string, number>();
+  for (const post of posts) {
+    counts.set(post.category, (counts.get(post.category) ?? 0) + 1);
+  }
+  return [...counts.entries()]
+    .sort((a, b) => {
+      if (a[0] === DEFAULT_CATEGORY && b[0] !== DEFAULT_CATEGORY) return 1;
+      if (b[0] === DEFAULT_CATEGORY && a[0] !== DEFAULT_CATEGORY) return -1;
+      return a[0].localeCompare(b[0], "zh-CN");
+    })
+    .map(([name, count]) => ({ name, count }));
+}
+
+function buildMarkdownFile(meta: NoteSummary, blocks: NotionBlockNode[]): string {
+  const frontmatterLines = [
+    "---",
+    `title: ${JSON.stringify(meta.title)}`,
+    `slug: ${JSON.stringify(meta.slug)}`,
+    `date: ${JSON.stringify(meta.date)}`,
+    ...(meta.updated ? [`updated: ${JSON.stringify(meta.updated)}`] : []),
+    `category: ${JSON.stringify(meta.category)}`,
+    ...(meta.subCategory ? [`subCategory: ${JSON.stringify(meta.subCategory)}`] : []),
+    `tags: ${JSON.stringify(meta.tags)}`,
+    ...(meta.summary ? [`summary: ${JSON.stringify(meta.summary)}`] : []),
+    ...(meta.cover ? [`cover: ${JSON.stringify(meta.cover)}`] : []),
+    ...(meta.notionPageId ? [`notionPageId: ${JSON.stringify(meta.notionPageId)}`] : []),
+    "---",
+    "",
+  ];
+  return `${frontmatterLines.join("\n")}${blocksToMarkdownSnapshot(blocks)}\n`;
+}
+
+function removeStaleFiles(dir: string, validFileNames: Set<string>): void {
+  if (!fs.existsSync(dir)) return;
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    if (entry.isFile() && !validFileNames.has(entry.name)) {
+      fs.unlinkSync(path.join(dir, entry.name));
+    }
+  }
+}
+
+function pruneStaleAssetDirs(validSlugs: Set<string>, keptFiles: Set<string>): void {
+  if (!fs.existsSync(NOTION_PUBLIC_ASSETS_DIR)) return;
+  for (const entry of fs.readdirSync(NOTION_PUBLIC_ASSETS_DIR, { withFileTypes: true })) {
+    const fullPath = path.join(NOTION_PUBLIC_ASSETS_DIR, entry.name);
+    if (entry.isDirectory()) {
+      if (!validSlugs.has(entry.name)) {
+        fs.rmSync(fullPath, { recursive: true, force: true });
+      } else {
+        for (const asset of fs.readdirSync(fullPath, { withFileTypes: true })) {
+          const assetPath = path.join(fullPath, asset.name);
+          if (asset.isFile() && !keptFiles.has(assetPath)) {
+            fs.unlinkSync(assetPath);
+          }
+        }
+      }
+    }
+  }
+}
+
+async function main(): Promise<void> {
+  loadEnvFile(path.join(process.cwd(), ".env.local"));
+  loadEnvFile(path.join(process.cwd(), ".env"));
+
+  const config = getNotionConfig();
+  if (!config.token) {
+    console.error("Error: NOTION_TOKEN is not set. Add it to .env.local or GitHub Secrets.");
+    process.exit(1);
+  }
+  if (!config.databaseId && !config.rootPageId) {
+    console.error(
+      "Error: Set NOTION_DATABASE_ID or NOTION_ROOT_PAGE_ID in .env.local or GitHub Secrets.",
+    );
+    process.exit(1);
+  }
+
+  console.log("[sync:notion] Fetching published pages from Notion...");
+  const { sourceKind, sourceId, pages } = await fetchNotionPageList(config);
+  console.log(`[sync:notion] Found ${pages.length} published page(s) from ${sourceKind} (${sourceId}).`);
+
+  fs.mkdirSync(NOTION_CONTENT_DIR, { recursive: true });
+  fs.mkdirSync(NOTION_POSTS_DIR, { recursive: true });
+  fs.mkdirSync(NOTION_MARKDOWN_DIR, { recursive: true });
+
+  const summaries: NoteSummary[] = [];
+  const validJsonFiles = new Set<string>();
+  const validMdFiles = new Set<string>();
+  const validSlugs = new Set<string>();
+  const keptAssetFiles = new Set<string>();
+
+  for (let i = 0; i < pages.length; i += 1) {
+    const pageRecord = pages[i]!;
+    console.log(`[sync:notion] (${i + 1}/${pages.length}) Syncing "${pageRecord.summary.title}" (${pageRecord.summary.slug})...`);
+
+    const fetched = await fetchNotionPostContent(config.token, pageRecord);
+
+    if (fetched.coverMedia && fetched.coverMedia.sourceType === "file") {
+      fetched.summary.cover = await downloadMediaAsset(
+        fetched.coverMedia,
+        fetched.summary.slug,
+        "cover",
+        keptAssetFiles,
+      );
+    }
+
+    await localizeBlockMedia(fetched.blocks, fetched.summary.slug, keptAssetFiles);
+
+    const syncedPost: SyncedNotionPost = {
+      meta: fetched.summary,
+      blocks: fetched.blocks,
+      outboundPageIds: fetched.outboundPageIds,
+    };
+
+    const jsonName = `${fetched.summary.slug}.json`;
+    const mdName = `${fetched.summary.slug}.md`;
+    fs.writeFileSync(
+      path.join(NOTION_POSTS_DIR, jsonName),
+      `${JSON.stringify(syncedPost, null, 2)}\n`,
+      "utf-8",
+    );
+    fs.writeFileSync(
+      path.join(NOTION_MARKDOWN_DIR, mdName),
+      buildMarkdownFile(fetched.summary, fetched.blocks),
+      "utf-8",
+    );
+
+    summaries.push(fetched.summary);
+    validJsonFiles.add(jsonName);
+    validMdFiles.add(mdName);
+    validSlugs.add(fetched.summary.slug);
+  }
+
+  removeStaleFiles(NOTION_POSTS_DIR, validJsonFiles);
+  removeStaleFiles(NOTION_MARKDOWN_DIR, validMdFiles);
+  pruneStaleAssetDirs(validSlugs, keptAssetFiles);
+
+  const indexPayload: SyncedNotionIndex = {
+    version: 1,
+    syncedAt: new Date().toISOString(),
+    sourceKind,
+    sourceId,
+    categories: buildCategories(summaries),
+    posts: summaries,
+  };
+
+  fs.writeFileSync(NOTION_INDEX_PATH, `${JSON.stringify(indexPayload, null, 2)}\n`, "utf-8");
+
+  console.log(
+    `[sync:notion] Done! Synced ${summaries.length} post(s), ${keptAssetFiles.size} local asset(s) to content/notion/.`,
+  );
+}
+
+main().catch((error) => {
+  console.error("[sync:notion] Sync failed:", error);
+  process.exit(1);
+});

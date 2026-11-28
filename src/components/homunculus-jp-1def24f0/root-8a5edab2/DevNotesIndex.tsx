@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 
-import type { NoteCategory, NoteSummary } from "@/lib/notes/types";
+import type { NoteCategory, NotesSourceMode, NoteSummary } from "@/lib/notes/types";
 
 import blogStyles from "./BlogProse.module.css";
 import styles from "./Homunculus.module.css";
@@ -13,7 +13,7 @@ type DevNotesIndexProps = {
   notes: NoteSummary[];
   categories: NoteCategory[];
   activeTab: string | null;
-  sourceMode: "vault" | "fallback";
+  sourceMode: NotesSourceMode;
   onSelectTab: (tab: string | null) => void;
   onSelectNote: (slug: string) => void;
   onPrefetchNote?: (slug: string) => void;
@@ -71,13 +71,15 @@ export function DevNotesIndex({
       <span className={styles.detailRule} aria-hidden="true" />
       <h2>我的博客</h2>
       <p className={blogStyles.notesLead}>
-        来自 Obsidian 知识库的技术沉淀、架构思考与实验记录。
+        来自 Notion 的游戏艺术思考、技术沉淀与互动实验记录。
       </p>
 
       {sourceMode === "fallback" ? (
         <div className={blogStyles.sourceNotice}>
           当前展示内置示例文章。在项目根目录创建 <code>.env.local</code> 并配置{" "}
-          <code>OBSIDIAN_VAULT_PATH</code> 后，将直接读取你的本机 Obsidian Vault。
+          <code>NOTION_TOKEN</code> 与 <code>NOTION_DATABASE_ID</code>（或{" "}
+          <code>NOTION_ROOT_PAGE_ID</code>）后，即可直连你的 Notion 账户渲染文章；运行{" "}
+          <code>npm run sync:notion</code> 可将文章与图片沉淀到 GitHub 仓库进行版本控制。
         </div>
       ) : null}
 
@@ -148,8 +150,8 @@ export function DevNotesIndex({
       {filteredNotes.length === 0 ? (
         <p className={blogStyles.emptyState}>
           {resolvedTab === ALL_TAB
-            ? "暂无可展示的文章。请检查 Obsidian Vault 目录中是否存在未标记 draft: true 的 Markdown 文件。"
-            : `「${resolvedTab}」分类下暂无文章，在 Obsidian 对应文件夹中新建笔记后刷新即可显示。`}
+            ? "暂无可展示的文章。请检查 Notion 中对应文章是否已设为 Published / 已发布，并已通过 Connections 授权给你的 Integration。"
+            : `「${resolvedTab}」分类下暂无文章，在 Notion 中新增对应分类文章后刷新或重新同步即可显示。`}
         </p>
       ) : (
         <div className={blogStyles.notesList}>
@@ -169,7 +171,14 @@ export function DevNotesIndex({
                 {note.subCategory ? <span>{note.subCategory}</span> : null}
                 <span>{note.readingTime} min read</span>
               </div>
-              <h3 className={blogStyles.noteTitle}>{note.title}</h3>
+              <h3 className={blogStyles.noteTitle}>
+                {note.icon && !note.icon.startsWith("http") && !note.icon.startsWith("/") ? (
+                  <span className={blogStyles.noteIcon} aria-hidden="true">
+                    {note.icon}
+                  </span>
+                ) : null}
+                {note.title}
+              </h3>
               {note.summary ? (
                 <p className={blogStyles.noteSummary}>{note.summary}</p>
               ) : null}

@@ -1,10 +1,6 @@
 import { HomunculusExperience } from "@/components/homunculus-jp-1def24f0/root-8a5edab2/HomunculusExperience";
 import type { DetailKind } from "@/components/homunculus-jp-1def24f0/root-8a5edab2/types";
-import {
-  getAllNoteCategories,
-  getAllNoteSummaries,
-  getNotesSourceInfo,
-} from "@/lib/notes/repository";
+import { getNotesIndexData } from "@/lib/notes/repository";
 
 export const dynamic = "force-dynamic";
 
@@ -23,10 +19,10 @@ function parseDetailKind(raw?: string): DetailKind | null {
 }
 
 export default async function Home({ searchParams }: HomeProps) {
-  const params = await searchParams;
-  const notes = getAllNoteSummaries();
-  const categories = getAllNoteCategories();
-  const source = getNotesSourceInfo();
+  const [params, { notes, categories, source }] = await Promise.all([
+    searchParams,
+    getNotesIndexData(),
+  ]);
 
   const initialDetail = parseDetailKind(params.detail);
   const initialNoteSlug =

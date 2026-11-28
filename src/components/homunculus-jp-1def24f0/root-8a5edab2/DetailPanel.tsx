@@ -4,7 +4,7 @@ import Image from "next/image";
 import { useCallback, useEffect, useRef, useState } from "react";
 
 import { siteCopy } from "@/content/siteCopy";
-import type { NoteCategory, NoteDetail, NoteSummary } from "@/lib/notes/types";
+import type { NoteCategory, NoteDetail, NotesSourceMode, NoteSummary } from "@/lib/notes/types";
 
 import { DevNoteReader } from "./DevNoteReader";
 import { DevNotesIndex } from "./DevNotesIndex";
@@ -21,7 +21,7 @@ type DetailPanelProps = {
   notes?: NoteSummary[];
   categories?: NoteCategory[];
   activeTab?: string | null;
-  sourceMode?: "vault" | "fallback";
+  sourceMode?: NotesSourceMode;
   activeNoteSlug?: string | null;
   initialNoteDetail?: NoteDetail | null;
   onSelectTab?: (tab: string | null) => void;
