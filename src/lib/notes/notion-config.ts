@@ -25,6 +25,7 @@ export const BLOG_PRIMARY_CATEGORIES = [
   "计算机图形学",
   "物理模拟仿真",
   "技术策划",
+  "小说创作",
 ] as const;
 
 const DEFAULT_PUBLISH_STATUSES = [

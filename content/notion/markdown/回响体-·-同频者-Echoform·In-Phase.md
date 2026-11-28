@@ -3,7 +3,7 @@ title: "回响体 · 同频者 Echoform·In-Phase"
 slug: "回响体-·-同频者-Echoform·In-Phase"
 date: "2026-01-10"
 updated: "2026-11-28"
-category: "概念艺术"
+category: "小说创作"
 tags: ["世界观"]
 summary: "Slogan 「不是拯救世界，而是阻止世界被拆分。」 「真正的战争，不在战场，在思想被允许存在之前。」 「当思想拥有机甲，极权只能躲在阴影里。」 项目类型 科幻 / 特工 / 机甲 / 思想对抗 关键词： 未来文明 · 意识战争 · 特工行动 · 巨型机甲 · 人类命运共同体（非…"
 notionPageId: "2e4d82e7-4ed2-80ef-a396-fa0094d03db2"
