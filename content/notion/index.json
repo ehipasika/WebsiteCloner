@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "syncedAt": "2026-11-28T23:38:55.187Z",
+  "syncedAt": "2026-12-04T18:19:25.878Z",
   "sourceKind": "database",
   "sourceId": "426d82e7-4ed2-80aa-9a41-fc45621e7875",
   "categories": [
     {
       "name": "佛学相关",
-      "count": 3
+      "count": 4
     },
     {
       "name": "游戏策划",
@@ -34,6 +34,25 @@
     }
   ],
   "posts": [
+    {
+      "slug": "从阿赖耶识“种子”到-AIGC-的-Seed：跨越千年的生成式科学共鸣",
+      "title": "从阿赖耶识“种子”到 AIGC 的 Seed：跨越千年的生成式科学共鸣",
+      "date": "2026-12-04",
+      "category": "佛学相关",
+      "tags": [
+        "唯识宗",
+        "AIGC",
+        "AI交互"
+      ],
+      "summary": "一千五百年前，佛学唯识宗用“藏识与种子”构建了一套严密的意识生成模型；今天，生成式人工智能用随机种子、潜在空间与条件引导复现了几乎同构的底层架构。",
+      "readingTime": 11,
+      "icon": "🌱",
+      "kind": "article",
+      "notionPageId": "42cd82e7-4ed2-817b-a985-e7c83fd9141d",
+      "notionUrl": "https://app.notion.com/p/AIGC-Seed-42cd82e74ed2817ba985e7c83fd9141d",
+      "lastEditedTime": "2026-12-04T18:16:00.000Z",
+      "relativePath": "notion:42cd82e7-4ed2-817b-a985-e7c83fd9141d"
+    },
     {
       "slug": "月陨创生架空世界观",
       "title": "月陨创生架空世界观",
