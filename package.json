@@ -21,6 +21,7 @@
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
     "sync:notion": "tsx scripts/sync-notion.ts",
+    "publish:notion": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/publish-notion.ps1",
     "check": "npm run lint && npm run typecheck && npm run build"
   },
   "dependencies": {
