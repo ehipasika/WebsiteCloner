@@ -2,6 +2,7 @@ export type NotesSourceMode = "notion-live" | "notion-synced" | "vault" | "fallb
 
 export interface NoteSummary {
   slug: string;
+  shortCode?: string;
   title: string;
   date: string;
   updated?: string;

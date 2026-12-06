@@ -3,6 +3,7 @@
 import { useRouter } from "next/navigation";
 import { useCallback, useEffect, useState } from "react";
 
+import { getNoteShortPath } from "@/lib/notes/short-link";
 import type { NoteCategory, NoteDetail, NotesSourceMode, NoteSummary } from "@/lib/notes/types";
 
 import { ContactOverlay } from "./ContactOverlay";
@@ -68,7 +69,9 @@ export function StandaloneNoteShell({
   const handleSelectNote = (slug: string | null) => {
     setActiveSlug(slug);
     if (slug) {
-      window.history.pushState(null, "", `/notes/${encodeURIComponent(slug)}`);
+      const matched = notes.find((item) => item.slug === slug);
+      const targetPath = getNoteShortPath(matched ?? { slug });
+      window.history.pushState(null, "", targetPath);
     } else {
       const target = activeTab
         ? `/?detail=blog&tab=${encodeURIComponent(activeTab)}`

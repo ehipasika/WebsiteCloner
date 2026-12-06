@@ -263,6 +263,12 @@
   text-underline-offset: 4px;
 }
 
+.permalinkGroup {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
 .permalink {
   color: rgba(17, 17, 17, 0.62);
   font-family: var(--font-mono), ui-monospace, monospace;
@@ -274,6 +280,26 @@
   color: #111;
   text-decoration: underline;
   text-underline-offset: 4px;
+}
+
+.copyPermalinkButton {
+  appearance: none;
+  border: 1px solid rgba(17, 17, 17, 0.22);
+  border-radius: 3px;
+  background: transparent;
+  color: rgba(17, 17, 17, 0.68);
+  cursor: pointer;
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 11px;
+  line-height: 1.4;
+  padding: 2px 7px;
+  transition: color 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.copyPermalinkButton:hover {
+  border-color: #111;
+  color: #111;
+  background-color: rgba(17, 17, 17, 0.04);
 }
 
 .readerHeader {
@@ -1256,4 +1282,150 @@
   .blogProse :global(.notion-wiki-card-grid) {
     grid-template-columns: 1fr;
   }
+}
+
+.shareSection {
+  margin-top: 44px;
+  padding-top: 22px;
+  border-top: 1px solid rgba(17, 17, 17, 0.14);
+}
+
+.shareHeader {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.shareLabel {
+  color: rgba(17, 17, 17, 0.56);
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+}
+
+.shareShortUrl {
+  color: rgba(17, 17, 17, 0.72);
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 12px;
+  background: rgba(17, 17, 17, 0.05);
+  padding: 2px 8px;
+  border-radius: 3px;
+}
+
+.shareBarRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.shareJsContainer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+}
+
+.shareUtilityActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.shareButton {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  border: 1px solid rgba(17, 17, 17, 0.22);
+  border-radius: 3px;
+  background: transparent;
+  color: #111;
+  cursor: pointer;
+  font-family: var(--font-mono), var(--jp-font), monospace;
+  font-size: 12px;
+  line-height: 1.4;
+  padding: 6px 12px;
+  text-decoration: none;
+  transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+}
+
+.shareButton:hover {
+  border-color: #111;
+  background-color: rgba(17, 17, 17, 0.05);
+}
+
+.shareButtonActive {
+  background-color: #111;
+  border-color: #111;
+  color: #fff;
+}
+
+.shareButtonActive:hover {
+  background-color: #222;
+  color: #fff;
+}
+
+.wechatQrPanel {
+  margin-top: 16px;
+  padding: 16px;
+  border: 1px solid rgba(17, 17, 17, 0.16);
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.78);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 18px;
+}
+
+.wechatQrImage {
+  display: block;
+  border: 1px solid rgba(17, 17, 17, 0.1);
+  background: #fff;
+  padding: 6px;
+}
+
+.wechatQrPlaceholder {
+  width: 156px;
+  height: 156px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px dashed rgba(17, 17, 17, 0.25);
+  color: rgba(17, 17, 17, 0.56);
+  font-size: 12px;
+}
+
+.wechatQrMeta {
+  flex: 1 1 220px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.wechatQrTitle {
+  margin: 0;
+  color: #111;
+  font-family: var(--jp-font);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.wechatQrHint {
+  margin: 0;
+  color: rgba(17, 17, 17, 0.68);
+  font-family: var(--jp-font);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.wechatQrUrl {
+  color: rgba(17, 17, 17, 0.72);
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 11px;
+  word-break: break-all;
 }

@@ -23,6 +23,7 @@ export async function POST(request: Request) {
   clearNotionLiveCache();
   revalidatePath("/");
   revalidatePath("/notes/[slug]", "page");
+  revalidatePath("/p/[code]", "page");
 
   return NextResponse.json({
     revalidated: true,

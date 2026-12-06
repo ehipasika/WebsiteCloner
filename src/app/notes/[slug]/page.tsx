@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
 import { StandaloneNoteShell } from "@/components/homunculus-jp-1def24f0/root-8a5edab2/StandaloneNoteShell";
+import { buildNoteMetadata } from "@/lib/notes/metadata";
 import {
   getNoteDetailBySlug,
   getNotesIndexData,
@@ -16,17 +17,7 @@ type PageProps = {
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { slug } = await params;
   const note = await getNoteDetailBySlug(slug);
-
-  if (!note) {
-    return {
-      title: "Not Found — #003 我的博客",
-    };
-  }
-
-  return {
-    title: `${note.meta.title} — #003 我的博客`,
-    description: note.meta.summary,
-  };
+  return buildNoteMetadata(note);
 }
 
 export default async function NotePage({ params }: PageProps) {

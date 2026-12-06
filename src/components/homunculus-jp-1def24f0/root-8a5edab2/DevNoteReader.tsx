@@ -3,10 +3,12 @@
 import Link from "next/link";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 
+import { getNoteShortCode, getNoteShortPath } from "@/lib/notes/short-link";
 import type { NoteDetail, RenderedWikiSubPage } from "@/lib/notes/types";
 
 import blogStyles from "./BlogProse.module.css";
 import styles from "./Homunculus.module.css";
+import { NoteShareBar } from "./NoteShareBar";
 
 type DevNoteReaderProps = {
   note: NoteDetail | null;
@@ -26,6 +28,7 @@ export function DevNoteReader({
   onSelectNote,
 }: DevNoteReaderProps) {
   const proseRef = useRef<HTMLDivElement | null>(null);
+  const [copiedShortUrl, setCopiedShortUrl] = useState(false);
   const [wikiPageState, setWikiPageState] = useState<{
     noteSlug: string;
     pageSlug: string | null;
@@ -77,6 +80,12 @@ export function DevNoteReader({
 
   const displayedHtml = activeWikiPage ? activeWikiPage.html : (note?.html ?? "");
   const displayedToc = activeWikiPage ? activeWikiPage.toc : (note?.toc ?? []);
+
+  useEffect(() => {
+    if (typeof document === "undefined" || !note) return;
+    const title = activeWikiPage ? activeWikiPage.title : note.meta.title;
+    document.title = `${title} — #003 我的博客`;
+  }, [activeWikiPage, note]);
 
   useEffect(() => {
     const container = proseRef.current;
@@ -201,6 +210,17 @@ export function DevNoteReader({
   const displayTitle = activeWikiPage ? activeWikiPage.title : note.meta.title;
   const displayIcon = activeWikiPage ? activeWikiPage.icon : note.meta.icon;
   const displayReadingTime = activeWikiPage ? activeWikiPage.readingTime : note.meta.readingTime;
+  const shortCode = getNoteShortCode(note.meta);
+  const shortPath = getNoteShortPath(note.meta, activeWikiPage?.slug);
+
+  const handleCopyShortLink = () => {
+    if (typeof window === "undefined" || !navigator.clipboard) return;
+    const fullUrl = `${window.location.origin}${shortPath}`;
+    void navigator.clipboard.writeText(fullUrl).then(() => {
+      setCopiedShortUrl(true);
+      window.setTimeout(() => setCopiedShortUrl(false), 1800);
+    });
+  };
 
   return (
     <div className={blogStyles.notesBlock}>
@@ -234,17 +254,20 @@ export function DevNoteReader({
             </>
           ) : null}
         </div>
-        <Link
-          className={blogStyles.permalink}
-          href={
-            activeWikiPage
-              ? `/notes/${encodeURIComponent(note.meta.slug)}?page=${encodeURIComponent(activeWikiPage.slug)}`
-              : `/notes/${encodeURIComponent(note.meta.slug)}`
-          }
-        >
-          /notes/{note.meta.slug}
-          {activeWikiPage ? `?page=${activeWikiPage.slug}` : ""} ↗
-        </Link>
+        <div className={blogStyles.permalinkGroup}>
+          <Link className={blogStyles.permalink} href={shortPath}>
+            /p/{shortCode}
+            {activeWikiPage ? `?page=${activeWikiPage.slug}` : ""} ↗
+          </Link>
+          <button
+            type="button"
+            className={blogStyles.copyPermalinkButton}
+            onClick={handleCopyShortLink}
+            aria-label="复制短链接"
+          >
+            {copiedShortUrl ? "已复制" : "复制"}
+          </button>
+        </div>
       </div>
 
       <header className={blogStyles.readerHeader}>
@@ -361,6 +384,13 @@ export function DevNoteReader({
         className={blogStyles.blogProse}
         onClick={handleProseClick}
         dangerouslySetInnerHTML={{ __html: displayedHtml }}
+      />
+
+      <NoteShareBar
+        title={displayTitle}
+        summary={activeWikiPage?.summary || note.meta.summary}
+        shortPath={shortPath}
+        cover={note.meta.cover}
       />
 
       {activeWikiPage ? (

@@ -16,6 +16,7 @@ import {
   getSyncedNotionDetailBySlug,
   getSyncedNotionSnapshot,
 } from "./notion-repository";
+import { assignShortCodes, getNoteShortCode } from "./short-link";
 import type {
   BacklinkItem,
   NoteCategory,
@@ -569,20 +570,26 @@ export async function getNotesIndexData(): Promise<NotesIndexBundle> {
 
   if (backend === "notion-synced") {
     const synced = getSyncedNotionSnapshot();
-    if (synced) return synced;
+    if (synced) {
+      return { ...synced, notes: assignShortCodes(synced.notes) };
+    }
   }
 
   if (backend === "notion-live") {
     try {
-      return await getLiveNotionSnapshot();
+      const live = await getLiveNotionSnapshot();
+      return { ...live, notes: assignShortCodes(live.notes) };
     } catch (error) {
       console.error("[notion-blog] Live Notion fetch failed, falling back:", error);
       const synced = getSyncedNotionSnapshot();
-      if (synced) return synced;
+      if (synced) {
+        return { ...synced, notes: assignShortCodes(synced.notes) };
+      }
     }
   }
 
-  return getLocalIndexBundle();
+  const local = getLocalIndexBundle();
+  return { ...local, notes: assignShortCodes(local.notes) };
 }
 
 export function getNotesSourceInfo(): NotesSourceInfo {
@@ -597,22 +604,33 @@ export function getAllNoteCategories(): NoteCategory[] {
   return getSnapshot().categories;
 }
 
+function withShortCode(detail: NoteDetail): NoteDetail {
+  if (detail.meta.shortCode) return detail;
+  return {
+    ...detail,
+    meta: {
+      ...detail.meta,
+      shortCode: getNoteShortCode(detail.meta),
+    },
+  };
+}
+
 export async function getNoteDetailBySlug(rawSlug: string): Promise<NoteDetail | null> {
   const backend = resolveActiveBackend();
 
   if (backend === "notion-synced") {
     const detail = await getSyncedNotionDetailBySlug(rawSlug);
-    if (detail) return detail;
+    if (detail) return withShortCode(detail);
   }
 
   if (backend === "notion-live") {
     try {
       const detail = await getLiveNotionDetailBySlug(rawSlug);
-      if (detail) return detail;
+      if (detail) return withShortCode(detail);
     } catch (error) {
       console.error("[notion-blog] Live Notion detail fetch failed, falling back:", error);
       const syncedDetail = await getSyncedNotionDetailBySlug(rawSlug);
-      if (syncedDetail) return syncedDetail;
+      if (syncedDetail) return withShortCode(syncedDetail);
     }
   }
 
@@ -647,7 +665,7 @@ export async function getNoteDetailBySlug(rawSlug: string): Promise<NoteDetail |
       resolveAssetPathFromSnapshot(snapshot, rawTarget, dir),
   });
 
-  return {
+  return withShortCode({
     meta: note.summary,
     html,
     toc,
@@ -658,6 +676,28 @@ export async function getNoteDetailBySlug(rawSlug: string): Promise<NoteDetail |
     next: nextNote
       ? { slug: nextNote.summary.slug, title: nextNote.summary.title }
       : null,
+  });
+}
+
+export async function getNoteDetailByShortCode(rawCode: string): Promise<NoteDetail | null> {
+  const normalizedCode = decodeURIComponent(rawCode).trim().toLowerCase();
+  if (!normalizedCode) return null;
+
+  const { notes } = await getNotesIndexData();
+  const matched = notes.find(
+    (note) => getNoteShortCode(note).toLowerCase() === normalizedCode,
+  );
+  if (!matched) return null;
+
+  const detail = await getNoteDetailBySlug(matched.slug);
+  if (!detail) return null;
+
+  return {
+    ...detail,
+    meta: {
+      ...detail.meta,
+      shortCode: matched.shortCode ?? getNoteShortCode(detail.meta),
+    },
   };
 }
 
