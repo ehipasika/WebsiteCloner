@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "syncedAt": "2026-12-06T02:45:50.042Z",
+  "syncedAt": "2026-12-06T02:51:29.328Z",
   "sourceKind": "database",
   "sourceId": "426d82e7-4ed2-80aa-9a41-fc45621e7875",
   "categories": [
     {
       "name": "佛学相关",
-      "count": 8
+      "count": 9
     },
     {
       "name": "游戏策划",
@@ -84,6 +84,23 @@
       "notionUrl": "https://app.notion.com/p/42dd82e74ed281f6b5bfed79ab7c58ef",
       "lastEditedTime": "2026-12-06T02:45:00.000Z",
       "relativePath": "notion:42dd82e7-4ed2-81f6-b5bf-ed79ab7c58ef"
+    },
+    {
+      "slug": "实有神识与缘起性空之辩：论《大乘大义章》中鸠摩罗什与慧远的“灵魂”之争及其后世影响",
+      "title": "实有神识与缘起性空之辩：论《大乘大义章》中鸠摩罗什与慧远的“灵魂”之争及其后世影响",
+      "date": "2026-12-05",
+      "updated": "2026-12-06",
+      "category": "佛学相关",
+      "tags": [
+        "净土宗"
+      ],
+      "summary": "本文系统剖析《大乘大义章》中鸠摩罗什与慧远的十八番书信问答，揭示双方在心识论、存在论与解脱论上关于“神不灭”与“缘起性空”的根本分歧，并阐明这场中印思想碰撞对晋宋佛学转向、南北朝形神之争及汉传宗派奠基的深远影响。",
+      "readingTime": 20,
+      "kind": "article",
+      "notionPageId": "42ed82e7-4ed2-8158-abc4-e1542db313f4",
+      "notionUrl": "https://app.notion.com/p/42ed82e74ed28158abc4e1542db313f4",
+      "lastEditedTime": "2026-12-06T02:51:00.000Z",
+      "relativePath": "notion:42ed82e7-4ed2-8158-abc4-e1542db313f4"
     },
     {
       "slug": "一念灵山：法华宗与《西游记》的终极净土",

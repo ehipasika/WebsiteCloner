@@ -1,0 +1,1412 @@
+{
+  "meta": {
+    "slug": "实有神识与缘起性空之辩：论《大乘大义章》中鸠摩罗什与慧远的“灵魂”之争及其后世影响",
+    "title": "实有神识与缘起性空之辩：论《大乘大义章》中鸠摩罗什与慧远的“灵魂”之争及其后世影响",
+    "date": "2026-12-05",
+    "updated": "2026-12-06",
+    "category": "佛学相关",
+    "tags": [
+      "净土宗"
+    ],
+    "summary": "本文系统剖析《大乘大义章》中鸠摩罗什与慧远的十八番书信问答，揭示双方在心识论、存在论与解脱论上关于“神不灭”与“缘起性空”的根本分歧，并阐明这场中印思想碰撞对晋宋佛学转向、南北朝形神之争及汉传宗派奠基的深远影响。",
+    "readingTime": 20,
+    "kind": "article",
+    "notionPageId": "42ed82e7-4ed2-8158-abc4-e1542db313f4",
+    "notionUrl": "https://app.notion.com/p/42ed82e74ed28158abc4e1542db313f4",
+    "lastEditedTime": "2026-12-06T02:51:00.000Z",
+    "relativePath": "notion:42ed82e7-4ed2-8158-abc4-e1542db313f4"
+  },
+  "blocks": [
+    {
+      "id": "42ed82e7-4ed2-81dd-b385-e104e1f16e6c",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "摘要",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：东晋末年，庐山慧远与长安鸠摩罗什虽南北阻隔、未曾谋面，却通过书信往还就大乘佛法深义展开了十八番问答，后世辑为《鸠摩罗什法师大义》（又称《大乘大义章》）。尽管这十八道书信在字面议题上涵盖法身、三十二相、受决、四相、实法有、分破空及后识追忆前识等诸多范畴，但若结合慧远同期所撰《沙门不敬王者论·形尽神不灭》的理论关切加以考察，便可发现贯穿十八问答的核心暗线，实为“是否存在常住不灭的精神主体（灵魂/神）”之辩。本文通过对《大乘大义章》文本的系统剖析，揭示双方在心识论（意识相续与受报主体）、存在论（实法有与毕竟空）及解脱论（法身灵体与寂灭实相）三个维度上的根本分歧，指出这场论争实质上是中土儒道实体思维、毗昙实有学说与印度龙树中观“缘起无我”哲学的首次深度碰撞。最后，本文从晋宋佛学思潮由般若向涅槃的转向、南北朝“神灭与神不灭”论战格局的塑造，以及汉传佛教各大宗派的义理奠基等方面，阐明这场世纪对话对后世中国佛教与哲学史的深远影响。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42ed82e7-4ed2-8184-b837-e9fae8a9e600",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "关键词",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：鸠摩罗什；慧远；《大乘大义章》；神不灭；缘起性空；中国佛教史",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42ed82e7-4ed2-818f-ac41-fe5255cf8e2e",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "引言：历史语境与问题缘起",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "42ed82e7-4ed2-8179-981c-e2446d8c15a6",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "公元五世纪初，中国佛教迎来了外来印度佛学与本土思想深度交锋的黄金时代。公元401年（后秦弘始三年），西域高僧鸠摩罗什抵达长安，在姚兴的支持下于逍遥园与草堂寺主持译场，系统译出《中论》《百论》《十二门论》《大智度论》及《大品般若经》《妙法莲华经》等大乘核心典籍，将纯正的印度龙树中观空宗引入中土。与此同时，南方的东晋庐山东林寺，道安高足慧远正以“江左须弥”之尊引领江南佛学。约在公元405至409年间，慧远在研读罗什新译的《大智度论》等大乘经论时，敏锐地察觉到其中义理与中土传统观念及早期译经之间的深刻张力，遂致书长安，就“大乘经中深义十有八途”向鸠摩罗什质疑问难。罗什一一详加开答，后世编为上、中、下三卷，题为《鸠摩罗什法师大义》（简称《大乘大义章》，收入《大正藏》第45册，CBETA T1856）。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42ed82e7-4ed2-81ce-9057-cad397561ebb",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "长期以来，通俗佛学史常将这十八道书信简化为一场“灵魂是否存在”的直接辩论。然而，从严格的文献学视角审视，《大乘大义章》十八科（上卷六事、中卷七事、下卷五事）并未以“灵魂”二字立题，而是围绕“真法身”“法身感应”“四相”“如法性真际”“实法有”“分破空”“后识追忆前识”等专门佛学名相展开。这是否意味着“灵魂之争”纯属后世附会？答案是否定的。就在与罗什通信前后的公元404年，慧远撰写了著名的《沙门不敬王者论》，其中第五篇《形尽神不灭》明确提出“火之传于薪，犹神之传于形”，将“神”（类似灵魂的精神主体）确立为维系因果轮回与终极解脱的永恒载体。正是在这一思想底色下，慧远向罗什发出的十八道质问，字字句句都在叩问同一个终极难题：如果印度大乘佛教主张诸法无常、一切皆空，那么在肉体消亡、心识刹那生灭之后，究竟还有没有一个常住不变的“神”或“本体”存在？唯有将《大乘大义章》置于“实体灵魂论”与“缘起无我论”的对决框架中，方能洞察这场跨越千里的书信交锋所蕴含的惊人思想张力。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42ed82e7-4ed2-8154-b1ea-d4d4cd51747e",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "一、十八道书信的文本结构与“灵魂”议题的三重展开",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "42ed82e7-4ed2-8146-9416-c7cb3d25150d",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "《大乘大义章》全书十八科结构严谨：卷上六事集中探讨“真法身”“法身像类”“法身寿量”“三十二相”与“受决”；卷中七事延续“法身感应”“法身佛尽本习”，并转向“造色法”“罗汉受决”“念佛三昧”“四相”及“如法性真际”；卷下五事则深入法相与心识微细处，涵盖“实法有”“分破空”“后识追忆前识”“遍学”与“住寿义”（CBETA T1856 卷上、卷中、卷下）。在这十八道问答中，关于“灵魂（常住精神主体）是否存在”的深层交锋，主要沿着心识论、存在论与解脱论三条战线次第展开。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42ed82e7-4ed2-8167-b550-f671e2ac750d",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "（一）心识论之辩：意识相续与受报主体的去实体化",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "42ed82e7-4ed2-81e5-b138-c8ae8a91782c",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "在十八科中，最直接触及“灵魂/受报主体”问题的，是卷下第十六科《问后识追忆前识并答》以及卷中第十二科《问四相并答》。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42ed82e7-4ed2-8140-b2a5-e0ac2ad647c2",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "慧远之所以坚信“形尽神不灭”，源于一个极为朴素却极具穿透力的哲学困境：人类之所以能回忆往昔，善恶业力之所以能跨世感果，必须预设一个穿越时间之流而保持同一性的承受主体。然而，佛教“四相”（生、住、异、灭）学说指出一切有为法皆刹那生灭。慧远在《问后识追忆前识》中直击要害地发问：“前识虽冥传相写，推之……”（SAT DB T1856）。在他看来，如果前一瞬间的意识（前识）已经彻底灭去，后一瞬间的意识（后识）是全新的生起，那么后识凭什么能够追忆前识？如果不承认一个独立于刹那生灭之外、贯穿前后的常住精神实体（“神”或灵魂），不仅记忆的连续性无法解释，因果报应也将沦为“甲作乙受”的伦理悖论。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42ed82e7-4ed2-819f-8f45-d162fb3e3607",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "面对慧远的逼问，鸠摩罗什没有退让到“灵魂不灭”的权宜立场，而是坚定地贯彻了佛教“无我（Anātman）”与“缘起相续”的根本教义。罗什指出，心识虽然刹那生灭、并无一个独立常住的“灵魂”或“神我”作为幕后主宰，但前识灭去并非归于虚无断灭，而是作为因缘条件生起后识。这种前灭后生、因果相续的过程，如同灯焰相传、流水不断：后一刹那的火光并非前一刹那的火光（非一、无常住灵魂），却又不能离开前一刹那的火光而凭空生起（非异、不落断灭）。记忆的追忆与业报的流转，依靠的是心识相续中的“念”力与因缘法则，而非某种实存不灭的“灵魂”。这一回应精准地区分了“现象上的相续性”与“本体上的常住实体”，从心识论层面釜底抽薪地瓦解了灵魂实有说。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42ed82e7-4ed2-813c-b47d-caffdc16437c",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "（二）存在论之辩：“实法有”与“毕竟空”的根基对抗",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "42ed82e7-4ed2-8104-8c5e-c4f6949abec7",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "如果说心识论之辩探讨的是“个体灵魂”能否成立，那么卷中第十三科《问如法性真际》、卷下第十四科《问实法有》与第十五科《问分破空》，则是双方在存在论基石上的终极较量。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42ed82e7-4ed2-813d-9599-e3525476e7d3",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "慧远青年时代精研儒道玄学，出家后又深受东晋南方盛行的说一切有部（毗昙学）影响。说一切有部虽承认“人无我”（没有常住的灵魂），却主张构成世界的基本元素（法、四大、微尘、心法）是实有自性的。慧远正是试图借用这种“实法有”的逻辑，为他心目中常住不变的“神”与“法性”寻找本体论支撑。在《问实法有》中，慧远敏锐地抓住《大智度论》中“以色香味触为实法有，乳酪为因缘有”的说法展开追问：既然四大造色也是因缘所生、随神通力而变（“令水作地，地作水”），那么“因缘之所化，应无定相；非因缘之所化，宜有定相”，由此反推，经典中说“有佛无佛，性住如故”的“法性”以及构成万法的终极基质，理应具有不变的定相（维基文库《鸠摩罗什法师大义》卷下）。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42ed82e7-4ed2-813d-bad0-f1f810641808",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "鸠摩罗什在答复中展现出高屋建瓴的判教视野。他明确划分了“小乘论”与“大乘论”的界限：小乘论仅说“众生空（人无我）”，为破除众生对灵魂/自我的执着，故权且以名色、四大为“实法有”，喻如“泥是一物，作种种器，或名瓫或名瓶”，破除瓶相而留泥相。罗什直言，之所以如此权说，是因为根器浅薄的众生“若言都空，心无所寄，则生迷闷”，故用小乘实法观“如草药除患，不须大药也”。但在大乘甚深中观义下，必须“众生空”与“法空”双遣，一切名色与四大皆“如幻如化，毕竟空寂，同如众生因缘而有，无有定相”（维基文库《鸠摩罗什法师大义》卷下）。在紧接着的《问分破空》中，罗什更进一步指出“佛法中都无微尘之名”，彻底破除了将物质或精神无限细分以求取“最小不可分实体”的企图。至此，不仅粗浅意义上的“灵魂”被否定，连一切试图为灵魂提供栖身之所的“实有法”与“微尘”也一并被中观的“毕竟空”扫荡无余。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42ed82e7-4ed2-8137-97a1-e1a31884fb81",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "（三）解脱论之辩：佛之“法身”是精微灵体还是寂灭实相？",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "42ed82e7-4ed2-8166-b77e-f008c751cb00",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "《大乘大义章》十八科中，有整整八科（卷上一至六科及卷中七、八科）集中讨论“法身”问题，其篇幅之巨，远超其他议题。这绝非偶然——在慧远的认知图景中，凡夫的“灵魂（神）”是轮回的主体，而佛的“法身”则是解脱后的终极灵魂形态。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42ed82e7-4ed2-810a-bbdf-f93947bd4309",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "慧远在《初问答真法身》中问道：经典既然说“法身无去无来、无有起灭、泥洹同像”，为何又说佛于法身中为菩萨说经、且法身菩萨能见之？若可见可说，岂非仍有四大五根，与肉体色身何异？（CBETA T1856 卷上）在《问法身感应》中，慧远更显露出浓厚的中国道家玄学底色，认为法身之所以能广化众生、神通妙用，乃是因为“神通乘众器以致用，用尽故无器不乘，斯由吹万不同，统以一气”（CBETA T1856 卷中）。显然，慧远是将佛之“法身”想象成了一种脱离了粗重肉身、却依然具备某种精微形态与统摄能量的“绝对灵体”或“宇宙元气/至神”。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42ed82e7-4ed2-8172-b765-d2d4e1076e93",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "鸠摩罗什则以极其严密的印度佛学分析拆解了慧远的“灵体化”想象。他首先区分了“真法身（法性生身）”与“化法身”，以日与日光为喻，指出法身显现说法如同“镜中像、水中月，见如有色而无触等，则非色也”（CBETA T1856 卷上）。更为关键的是，罗什在《问法身感应》中一锤定音地揭示了法身的本质：“法身义以明法相义者，无有无等戏论，寂灭相故。得是法者，其身名为法身。如法相不可戏论，所得身亦不可戏论若有若无也。”（CBETA T1856 卷中）换言之，法身根本不是一个客观存在、长生不死的“超级灵魂”或“精微气团”，而是证悟诸法实相（空性寂灭）的境界本身；即便是无量功德所成的法性生身，在终极实相面前亦“有为之法终归于无，其性空寂”。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42ed82e7-4ed2-81f5-b6fa-c6b987e03608",
+      "type": "table",
+      "tableWidth": 4,
+      "hasColumnHeader": true,
+      "hasRowHeader": false,
+      "children": [
+        {
+          "id": "42ed82e7-4ed2-81b6-a6fc-e1981e687997",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "争论维度",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "核心篇章（《大乘大义章》）",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "慧远的理论预设（实体/神不灭倾向）",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "鸠摩罗什的中观回应（缘起/毕竟空立场）",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "42ed82e7-4ed2-81c2-b8cc-c1ea377c3818",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "心识与受报",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "《问后识追忆前识》《问四相》",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "需有常住不灭之“神”维系记忆连续与因果受报",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "心识刹那生灭、依缘相续，如灯焰水流，无常住灵魂",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "42ed82e7-4ed2-81ca-846e-cd06178cf602",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "存在论根基",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "《问实法有》《问分破空》《问如法性真际》",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "推求“非因缘所化”之定相、实法与常住不变之法性",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "严分人空与法空；实法乃小乘权说，大乘万法如幻、毕竟空寂",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "42ed82e7-4ed2-81ee-83ce-e640178364bf",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "解脱与法身",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "《真法身》系列八科、《问念佛三昧》",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "视法身为超越肉身的精微灵体，“吹万不同，统以一气”",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "法身实相离有无戏论、寂灭无相，犹如水月镜花，非实有灵体",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "42ed82e7-4ed2-818c-bb38-dadf52147024",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "二、哲学分歧的深层文化基因：中印思想范式的首次碰撞",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "42ed82e7-4ed2-815c-bea0-cf3f457739e8",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "透过上述十八番问答的表象，我们可以清晰地看到，慧远与鸠摩罗什的分歧绝非简单的个人才智高下或经典误读，而是两大古老文明在哲学底层范式上的剧烈碰撞。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42ed82e7-4ed2-815f-a5e4-f279f8c72aef",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "慧远的思维底色深植于中国本土的儒道传统与魏晋玄学。《庄子·养生主》云：“指穷于为薪，火传也，不知其尽也。”慧远创造性地将这一道家隐喻转化为佛教轮回的哲学论证——“火之传于薪，犹神之传于形；火之传异薪，犹神之传异形”（《形尽神不灭》）。在中国传统宇宙观中，无论是儒家的“生生之德”、道家的“道体/一气”，还是汉代以来的魂魄观念，都高度依赖“本末体用”与“形神相依”的实体化或气化思维：任何变化流转的现象背后，必须有一个“不变之本”或“恒存之神”作为依托。加上慧远在庐山长期研习僧伽提婆所译的《阿毗昙心论》，说一切有部的“三世实有、法体恒存”恰好与中土的实体思维一拍即合。因此，面对《大智度论》彻底扫荡一切自性的“毕竟空”，慧远本能地感到了存在论上的虚无危机与伦理上的悬空感。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42ed82e7-4ed2-81da-9f41-f745fca9dc5f",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "反观鸠摩罗什，他生长于龟兹、游学罽宾与沙勒，历经从说一切有部转向大乘中观的思想蜕变，深得龙树、提婆破邪显正之精髓。在印度中观学派看来，一切苦难与轮回的根源正是“我执”（对灵魂实体的执着）与“法执”（对实有要素的执着）。中观哲学是一种彻底的关系论与过程哲学：万物因缘而生、无独立自性（性空），正因为无固定不变的自性，万物才得以生灭流转、修行成佛（缘起）。在罗什眼中，慧远对“常住法性”“精微法身”与“不灭神识”的苦苦追寻，恰恰落入了印度外道“常见”或小乘“法执”的窠臼；唯有以“二谛中道”破除一切有无戏论，方能契入大乘实相。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42ed82e7-4ed2-81fa-947e-c94ed6853d85",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "三、对后世佛教思想与中国文化的深远影响",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "42ed82e7-4ed2-8138-a491-fb004dddf46b",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "慧远与鸠摩罗什的十八道书信论争，在当时看似以罗什的全面“破执”与慧远的谦逊“领解”告一段落，但从长时段的历史演进来看，这场争论非但没有终结“灵魂/主体”问题，反而像一颗思想火种，深刻改写了此后一千余年中国佛教乃至中国哲学的发展轨迹。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42ed82e7-4ed2-8114-8f00-efba2d7e4f36",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "（一）催生晋宋之际佛学思潮的伟大转向：从“般若性空”到“涅槃佛性”",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "42ed82e7-4ed2-8106-be33-d2525348debc",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "当代佛学界早已敏锐地指出，慧远与鸠摩罗什之争是中国佛教思想史上最具里程碑意义的转折点之一（参见张风雷，《从慧远鸠摩罗什之争看晋宋之际中国佛学思潮的转向》）。慧远在十八问中对“不变法性”与“常住法身”的执着追问，并非源于他对般若学的无知，而是代表了东晋末年中土佛教学者对纯粹“般若性空”学说的深刻反思。《高僧传·慧远传》记载，当时中土尚未译出宣讲涅槃常住的经典，慧远却已慨然叹曰：“佛是至极，至极则无变；无变之理，岂有穷耶！”",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42ed82e7-4ed2-81a8-8ffc-e83319465d0e",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "慧远通过十八问向整个中国佛教界抛出了一个无法回避的理论诉求：在彻底解构了“常住灵魂”与“实有万物”之后，众生修行的终极依据与解脱后的积极境界究竟安立于何处？这一诉求直接为数年后法显译出六卷本《大般泥洹经》、昙无谶译出四十卷本《大般涅槃经》铺平了思想道路。当《涅槃经》高举“常、乐、我、净”四德与“一切众生悉有佛性”的大旗传入中土时，之所以能迅速风靡南北、取代般若学成为时代主流，正是因为它完美回应了慧远在十八问中未能从罗什处得到的答案。尤为意味深长的是，完成这一历史转向的关键人物竺道生，恰好早年师从慧远于庐山、后又负笈长安入鸠摩罗什门下。道生熔铸慧远的“本体常住”关切与罗什的“实相空性”智慧，提出“一阐提皆得成佛”与“顿悟成佛”说，正式宣告了中国佛学由“般若空宗”向“涅槃佛性论”的伟大转向。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42ed82e7-4ed2-812c-8458-ce109592af98",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "（二）塑造南北朝“神灭与神不灭”大论战的理论格局",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "42ed82e7-4ed2-81bd-8074-f216a640c618",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "慧远在《形尽神不灭》及《大乘大义章》中所确立的“形神二元”与“神识不灭”护教路径，在南北朝时期演变为一场席卷朝野、持续百余年的政治与哲学大论战。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42ed82e7-4ed2-8128-bbde-eea5778bb9e7",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "面对儒家无神论者对佛教因果轮回说的猛烈抨击，南朝的佛教徒与护法士大夫（如郑道子、颜延之、沈约、曹思文乃至梁武帝萧衍）几乎全盘继承了慧远的理论武器，试图通过论证“灵魂（神）独立于肉体而不灭”来捍卫佛教的合法性。然而，正如鸠摩罗什早已在十八答中所隐晦揭示的，这种将佛教“业力相续”简化为“灵魂不灭”的策略本身存在着致命的逻辑破绽。南齐末年，思想家范缜撰写《神灭论》，以“刃利之喻”提出“形者神之质，神者形之用”，指出精神只是肉体的功能属性，“形存则神存，形谢则神灭”，一举击中了慧远式“神不灭论”将精神实体化的软肋。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42ed82e7-4ed2-8124-aaf1-e760c9472cdd",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "梁武帝萧衍虽动用皇权组织六十余位王公僧俗围攻范缜，但在纯哲学逻辑上却始终难以彻底驳倒对方。这一历史僵局反过来倒逼中国佛教界重新审视鸠摩罗什的“无我缘起”教义，并促使后来南北朝至唐代的僧侣更加急切地译介与钻研印度唯识学（如真谛、玄奘所传之阿赖耶识学说）。唯识学以“非断非常、种子熏习、刹那生灭而又如瀑流相续”的第八识，既避免了范缜式的断灭论，又告别了慧远式的常住灵魂实体论，最终在更高层次上化解了这场旷日持久的形神之争。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42ed82e7-4ed2-8180-8449-cec50cb7da1a",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "（三）奠定汉传佛教各大宗派的义理基因",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "42ed82e7-4ed2-8131-b7a9-eb68b313cc91",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "回望隋唐时期高度成熟的中国化佛教各大宗派，几乎都能在鸠摩罗什与慧远的十八道书信中找到最初的思想基因：",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42ed82e7-4ed2-81de-bb80-c8898a95b025",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "其一，",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "三论宗的批判理性",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "。鸠摩罗什在《大乘大义章》中严守龙树中观“二谛中道”“破邪显正”的立场，经由其高足僧肇撰《肇论》（《不真空论》《物不迁论》《般若无知论》）加以中土哲学的精妙诠释，至隋代吉藏集大成而创立三论宗。这一脉始终保持着对任何“灵魂实体化”倾向的高度警惕，成为汉传佛教最具思辨锋芒的理性传统。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42ed82e7-4ed2-8142-b8bb-e4488756c472",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "其二，",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "净土宗的信仰实践",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "。慧远在《大乘大义章》卷中第十一科《问念佛三昧并答》中，专门就修习念佛三昧时所见之佛是实佛还是自心所现、是梦境还是定境向罗什请教。罗什肯定了念佛三昧能于定中见十方诸佛、灭除罪垢的殊胜功德。结合慧远在庐山率一百二十三人结白莲社、发愿往生西方净土的宗教实践，这一问答为后世善导大师确立中国净土宗提供了重要的经典与禅观依据，使高深抽象的大乘空性哲学转化为普罗大众可感可行的救度之道。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42ed82e7-4ed2-8118-80a1-d8d7504af343",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "其三，",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "天台、华严与禅宗的创造性综合",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "。极具历史辩证意味的是，汉传佛教的最终形态既没有停留在慧远式的“常住灵魂论”，也没有完全照搬纯印度式的“彻底性空论”，而是在罗什的“空”与慧远的“常”之间走出了一条极具中国特色的综合之路。智顗创立的天台宗以“一念三千”“三谛圆融”统合了法性常住与缘起性空；华严宗以“真如缘起”“理事无碍”安顿了清净本体与万象流转；而禅宗更是将“无我（不执外在灵魂）”与“佛性（内在觉悟主体）”高度凝练为“明心见性”“即心即佛”。中国佛教最终以“清净真心/佛性”取代了粗浅的“灵魂实体”，既坚守了佛教“无我”的底线，又完美契合了中土文化对生命主体性与终极归宿的深层渴望。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42ed82e7-4ed2-81e8-86e0-cda4146637a7",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "（四）重塑中国传统生命观与宋明理学的心性建构",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "42ed82e7-4ed2-815f-bf6d-fbe183baaf54",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "在更广阔的中国文化史视野下，鸠摩罗什与慧远的争论打破了先秦两汉以来素朴的“鬼神魂魄”观念。通过十八番严密的逻辑辨析，中国知识界首次系统接触到“心识刹那生灭”“业力因果相续”与“法性寂灭”等高度抽象的哲学范畴，促使本土思想家对“形与神”“生与死”“变与不变”的思考跃升至全新的哲学高度。及至宋明时期，程朱理学对“理气不离不杂”的精密剖析、陆王心学对“本心良知”超越形骸限制的本体建构，虽在名义上排佛辟佛，但在思辨方法与心性本体论的深层结构上，无不隐含着自东晋庐山与长安那场书信对话以来绵延数百年的哲学遗产。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42ed82e7-4ed2-8173-bbc0-d4f7b0bed1f8",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "结语",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "42ed82e7-4ed2-81b3-8262-eaab0e851ee8",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "公元405至409年间往返于长安与庐山之间的十八道书信，记录了中国思想史上一段无比璀璨的智性对话。在这场以“法身”“实法有”与“后识追忆前识”为表征、以“常住灵魂（神）是否存在”为内核的世纪争论中，鸠摩罗什以印度中观的雷霆慧剑，斩断了将佛法附会为“永恒灵魂”与“不死灵体”的格义迷雾，为中土确立了“缘起无我、诸法实相”的纯正大乘根基；而慧远则以中土哲人的深沉忧患，敏锐叩问了纯粹性空哲学在伦理受报与终极本体上的留白，无意间为中国佛教开启了通往“涅槃佛性论”与汉传宗派大繁荣的门径。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42ed82e7-4ed2-8155-894d-d86839bd235a",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "历史证明，这场争论没有输家。正是鸠摩罗什的“破”（去实体化的空性智慧）与慧远的“立”（对常住法性与生命主体的执着追寻）相互激荡、彼此制衡，才最终孕育出既具印度思辨深度、又富中国人文关怀的汉传佛教大传统，并在绵延千年的中华哲学长河中留下了不可磨灭的印记。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42ed82e7-4ed2-8169-b06d-f3d0c145f77d",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "参考文献",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "42ed82e7-4ed2-81ab-b58b-f39ddff764c1",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "鸠摩罗什答、慧远问：《鸠摩罗什法师大义》（又称《大乘大义章》），收入《大正新修大藏经》第45册，No. 1856，CBETA 线上阅读。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42ed82e7-4ed2-81b5-99c6-d7c0c1db132f",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "僧祐撰：《出三藏记集》卷十二，维基文库。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42ed82e7-4ed2-815c-bafb-f8f2d1d7a6e9",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "僧祐编：《弘明集》卷五（收慧远《沙门不敬王者论·形尽神不灭》）。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42ed82e7-4ed2-8105-9bcf-f737dfc0495b",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "慧皎撰：《高僧传》卷二《鸠摩罗什传》、卷六《慧远传》。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42ed82e7-4ed2-81f3-8789-fedee42ed3b3",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "汤用彤：《汉魏两晋南北朝佛教史》，北京：北京大学出版社，1997年。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42ed82e7-4ed2-8136-b5d7-fcbee5e16fad",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "张风雷：《从慧远鸠摩罗什之争看晋宋之际中国佛学思潮的转向》，《中国人民大学学报》2010年第3期，原文PDF。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "42ed82e7-4ed2-8163-8630-e602142a95de",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "任继愈主编：《中国佛教史》（第二卷），北京：中国社会科学出版社，1985年。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    }
+  ],
+  "outboundPageIds": []
+}
