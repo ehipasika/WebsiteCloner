@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "syncedAt": "2026-12-04T18:19:25.878Z",
+  "syncedAt": "2026-12-06T02:45:50.042Z",
   "sourceKind": "database",
   "sourceId": "426d82e7-4ed2-80aa-9a41-fc45621e7875",
   "categories": [
     {
       "name": "佛学相关",
-      "count": 4
+      "count": 8
     },
     {
       "name": "游戏策划",
@@ -34,6 +34,74 @@
     }
   ],
   "posts": [
+    {
+      "slug": "梵西悲智对观录",
+      "title": "梵西悲智对观录",
+      "date": "2026-12-05",
+      "updated": "2026-12-06",
+      "category": "佛学相关",
+      "tags": [
+        "净土宗"
+      ],
+      "summary": "本文以文言小品对勘叔本华哲学与净土宗思想，辨析二者在苦海观照、空有寂灭、禁欲息机与带业往生等维度上的悲智异趣。",
+      "readingTime": 2,
+      "kind": "article",
+      "notionPageId": "42dd82e7-4ed2-81b0-97cc-e048ab542088",
+      "notionUrl": "https://app.notion.com/p/42dd82e74ed281b097cce048ab542088",
+      "lastEditedTime": "2026-12-06T02:45:00.000Z",
+      "relativePath": "notion:42dd82e7-4ed2-81b0-97cc-e048ab542088"
+    },
+    {
+      "slug": "彭罗斯量子心物论与释家心物观比义",
+      "title": "彭罗斯量子心物论与释家心物观比义",
+      "date": "2026-12-05",
+      "updated": "2026-12-06",
+      "category": "佛学相关",
+      "tags": [
+        "唯识宗"
+      ],
+      "summary": "本文以文言比义之体，将罗杰·彭罗斯与哈梅罗夫的量子意识理论（Orch-OR）与佛家唯识、般若心物观对勘，剖析二者在破除机械还原论、缘起无常及实相观上的相通之处，并辨明其在方法论、客观物理与识变缘起及终极关怀上的本质分歧。",
+      "readingTime": 3,
+      "kind": "article",
+      "notionPageId": "42dd82e7-4ed2-811f-8ef0-e0c9a9332cd9",
+      "notionUrl": "https://app.notion.com/p/42dd82e74ed2811f8ef0e0c9a9332cd9",
+      "lastEditedTime": "2026-12-06T02:45:00.000Z",
+      "relativePath": "notion:42dd82e7-4ed2-811f-8ef0-e0c9a9332cd9"
+    },
+    {
+      "slug": "熔道铸佛：智者大师如何用“一心三观”重构中印思想巅峰",
+      "title": "熔道铸佛：智者大师如何用“一心三观”重构中印思想巅峰",
+      "date": "2026-12-05",
+      "updated": "2026-12-06",
+      "category": "佛学相关",
+      "tags": [
+        "天台宗"
+      ],
+      "summary": "本文剖析天台宗智者大师如何融会老庄道体玄理与龙树中观辩证，以“三谛圆融”“性具实相”“圆顿止观”及“五时八教”判教体系重构中印思想巅峰，展现中华佛学消化异质文化的圆融智慧。",
+      "readingTime": 3,
+      "kind": "article",
+      "notionPageId": "42dd82e7-4ed2-81f6-b5bf-ed79ab7c58ef",
+      "notionUrl": "https://app.notion.com/p/42dd82e74ed281f6b5bfed79ab7c58ef",
+      "lastEditedTime": "2026-12-06T02:45:00.000Z",
+      "relativePath": "notion:42dd82e7-4ed2-81f6-b5bf-ed79ab7c58ef"
+    },
+    {
+      "slug": "一念灵山：法华宗与《西游记》的终极净土",
+      "title": "一念灵山：法华宗与《西游记》的终极净土",
+      "date": "2026-12-05",
+      "updated": "2026-12-06",
+      "category": "佛学相关",
+      "tags": [
+        "天台宗"
+      ],
+      "summary": "本文从天台法华宗“灵山净土”信仰切入，溯源《西游记》取经终点从历史上的那烂陀寺演变为“西天灵山”的思想脉络，并结合“开权显实”“十界互具”与“常寂光净土”等法华圆教义理，解读八十一难、真假美猴王与凌云渡脱胎背后“一念灵山”的终极净土观。",
+      "readingTime": 7,
+      "kind": "article",
+      "notionPageId": "42ed82e7-4ed2-819d-b3f9-cb409eea56f2",
+      "notionUrl": "https://app.notion.com/p/42ed82e74ed2819db3f9cb409eea56f2",
+      "lastEditedTime": "2026-12-06T02:45:00.000Z",
+      "relativePath": "notion:42ed82e7-4ed2-819d-b3f9-cb409eea56f2"
+    },
     {
       "slug": "从阿赖耶识“种子”到-AIGC-的-Seed：跨越千年的生成式科学共鸣",
       "title": "从阿赖耶识“种子”到 AIGC 的 Seed：跨越千年的生成式科学共鸣",
