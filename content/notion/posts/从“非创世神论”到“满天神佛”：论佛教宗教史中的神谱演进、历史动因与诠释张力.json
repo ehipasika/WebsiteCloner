@@ -1,0 +1,2500 @@
+{
+  "meta": {
+    "slug": "从“非创世神论”到“满天神佛”：论佛教宗教史中的神谱演进、历史动因与诠释张力",
+    "title": "从“非创世神论”到“满天神佛”：论佛教宗教史中的神谱演进、历史动因与诠释张力",
+    "date": "2026-12-19",
+    "category": "佛学相关",
+    "tags": [
+      "净土宗",
+      "华严宗",
+      "唯识宗"
+    ],
+    "summary": "本文从宗教史与思想史双重视角出发，厘清原始佛教的“非创世神论”底色，结合国际佛学前沿剖析大乘兴起的多元动因，揭示“满天神佛”背后“哲理表法”与“他力虔信”并存的复合结构，回应当代“大乘非佛说”的认知误区。",
+    "readingTime": 22,
+    "kind": "article",
+    "notionPageId": "43bd82e7-4ed2-818d-85ac-c84a1fec7f52",
+    "notionUrl": "https://app.notion.com/p/43bd82e74ed2818d85acc84a1fec7f52",
+    "lastEditedTime": "2026-12-19T09:12:00.000Z",
+    "relativePath": "notion:43bd82e7-4ed2-818d-85ac-c84a1fec7f52"
+  },
+  "blocks": [
+    {
+      "id": "43bd82e7-4ed2-810a-8cec-c5c4b7cf1541",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "摘要",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：在当代宗教讨论与公共语境中，“原始佛教反对有神论”与“大乘佛教满天神佛乃非佛说”的二元对立屡见不鲜。此类观点往往将现代科学语境下的“无神论”错置于古代印度思想，同时忽视了大乘佛教造像与神谱背后的历史动因及义理诠释机制。本文从宗教史与思想史的双重视角出发，首先厘清原始佛教在印度沙门思潮背景下所确立的“非创世神论”底色及对婆罗门教诸神的降格收编；其次结合当代国际佛学界关于大乘起源的新近研究，剖析部派分化时期僧团内部演进、社会结构变迁与跨文化互动如何共同推动大乘运动兴起；进而通过“三身说”、“表法”机制的历时性演变与“方便法门”等核心义理，揭示大乘佛菩萨体系中“哲理象征（理）”与“他力虔信（事）”并存的复合结构；最后在区分历史文献学、教理诠释学与宗教社会学三个维度的基础上指出，任何具有生命力的世界宗教皆处于传统与革新的动态平衡之中，以静态的本质主义眼光苛责宗教演变，既不符合历史实态，亦难以把握佛教“缘起”思想的内在精神。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-818f-9cae-c484448a2c43",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "关键词",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：原始佛教；大乘佛教；大乘非佛说；大乘起源；表法；他力信仰；宗教演进",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-8125-b728-f47f11d75597",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "一、引言：问题的提出与“大乘非佛说”的当代误区",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "43bd82e7-4ed2-81f6-be72-c35d25f57e0c",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "关于大乘经典是否为历史上的释迦牟尼亲口宣说（即“大乘非佛说”），并非近代学术界的突发议题。早在印度部派佛教时期，上座部、说一切有部等传统部派便对大乘经典的权威性提出过长期质疑，为此，大乘论师如龙树系《大智度论》、无著《大乘庄严经论》与世亲《释轨论》均专设章节予以辩护[1]。及至18世纪日本江户时代，学者富永仲基在《出定后语》（1745年）中独立提出“加上”说（历史层累说），从文献演化角度重新审视大乘经典的形成；19世纪末至20世纪初，随着西方近代文献学与历史批判法传入东亚，日本明治佛学界（如村上专精等）进一步推动了现代意义上的“大乘非佛说”论战，并深刻影响了中国近代佛学研究[2]。这一学术命题的本旨，在于借助文献学与史学方法厘清佛教经典结集的历史层累，指出大乘经典在文本定型时间上晚于释迦牟尼入灭数百年，并非历史佛陀的逐字实录。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-8150-8114-f1a95c73ec80",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "然而，当这一专业文献学命题进入当代公共舆论后，常被简化为一种带有价值贬损的宗教退化论：不少论者认为，原始佛教是理性、朴素且彻底反有神论的哲学；而大乘佛教后期发展出的庞大佛菩萨体系（即所谓“满天神佛”），则是向多神教迷信妥协的堕落产物，彻底背离了释迦牟尼的本怀。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-812c-a661-ec26c44b39fb",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "这种流行论断在方法论上存在三重误区：其一，",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "概念的时代错置",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "，将原始佛教对婆罗门教创世神权与祭祀主义的批判，直接等同于现代唯物主义语境下的“无神论”；其二，",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "对宗教象征与信仰实践的双重扁平化",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "，既未能理解大乘佛教将抽象哲理具象化的诠释机制，也忽略了神谱演变背后复杂的历史催化因素与宗教救度需求；其三，",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "混淆了不同的分析维度",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "，将“历史文献学上的非佛亲口说”直接滑向“宗教与思想史上的非法性”。要客观回应这一争议，必须重返佛教宗教史的演进脉络，在历史实证与教理诠释的交汇处重新审视其内在逻辑。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-812a-a11c-dca1dbe450f5",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "二、原始佛教的“非创世神论”底色与神格的重塑",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "43bd82e7-4ed2-8132-890c-edd46dc94f0e",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "公元前6至前5世纪的古印度，正值恒河流域铁器普及、城市商业兴起与列国兼并的社会转型期。代表传统雅利安祭司阶层的婆罗门教（Brahmanism），以《吠陀》天启、祭祀万能（Yajña）和种姓等级为核心纲领，在哲学上推崇抽象的宇宙本体“梵”（Brahman，中性），并在宇宙生成论中将人格化的“大梵天”（Brahmā，阳性）或“生主”奉为世界的创造者与主宰者。作为对婆罗门教神权垄断与繁琐祭祀的反动，新兴的沙门思潮（Śramaṇa）应运而生，佛教正是其中最具影响力的流派之一。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-818d-96a9-e9b04c20853b",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "释迦牟尼创立的原始佛教，旗帜鲜明地反对“创世神论”（Creationism / Theism）与“神意决定论”。在早期《阿含经》及巴利圣典中，佛陀以“缘起法”（Pratītyasamutpāda）作为解释宇宙与人生的根本法则——“此有故彼有，此起故彼起；此无故彼无，此灭故彼灭”[3]。万物的生灭流转取决于因果业力（Karma）与条件聚合，而非任何至高神明的主宰或赏罚；在《长部·梵网经》（",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "Brahmajāla Sutta",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": true,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "，汉译《长阿含经·梵动经》）中，佛陀更直言大梵天“自以为造物主”实乃源于对劫初生灭秩序的认知错觉[4]。解脱（Nirvāṇa）的达成依赖个体的戒、定、慧修行，而非向神明献祭祈祷。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-81a7-bf15-f52bbfbf1585",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "但是，将原始佛教界定为现代意义上的“无神论”（Atheism）并不准确，当代宗教学界更倾向于称之为“非创世神论”（Non-theism）或“超神论”（Transtheism）。原因在于，原始佛教并未在本体论上否认古印度文化中诸神（天人，Deva）的存在，而是通过一套全新的宇宙秩序对其进行了彻底的降格与收编：",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-81e9-b6af-f239562a76e8",
+      "type": "numbered_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "神明仍处轮回法则之内",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：在原始佛教早期的“五趣”（地狱、饿鬼、畜生、人、天；后世部派与大乘渐增阿修罗而定型为“六道”）轮回体系中，天道众生（包括婆罗门教尊奉的大梵天、帝释天）虽然福报深厚、寿命极长，但一旦福报享尽，依然会堕落受苦，无法脱离无常与生灭的约束。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-817e-a242-c444ebe66ca5",
+      "type": "numbered_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "神明转化为佛法的护持者与求法者",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：早期律藏与经典（如巴利《律藏·大品》与《中阿含经》）反复出现“梵天劝请”的叙事——释迦牟尼成道之初，正是婆罗门教的至高神大梵天亲自降临，恳请佛陀向世间转法轮[5]。这一叙事在宗教政治学与教理上确立了“佛陀高于诸神”的权威序列，佛陀因此被尊为“天人师”（天界与人界共同的导师）。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-8122-96b2-eeb33e96ff00",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "由此可见，原始佛教的核心诉求并非发起一场近代意义上的唯物主义反神运动，而是要瓦解神权与祭祀中介，将解脱的主动权交还给觉悟中的个体自身。这种“以法为归依、以自为洲”的精神底色，构成了后续佛教思想演变的基本参照系。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-813b-9788-c761c23ecbb1",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "三、部派分化与大乘兴起：内部演进与外部催化的双重动因",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "43bd82e7-4ed2-816c-a453-e3237677146e",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "佛陀入灭约百年后，佛教僧团因戒律宽严与教义诠释的分歧，逐渐分化为上座部与大众部，进而衍生出十余乃至二十个部派，史称“部派佛教时期”。这一时期，僧团逐步定居化、寺院化，并在哲学上发展出极为严密的“阿毗达磨”（Abhidharma，论书）法相分析体系。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-818e-9de0-d599eb357af5",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "传统大乘判教史观常将部派佛教脸谱化为“彻底僵化、只顾自利、排斥居士”的保守派，这一评价有失公允。事实上，部派佛教（以及延续至今的南传上座部传统）不仅拥有完善的在家居士伦理（如《善生经》）与布施福田机制，也同样重视“四无量心”（慈、悲、喜、舍）的修习。然而，从宗教社会学角度看，部派寺院体系的高度专业化确实带来了某种结构性张力：其一，最高解脱目标“阿罗汉果”在实践上高度依赖严格的出家律仪与漫长的论书研习，客观上拉大了出家精英与普通信众在终极目标上的距离；其二，部分部派（如说一切有部）致力于对“法”（Dharma）的微细分类与本体实有论辩，使得解脱实践在一定程度上呈现出学院化、繁琐化倾向。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-8107-af82-c7131dcea131",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "与此同时，公元前1世纪至公元2世纪的印度次大陆及周边地区经历了剧烈的社会与文化变革。孔雀王朝瓦解后，贵霜帝国兴起，丝绸之路跨区域贸易空前繁荣，城市工商业阶层不断壮大。在这一历史节点，两股外部文化力量对佛教产生了深远催化：一是西北印度（犍陀罗地区）希腊化雕塑艺术的传入，打破了早期佛教“无佛像”的象征传统（早年多以佛足印、菩提树、法轮象征佛陀），催生了具象的佛陀与菩萨造像艺术；二是印度教虔信派（Bhakti，如湿婆派、毗湿奴派）的兴起，以炽热的情感归依与神格化救度吸引着广大民众，迫使佛教在宗教生态竞争中做出回应。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-8167-8d9f-eaf5685cbccf",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "正是在内部教理演化与外部时代需求的双重作用下，大乘佛教（Mahāyāna，意为“大车”，象征广载众生共赴解脱）逐步成形。关于大乘佛教的具体社会起源，20世纪中期日本学者平川彰曾提出极具影响力的“佛塔在家居士起源说”，认为大乘孕育于脱离传统僧院的佛塔（Stūpa）信仰圈与在家居士群体[6]。然而，近三四十年来，以格雷戈里·肖彭（Gregory Schopen）、保罗·哈里森（Paul Harrison）、简·纳蒂尔（Jan Nattier）等为代表的国际佛学界，通过印度碑铭学与早期大乘写本（如《郁伽长者经》及犍陀罗语文献）研究，对这一假说作出了重要修正[7]。现代学界普遍指出，早期大乘运动并非一场简单的“在家居士反抗出家僧团”的身份革命，而很大程度上正起源于",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "传统部派寺院内部",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "——特别是注重林居苦行（头陀行）、念佛三昧禅观体验（Buddhānusmṛti）以及围绕“经卷崇拜”（Pustaka-pūjā）结社的出家法师群体；在印度历史上，大乘僧人与部派僧人也长期共住于同一寺院（唐代义净《南海寄归内法传》即有明证）[8]。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-8112-afa7-ff7ee7b9eed2",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "尽管起源形态远比单一的“平民革命”复杂，但大乘佛教在思想与宗教实践上确实完成了三个具有深远意义的范式拓展：",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-81e9-b4b4-f149e95dd2f7",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "主体拓展",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：打破修行果位对特定身份的绝对垄断，以“菩萨道”（Bodhisattva）统筹出家与在家，在肯定出家修行价值的同时，也高度认可理想化的在家居士（如《维摩诘所说经》中的维摩诘）同样能证悟甚深法界。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-81c1-9cc9-dd753d6ae1e7",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "伦理转向",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：针对部派传统中偏重个体出离的倾向，将“上求佛道，下化众生”的利他大悲推至核心地位，赋予入世救济以崇高的宗教价值。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-81bb-bc39-ddbfbe4a6491",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "目标升华",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：从追求“阿罗汉果”升华为提倡“一切众生皆可成佛”（后期发展出如来藏/佛性论），在精神层面赋予众生更为普遍的宗教平等性。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-81d4-a91f-ffd77dbaf0ad",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "四、“满天神佛”的复合结构：哲理象征与他力虔信的双重张力",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "43bd82e7-4ed2-8179-9601-f36bb5e6b8e2",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "随着大乘佛教的展开，其核心哲理——如龙树中观学派的“缘起性空”（Śūnyatā）、无著与世亲瑜伽行派的“唯识无境”——在思辨抽象程度上甚至超过了部派阿毗达磨。与此同时，大乘经典中却涌现出阿弥陀佛、药师佛、文殊、观世音、弥勒、普贤等数量庞大的佛菩萨群体与庄严净土。要准确理解这一看似矛盾的“满天神佛”景观，不能简单将其斥为“多神教堕落”，亦不能单向度地将其化约为“纯心理学隐喻”，而必须看到其内部由四大维度交织而成的复合结构。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-811c-96e2-ef133e338985",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "1. 佛格的宇宙化：“三身说”的理论整合",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "43bd82e7-4ed2-814d-ab73-e3ab181847d6",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "针对“历史上只有一位释迦牟尼，为何大乘经典宣说十方无数诸佛”的质疑，大乘佛教逐步构建起严密的“三身说”（Trikāya）：",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-81f8-a664-eebb7af27dea",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "法身（Dharmakāya）",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：即宇宙万法的终极真理（法性、空性）本身，无形无相，超越时空生灭；",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-81d2-a51b-d0e90b5ee983",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "报身（Saṃbhogakāya）",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：由无量劫修习智慧与慈悲功德所感得的圆满庄严之身（如卢舍那佛；在东亚净土宗成熟体系中，阿弥陀佛亦多被判为报身，尽管早期印度与中土曾就其属于报身抑或化身存在过学理争论）；",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-8146-962b-d5eefdfa61cc",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "化身（Nirmāṇakāya）",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：为应化特定时空的众生而随缘示现的色身（如历史上诞生于迦毗罗卫的悉达多太子）。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-81ab-a046-d9ae22421be1",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "通过“三身说”，大乘佛教在理论上试图弥合“历史中的凡人导师”与“永恒的宇宙真理”之间的裂痕：释迦牟尼的肉身（化身）虽已入灭，但其所证悟的“法身”永恒常住，并可在十方世界随缘化现无量诸佛，从而为多元佛陀观奠定了本体论基础。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-81f1-9a94-c18bb48e33a7",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "2. 哲理的具象化：“表法”机制及其历时性演进",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "43bd82e7-4ed2-812f-9db8-f58ab743c706",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "佛陀入灭后，信众对佛陀的追思与禅观（念佛三昧）体验，促使佛陀的圆满德行被逐步拆解并人格化为不同的大菩萨。在大乘诠释传统中，这种以具象视觉符号承载抽象真理的机制常被称为“表法”（以相表法）。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-81ad-b845-cca5d7ac5b09",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "值得注意的是，学术研究必须区分",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "印度早期大乘神谱的原始生态",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "与",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "汉传佛教后期高度体系化的“表法”结构",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "。在印度大乘中，弥勒（未来佛/慈氏）、文殊师利、观世音、金刚手等菩萨最为活跃，地藏菩萨的地位相对边缘；而当佛教传入中国，历经唐宋至明清的发展，结合“四大名山”信仰格局，汉传佛教将核心菩萨提炼为极为工整的四元“表法”体系：",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-8102-a135-e37248a467cc",
+      "type": "table",
+      "tableWidth": 3,
+      "hasColumnHeader": true,
+      "hasRowHeader": false,
+      "children": [
+        {
+          "id": "43bd82e7-4ed2-8108-9d6a-c88849230c6d",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "菩萨形象",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "核心象征（表法）",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "哲学与伦理意涵（汉传定型诠释）",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "43bd82e7-4ed2-8104-9635-e75af4ddb915",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "文殊菩萨",
+                "href": null,
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "大智（Prajñā）",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "手持慧剑，象征以洞察缘起空性的般若理性斩断无明烦恼。",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "43bd82e7-4ed2-810a-9397-fd37368b5e81",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "观世音菩萨",
+                "href": null,
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "大悲（Karuṇā）",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "“寻声救苦”，象征超越分别心、感同身受的无条件同情与救济。",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "43bd82e7-4ed2-8198-b95a-fef0444ad8b2",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "普贤菩萨",
+                "href": null,
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "大行（Caryā）",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "象征将抽象的智慧与慈悲落实于日常实践与利他行动之中。",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "id": "43bd82e7-4ed2-817a-ae70-fc4ae5f5c071",
+          "type": "table_row",
+          "cells": [
+            [
+              {
+                "type": "text",
+                "plain_text": "地藏菩萨",
+                "href": null,
+                "annotations": {
+                  "bold": true,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "大愿（Praṇidhāna）",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ],
+            [
+              {
+                "type": "text",
+                "plain_text": "后世汉地将其宏愿凝练为“地狱不空，誓不成佛”[9]，象征直面极致苦难的担当精神。",
+                "href": null,
+                "annotations": {
+                  "bold": false,
+                  "italic": false,
+                  "strikethrough": false,
+                  "underline": false,
+                  "code": false,
+                  "color": "default"
+                }
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-81e9-b428-f08da08569e1",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "从思想诠释的“理”的层面来看，这一体系迥异于自然多神教中各自管辖雷电、海洋或丰收的“功能神”。正如《大方广佛华严经》所言“三界所有，唯是一心”“心如工画师”[10]，以及《楞伽经》以降华严与唯识注疏所阐发的“唯心所现”理路，诸佛菩萨的庄严德相在究竟义上指向众生本具的觉悟潜能——观照菩萨德行，实为启发自心之智悲。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-810f-9fa1-fa858e7cf702",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "3. 教育学的阶梯：“二谛论”与“方便法门”",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "43bd82e7-4ed2-81fb-84a5-e0e7208d3d76",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "为了协调终极空性与具象神谱之间的张力，大乘佛教确立了“二谛论”（胜义谛/终极实相，世俗谛/日常语言与象征）与“方便法门”（Upāya，善巧方便）原则。《妙法莲华经·譬喻品》以“火宅喻”生动阐明：面对身处火宅（苦难轮回）而不自知的孩童，长者先以羊车、鹿车、牛车（契合不同根器的法门与形象）引其出离，最终赐予大白牛车（一佛乘）[11]。大乘思想家清醒地认识到，一切净土庄严、名号功德与造像仪轨皆属“世俗谛”的善巧设施——犹如禅经中所言“以指指月”，手指（象征与形象）并非月亮（终极真理）本身，但若无手指之引导，绝大多数深陷世间苦难的普通人便无从起信与修持。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-8185-88b5-e28bfce6fba4",
+      "type": "heading_3",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "4. 超越“理性化约论”：正视神谱中的“他力救度”维度",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "43bd82e7-4ed2-8147-909a-e7cff47fab27",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "然而，如果仅仅止步于“表法”与“内心投影”，并将所有祈求佛菩萨救护的信仰实践一概归咎于“民间把手指误认作月亮的接受偏差”，则容易落入现代知识分子的“理性化约论”，从而遮蔽大乘佛教作为宗教的真实面向。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-8197-9934-cd4cc831429e",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "事实上，在大乘佛教的正统发展史上，",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "“他力救度”与“虔信归依”绝非边缘化的民间误读，而是核心教理的重要组成部分",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "。无论是在印度世亲《无量寿经优婆提舍愿生偈》（《往生论》）、中国唐代善导大师的净土判教，还是在日本法然与亲鸾的净土真宗中，阿弥陀佛与西方极乐世界均被确立为真实不虚的他力救度主体，专以接引自力薄弱的凡夫众生；而在中晚期的密教（金刚乘）中，对本尊神圣力量的观想与仪轨护佑同样占据中心位置。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-81fe-9d08-fe6144520413",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "由此可见，大乘“满天神佛”体系之所以具备跨越千年的宗教生命力，恰恰在于它成功容纳了",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "“理（自力表法、空性哲理）”与“事（他力救度、虔信归依）”的双重张力",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：对于哲人与高阶修行者，它敞开了直探心性空理的诠释空间；对于身处无助与苦难的普通信众，它提供了具象的情感依托与救度希望。二者相辅相成，共同构成了大乘佛教宏大的宗教包容度。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-81e2-b49d-f24dd11a4878",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "五、历史实证与精神合法性：宗教史视野下的“传统”与“革新”",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "43bd82e7-4ed2-81c1-868f-d13947de196f",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "重新审视“大乘非佛说”的现代争论，实则触及宗教学的一个核心议题：一种宗教传统的合法性，究竟系于文献学意义上的“原初复刻”，还是系于思想史与社会史意义上的“活态延续”？要避免陷入“以历史文献否定宗教价值”或“以教内护教逻辑替代历史考据”的双向盲区，必须在方法论上清晰区隔三个维度：",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-81da-bce7-fd2a5c2b5431",
+      "type": "numbered_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "历史文献学维度（事实层面）",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：按现代史学与文献学标准，不仅大乘经典成形于佛灭数百年后，即便是被视为最接近原始佛教的汉译《阿含经》与巴利五部《尼柯耶》，亦历经数百年口耳相传与不同部派的编辑、增补方才成文。因此，绝对意义上未经任何历史层累的“佛陀原话录音”并不存在。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-81c3-907d-fe59ea3dd038",
+      "type": "numbered_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "教理诠释学维度（义理层面）",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：宗教传统的延续往往遵循内在的义理判准。近代佛学大家印顺法师在《印度佛教思想史》中提出，从文献发生看，大乘确属后起；但从思想本质看，大乘是佛法在新因缘下的自然开展[12]。佛教传统自身亦确立了“四依法”（依法不依人、依义不依语、依智不依识、依了义经不依不了义经）原则，只要教义内核仍契合“诸行无常、诸法无我、涅槃寂静”之三法印（或大乘一实相印），便在法理上具有继承性。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-81e9-8e53-f9d04255b777",
+      "type": "numbered_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "宗教社会学与演变史维度（功能层面）",
+          "href": null,
+          "annotations": {
+            "bold": true,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "：任何能够跨越地域与时代的世界宗教，都不可能是凝固不变的静态化石，而必然在“维系核心教义”与“适应时代语境”之间持续自我革新。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-81d7-a258-db87efe47940",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "纵观印度佛教千余年的兴衰，从原始佛教对婆罗门神权的理性解构，到部派佛教的阿毗达磨思辨，再到大乘中观与唯识的哲理高峰及菩萨道信仰，乃至后期面对印度教复兴而吸收曼荼罗与咒语仪轨形成的密教（金刚乘），每一次转型都是对特定历史语境与人类精神困境的回应。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-81e2-b018-ef3599bae455",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "这一“因时革故”的演进逻辑，在佛教东传后的跨时空历史回响中表现得尤为显著。例如，佛教传入中国后，面对儒家伦理与道家玄学的深厚底色，在隋唐演化出高度本土化的禅宗；禅宗提出“直指人心，见性成佛”，甚至以“呵佛骂祖”的激进语言破除对外在偶像与文字的执着，在经过大乘神谱的充分展开之后，以一种辩证的方式重新回归到原始佛教重视当下心性主体性的精神内核。及至近现代，面对世俗化与科学理性的冲击，太虚、印顺等高僧倡导“人间佛教”，着力剥离明清以来过度鬼神化与丧葬化的积弊，将佛法重新锚定于伦理实践、心理关怀与社会公益。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-81f2-9491-cd6fb3ce9f12",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "反观当代舆论中将“原始佛教”绝对化、视一切后期演变为“篡改与堕落”的原教旨主义视角，本质上是一种脱离历史语境的本质主义历史观。它忽略了宗教作为活态文化有机体的演变规律，亦未曾意识到，承载真理的语言、艺术与制度形式本身便处于历史因缘的流变之中。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-819a-bc62-c367e962e55c",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "六、结语",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "43bd82e7-4ed2-81f7-b97f-db45a622aece",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "从原始佛教对婆罗门教创世神的理性解构，到大乘佛教蔚为大观的佛菩萨神谱，佛教宗教史的演进并非一条从“纯粹理性”滑向“多神迷信”的单向退化曲线，而是一部在“解脱悲愿的恒常内核”与“时代语境的流变因缘”之间不断调适的革新史。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-816d-86b7-cc0740c1634b",
+      "type": "paragraph",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "大乘佛教的“满天神佛”，既非简单的多神教拼凑，亦非彻底剥离信仰温度的冷冰冰心理学隐喻，而是一个融合了哲学“表法”、教育学“方便”以及宗教性“他力救度”的精密意义世界。唯有穿透字面主义与时代错置的迷雾，在尊重历史文献学考据的同时，以同情之理解洞察宗教象征背后的哲理深度与人文关怀，我们才能真正把握佛教跨越两千五百余年而依然具备思想活力的深层密码。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-81ce-91d5-c3eb801d6765",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "注释",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "43bd82e7-4ed2-81c5-9281-eb704545fc14",
+      "type": "numbered_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "参见龙树造、鸠摩罗什译：《大智度论》卷一百；无著造、波罗颇蜜多罗译：《大乘庄严经论》卷一〈成宗品〉；世亲造：《释轨论》（",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "Vyākhyāyukti",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": true,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "，藏译本第四品专门论证“大乘是佛说”）。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-8121-8c3f-ebf007f873f3",
+      "type": "numbered_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "富永仲基（1715—1746）于1745年刊行《出定后语》，提出佛教经典乃后世逐层“加上”而成；明治时期村上专精（1851—1929）于1901年出版《佛教统一论》，结合近代历史批判方法引发日本及中国近代（如章太炎、梁启超、欧阳竟无、太虚等）关于“大乘非佛说”的广泛论战。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-8199-9a68-da56f7a60a82",
+      "type": "numbered_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "参见刘宋求那跋陀罗译：《杂阿含经》卷十第262经、卷十二第298经，及巴利《相应部·因缘相应》（",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "Saṃyutta Nikāya",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": true,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": ", Nidānasaṃyutta）。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-81a5-b570-f8c24b8f1350",
+      "type": "numbered_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "参见巴利《长部·梵网经》（",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "Dīgha Nikāya",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": true,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": ", 1, ",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "Brahmajāla Sutta",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": true,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "）；汉译见姚秦佛陀耶舍、竺佛念译：《长阿含经》卷十四《梵动经》。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-8138-b594-cdeecbcf8b01",
+      "type": "numbered_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "参见巴利《律藏·大品》（",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "Vinaya Piṭaka",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": true,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": ", ",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "Mahāvagga",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": true,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "）I.5；汉译同类叙事见东晋瞿昙僧伽提婆译：《中阿含经》卷五十六《罗摩经》。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-8166-aa1c-e3afe883a3cd",
+      "type": "numbered_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "参见［日］平川彰：《印度佛教史》，庄昆木译，北京：九州出版社，2017年，第238—262页。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-8171-8164-e93c6a997035",
+      "type": "numbered_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "关于早期大乘起源于传统僧团内部、林居头陀派与“经卷崇拜”的现代研究，参见 Paul Harrison, “Searching for the Origins of the Mahāyāna: What Are We Looking For?”, ",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "The Eastern Buddhist",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": true,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": " (New Series), Vol. 28, No. 1 (1995), pp. 48–69；Jan Nattier, ",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "A Few Good Men: The Bodhisattva Path according to The Inquiry of Ugra (Ugraparipṛcchā)",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": true,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": ", Honolulu: University of Hawai‘i Press, 2003；Gregory Schopen, ",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "Figments and Fragments of Mahāyāna Buddhism in India: More Collected Papers",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": true,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": ", Honolulu: University of Hawai‘i Press, 2005。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-81b8-b0d9-ed38c3dc4594",
+      "type": "numbered_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "唐·义净：《南海寄归内法传》卷一记述7世纪印度寺院生态时明确指出，大小乘僧人常共住一寺，“俱遵三藏，同习戒律”。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-8137-9ca9-f2d59c7333e8",
+      "type": "numbered_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "实叉难陀译《地藏菩萨本愿经》原典中并无“地狱不空，誓不成佛”八字原句，此语系后世汉传佛教据经中“度脱一切罪苦众生……然后方成正觉”等本愿内容凝练而成的流传名句。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-8186-b2ae-eac8088584da",
+      "type": "numbered_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "参见东晋佛陀跋陀罗译：《大方广佛华严经》卷十〈夜摩天宫菩萨说偈品〉、卷二十五〈十地品〉。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-81f0-a8be-d5a7922fada4",
+      "type": "numbered_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "参见姚秦鸠摩罗什译：《妙法莲华经》卷二〈譬喻品〉。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-81b0-b88c-cd81fd3a513d",
+      "type": "numbered_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "参见印顺：《印度佛教思想史》，北京：中华书局，2010年，“自序”及第四章“初期大乘佛教”。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-81ce-ac82-fdda9eafa519",
+      "type": "heading_2",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "参考文献",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ],
+      "isToggleable": false
+    },
+    {
+      "id": "43bd82e7-4ed2-8184-9426-c270f2e9577f",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "印顺：《印度佛教思想史》，北京：中华书局，2010年。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-812a-9859-cb30e09af584",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "吕澂：《印度佛学源流略讲》，上海：上海人民出版社，2005年。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-81cb-ba8b-dcf992a40682",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "汤用彤：《汉魏两晋南北朝佛教史》，北京：北京大学出版社，2011年。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-819b-8534-e262aa8034e9",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "［日］平川彰：《印度佛教史》，庄昆木译，北京：九州出版社，2017年。",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-811f-98ab-ccf722526cb8",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "［英］保罗·威廉姆斯（Paul Williams）：",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "Mahāyāna Buddhism: The Doctrinal Foundations",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": true,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": " (2nd ed.), London & New York: Routledge, 2009.",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-81ab-93ed-cf637150e8b7",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Harrison, Paul. “Searching for the Origins of the Mahāyāna: What Are We Looking For?” ",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "The Eastern Buddhist",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": true,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": " (New Series), Vol. 28, No. 1 (1995): 48–69.",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-8180-80e3-cf620a0072d6",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Nattier, Jan. ",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "A Few Good Men: The Bodhisattva Path according to The Inquiry of Ugra (Ugraparipṛcchā)",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": true,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": ". Honolulu: University of Hawai‘i Press, 2003.",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    },
+    {
+      "id": "43bd82e7-4ed2-813e-9d60-f587598bc106",
+      "type": "bulleted_list_item",
+      "color": "default",
+      "richText": [
+        {
+          "type": "text",
+          "plain_text": "Schopen, Gregory. ",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": "Figments and Fragments of Mahāyāna Buddhism in India: More Collected Papers",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": true,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        },
+        {
+          "type": "text",
+          "plain_text": ". Honolulu: University of Hawai‘i Press, 2005.",
+          "href": null,
+          "annotations": {
+            "bold": false,
+            "italic": false,
+            "strikethrough": false,
+            "underline": false,
+            "code": false,
+            "color": "default"
+          }
+        }
+      ]
+    }
+  ],
+  "outboundPageIds": []
+}

@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "syncedAt": "2026-12-15T02:06:18.908Z",
+  "syncedAt": "2026-12-19T09:23:11.517Z",
   "sourceKind": "database",
   "sourceId": "426d82e7-4ed2-80aa-9a41-fc45621e7875",
   "categories": [
     {
       "name": "佛学相关",
-      "count": 9
+      "count": 10
     },
     {
       "name": "游戏策划",
@@ -34,6 +34,24 @@
     }
   ],
   "posts": [
+    {
+      "slug": "从“非创世神论”到“满天神佛”：论佛教宗教史中的神谱演进、历史动因与诠释张力",
+      "title": "从“非创世神论”到“满天神佛”：论佛教宗教史中的神谱演进、历史动因与诠释张力",
+      "date": "2026-12-19",
+      "category": "佛学相关",
+      "tags": [
+        "净土宗",
+        "华严宗",
+        "唯识宗"
+      ],
+      "summary": "本文从宗教史与思想史双重视角出发，厘清原始佛教的“非创世神论”底色，结合国际佛学前沿剖析大乘兴起的多元动因，揭示“满天神佛”背后“哲理表法”与“他力虔信”并存的复合结构，回应当代“大乘非佛说”的认知误区。",
+      "readingTime": 22,
+      "kind": "article",
+      "notionPageId": "43bd82e7-4ed2-818d-85ac-c84a1fec7f52",
+      "notionUrl": "https://app.notion.com/p/43bd82e74ed2818d85acc84a1fec7f52",
+      "lastEditedTime": "2026-12-19T09:12:00.000Z",
+      "relativePath": "notion:43bd82e7-4ed2-818d-85ac-c84a1fec7f52"
+    },
     {
       "slug": "向-4MB-要一个开放世界：实时-SDF-与程序化纹理在微信小游戏中的架构实践",
       "title": "向 4MB 要一个开放世界：实时 SDF 与程序化纹理在微信小游戏中的架构实践",
