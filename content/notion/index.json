@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "syncedAt": "2026-12-19T09:23:11.517Z",
+  "syncedAt": "2026-12-19T17:16:03.412Z",
   "sourceKind": "database",
   "sourceId": "426d82e7-4ed2-80aa-9a41-fc45621e7875",
   "categories": [
@@ -18,7 +18,7 @@
     },
     {
       "name": "计算机图形学",
-      "count": 4
+      "count": 5
     },
     {
       "name": "物理模拟仿真",
@@ -34,6 +34,25 @@
     }
   ],
   "posts": [
+    {
+      "slug": "octahedral-impostor-8-band-trees",
+      "title": "向 GTA 6 取经：微信小游戏中的八面体 3D Impostor 与八条带树木渲染优化",
+      "date": "2026-12-20",
+      "updated": "2026-12-19",
+      "category": "计算机图形学",
+      "tags": [
+        "Shader",
+        "WebGL"
+      ],
+      "summary": "面向微信小游戏等移动端 WebGL 场景，详解如何用 8×8 上半球八面体 3D Impostor（64 视角烘焙 + 3 视角重心混合 + 3D 世界法线动态重光照）叠加 GTA 6 式八条带紧致裁剪，将单棵树压缩至 16 三角面并削减 60%+ 透明空气过绘。",
+      "readingTime": 10,
+      "icon": "🌴",
+      "kind": "article",
+      "notionPageId": "43bd82e7-4ed2-812f-b0e2-ce246c35d7db",
+      "notionUrl": "https://app.notion.com/p/GTA-6-3D-Impostor-43bd82e74ed2812fb0e2ce246c35d7db",
+      "lastEditedTime": "2026-12-19T17:15:00.000Z",
+      "relativePath": "notion:43bd82e7-4ed2-812f-b0e2-ce246c35d7db"
+    },
     {
       "slug": "从“非创世神论”到“满天神佛”：论佛教宗教史中的神谱演进、历史动因与诠释张力",
       "title": "从“非创世神论”到“满天神佛”：论佛教宗教史中的神谱演进、历史动因与诠释张力",
