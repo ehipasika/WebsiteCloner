@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "syncedAt": "2026-12-24T23:11:59.618Z",
+  "syncedAt": "2026-12-24T23:22:22.696Z",
   "sourceKind": "database",
   "sourceId": "426d82e7-4ed2-80aa-9a41-fc45621e7875",
   "categories": [
@@ -46,10 +46,11 @@
       ],
       "summary": "从印度《维摩诘经》与《摄大乘论》的经典张力讲起，纵览善导、惠能、四明知礼、蕅益智旭、印光及日本亲鸾与近现代太虚、印顺两千余年关于“唯心净土”与“实有净土”的论战史，用通俗白话揭示佛教“心土不二”的深层哲学脉络。",
       "readingTime": 15,
+      "cover": "https://ehipasika.xyz/blog-covers/pure-land-mind-vs-realm.jpg",
       "kind": "article",
       "notionPageId": "440d82e7-4ed2-8071-b893-f0cefa3d29e0",
       "notionUrl": "https://app.notion.com/p/440d82e74ed28071b893f0cefa3d29e0",
-      "lastEditedTime": "2026-12-24T23:06:00.000Z",
+      "lastEditedTime": "2026-12-24T23:22:00.000Z",
       "relativePath": "notion:440d82e7-4ed2-8071-b893-f0cefa3d29e0"
     },
     {
